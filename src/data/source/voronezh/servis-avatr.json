@@ -1,0 +1,1451 @@
+{
+ "ниша": "Сервис Avatr",
+ "ключ": "servis-avatr",
+ "запросы": [
+  "avatr сервис",
+  "avatr ремонт",
+  "avatr техническое обслуживание"
+ ],
+ "найдено_в_яндексе": {
+  "avatr сервис": 1,
+  "avatr ремонт": 11,
+  "avatr техническое обслуживание": 23,
+  "avatr сервис Железнодорожный район": 1,
+  "avatr сервис Коминтерновский район": 1,
+  "avatr сервис Ленинский район": 1,
+  "avatr сервис Советский район": 1,
+  "avatr сервис Центральный район": 1
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Воронежу (регион 193)",
+ "город": "voronezh",
+ "компании": [
+  {
+   "id": "110728426482",
+   "название": "Техпоинт",
+   "seoname": "tekhpoint",
+   "адрес": "Волгоградская ул., 42, Воронеж",
+   "координаты": [
+    39.268931,
+    51.65045
+   ],
+   "рейтинг": 5,
+   "оценок": 1019,
+   "отзывов": 807,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://tehpoint36.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 651-44-33"
+   ],
+   "часы": "пн 08:55–19:05; вт-пт 08:25–19:05; сб,вс 08:55–19:05",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "kaspi_red",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "sandblasting",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "turbine repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhpoint/110728426482/",
+   "последний_отзыв": "2026-10-23",
+   "отзывов_за_12_мес_из_загруженных": 55,
+   "загружено_дат": 72
+  },
+  {
+   "id": "152216269922",
+   "название": "Сервис парк",
+   "seoname": "servis_park",
+   "адрес": "просп. Патриотов, 47",
+   "координаты": [
+    39.109092,
+    51.64618
+   ],
+   "рейтинг": 5,
+   "оценок": 327,
+   "отзывов": 233,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://servispark36.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-05-06"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_park/152216269922/",
+   "последний_отзыв": "2026-10-24",
+   "отзывов_за_12_мес_из_загруженных": 35,
+   "загружено_дат": 59
+  },
+  {
+   "id": "26923110263",
+   "название": "Фим-моторс",
+   "seoname": "fim_motors",
+   "адрес": "ул. Гайдара, 1",
+   "координаты": [
+    39.143,
+    51.677752
+   ],
+   "рейтинг": 5,
+   "оценок": 187,
+   "отзывов": 146,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://fim-motors.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (909) 213-77-74",
+    "+7 (980) 535-79-49",
+    "8 (800) 101-31-23"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "kaspi_red",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/fim_motors/26923110263/",
+   "последний_отзыв": "2026-10-24",
+   "отзывов_за_12_мес_из_загруженных": 18,
+   "загружено_дат": 91
+  },
+  {
+   "id": "148189435337",
+   "название": "Дг сервис",
+   "seoname": "dg_servis",
+   "адрес": "ул. Антонова-Овсеенко, 16Б",
+   "координаты": [
+    39.13057,
+    51.702662
+   ],
+   "рейтинг": 5,
+   "оценок": 140,
+   "отзывов": 129,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (951) 561-91-45"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "injector_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dg_servis/148189435337/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 31,
+   "загружено_дат": 59
+  },
+  {
+   "id": "184280447420",
+   "название": "СОКОЛ-Авто",
+   "seoname": "sokol_avto",
+   "адрес": "ул. Лебедева, 10М, стр. 5",
+   "координаты": [
+    39.22699,
+    51.62263
+   ],
+   "рейтинг": 4.9,
+   "оценок": 177,
+   "отзывов": 119,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 415-33-31",
+    "+7 (901) 993-93-30"
+   ],
+   "часы": "вт-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "экспресс-пункт замены масла"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sokol_avto/184280447420/",
+   "последний_отзыв": "2026-10-22",
+   "отзывов_за_12_мес_из_загруженных": 25,
+   "загружено_дат": 71
+  },
+  {
+   "id": "196803411519",
+   "название": "Автотехцентр на Конструкторов",
+   "seoname": "avtotekhtsentr_na_konstruktorov",
+   "адрес": "ул. Конструкторов, 60А",
+   "координаты": [
+    39.16434,
+    51.663793
+   ],
+   "рейтинг": 4.8,
+   "оценок": 240,
+   "отзывов": 111,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (900) 962-26-48",
+    "+7 (952) 953-35-38",
+    "+7 (952) 953-36-61"
+   ],
+   "часы": "пн-пт 09:00–21:00; сб,вс 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "car_park",
+    "car_wash",
+    "preliminary_registration",
+    "self_service_car_wash",
+    "street_entrance",
+    "tire_fitting",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotekhtsentr_na_konstruktorov/196803411519/",
+   "последний_отзыв": "2026-08-13",
+   "отзывов_за_12_мес_из_загруженных": 3,
+   "загружено_дат": 53
+  },
+  {
+   "id": "36299839002",
+   "название": "Универсал-Авто",
+   "seoname": "universal_avto",
+   "адрес": "просп. Труда, 48Ш",
+   "координаты": [
+    39.169218,
+    51.678665
+   ],
+   "рейтинг": 4.6,
+   "оценок": 255,
+   "отзывов": 101,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://universalavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (965) 230-11-25",
+    "+7 (473) 212-11-48",
+    "+7 (952) 956-39-28"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "gas_stops",
+    "generators",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/universal_avto/36299839002/",
+   "последний_отзыв": "2026-09-07",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 68
+  },
+  {
+   "id": "82420526493",
+   "название": "Автоэксперт",
+   "seoname": "avtoekspert",
+   "адрес": "ул. Героев Сибиряков, 4В",
+   "координаты": [
+    39.129401,
+    51.661674
+   ],
+   "рейтинг": 4.7,
+   "оценок": 177,
+   "отзывов": 100,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://автоэксперт36.рф/"
+   ],
+   "телефоны": [
+    "+7 (980) 113-25-47"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoekspert/82420526493/",
+   "последний_отзыв": "2026-11-02",
+   "отзывов_за_12_мес_из_загруженных": 25,
+   "загружено_дат": 76
+  },
+  {
+   "id": "1317217971",
+   "название": "Стошечка.рф",
+   "seoname": "stoshechka_rf",
+   "адрес": "просп. Патриотов, 17/3",
+   "координаты": [
+    39.133593,
+    51.638898
+   ],
+   "рейтинг": 4.3,
+   "оценок": 175,
+   "отзывов": 98,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://стошечка.рф/"
+   ],
+   "телефоны": [
+    "+7 (903) 855-88-33",
+    "+7 (960) 129-67-37"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "freight_car_service",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/stoshechka_rf/1317217971/",
+   "последний_отзыв": "2026-09-25",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 53
+  },
+  {
+   "id": "59397678853",
+   "название": "Авторемонт",
+   "seoname": "avtoremont",
+   "адрес": "ул. Пирогова, 69",
+   "координаты": [
+    39.163755,
+    51.660166
+   ],
+   "рейтинг": 4.7,
+   "оценок": 178,
+   "отзывов": 77,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (900) 954-70-35"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автоэкспертиза, оценка автомобилей"
+   ],
+   "признаки": [
+    "parking_disabled",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont/59397678853/",
+   "последний_отзыв": "2026-07-27",
+   "отзывов_за_12_мес_из_загруженных": 2,
+   "загружено_дат": 48
+  },
+  {
+   "id": "1399030141",
+   "название": "Gaz Про",
+   "seoname": "gaz_pro",
+   "адрес": "просп. Патриотов, 11А",
+   "координаты": [
+    39.139362,
+    51.64248
+   ],
+   "рейтинг": 4.5,
+   "оценок": 86,
+   "отзывов": 55,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://awmgaz.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-44-55",
+    "+7 (908) 141-75-11"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gaz_pro/1399030141/",
+   "последний_отзыв": "2026-10-03",
+   "отзывов_за_12_мес_из_загруженных": 4,
+   "загружено_дат": 57
+  },
+  {
+   "id": "60403065309",
+   "название": "Автосервис136",
+   "seoname": "avtoservis136",
+   "адрес": "ул. Антонова-Овсеенко, 30",
+   "координаты": [
+    39.135186,
+    51.706408
+   ],
+   "рейтинг": 5,
+   "оценок": 53,
+   "отзывов": 50,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://автосервис-136.рф/"
+   ],
+   "телефоны": [
+    "+7 (960) 122-32-32"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis136/60403065309/",
+   "последний_отзыв": "2026-07-01",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 44
+  },
+  {
+   "id": "1386930404",
+   "название": "Автор",
+   "seoname": "avtor",
+   "адрес": "ул. Новикова, 4А",
+   "координаты": [
+    39.236038,
+    51.618363
+   ],
+   "рейтинг": 4.4,
+   "оценок": 110,
+   "отзывов": 46,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 268-97-40"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "payment_by_credit_card",
+    "pickup",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtor/1386930404/",
+   "последний_отзыв": "2026-10-29",
+   "отзывов_за_12_мес_из_загруженных": 6,
+   "загружено_дат": 44
+  },
+  {
+   "id": "38481786040",
+   "название": "СПС! Авто",
+   "seoname": "sps_avto",
+   "адрес": "Острогожская ул., 150",
+   "координаты": [
+    39.177865,
+    51.613726
+   ],
+   "рейтинг": 5,
+   "оценок": 47,
+   "отзывов": 35,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://spsauto.su/"
+   ],
+   "телефоны": [
+    "+7 (960) 107-88-45",
+    "+7 (473) 300-66-38",
+    "+7 (473) 300-66-25"
+   ],
+   "часы": "пн-пт 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автоподбор",
+    "автосвет"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sps_avto/38481786040/",
+   "последний_отзыв": "2026-11-09",
+   "отзывов_за_12_мес_из_загруженных": 13,
+   "загружено_дат": 53
+  },
+  {
+   "id": "160635079231",
+   "название": "Good Master",
+   "seoname": "good_master",
+   "адрес": "ул. Ломоносова, 114/10Г",
+   "координаты": [
+    39.200273,
+    51.729472
+   ],
+   "рейтинг": 4.9,
+   "оценок": 47,
+   "отзывов": 28,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (980) 538-41-11"
+   ],
+   "часы": "ежедневно, 09:00–00:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "toilet",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/good_master/160635079231/",
+   "последний_отзыв": "2025-11-22",
+   "отзывов_за_12_мес_из_загруженных": 2,
+   "загружено_дат": 52
+  },
+  {
+   "id": "219904859595",
+   "название": "Автосервис М4 492км",
+   "seoname": "avtoservis_m4_492km",
+   "адрес": "СНТ Искра, 86",
+   "координаты": [
+    39.213744,
+    51.847857
+   ],
+   "рейтинг": 5,
+   "оценок": 30,
+   "отзывов": 27,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoservis-m4-492km.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (960) 117-00-01",
+    "+7 (951) 878-94-93"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "guarantee",
+    "heater_flushing",
+    "home_visit",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "termobudki",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "turbine repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_m4_492km/219904859595/"
+  },
+  {
+   "id": "93264625892",
+   "название": "Дока",
+   "seoname": "doka",
+   "адрес": "Монтажный пр., 16А",
+   "координаты": [
+    39.288771,
+    51.647096
+   ],
+   "рейтинг": 4.3,
+   "оценок": 117,
+   "отзывов": 21,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://hyundai-doka.ru/",
+    "https://anm36.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 279-72-56",
+    "+7 (900) 308-67-03"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/doka/93264625892/"
+  },
+  {
+   "id": "116511956323",
+   "название": "Атлантавто",
+   "seoname": "atlantavto",
+   "адрес": "Холмистая ул., 50",
+   "координаты": [
+    39.138868,
+    51.669929
+   ],
+   "рейтинг": 4.6,
+   "оценок": 25,
+   "отзывов": 20,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://trakservis.com/"
+   ],
+   "телефоны": [
+    "+7 (910) 245-52-78",
+    "+7 (473) 224-24-00"
+   ],
+   "часы": "пн-пт 08:00–17:00, перерыв 12:00–13:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "field_service",
+    "freight_car_service",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/atlantavto/116511956323/"
+  },
+  {
+   "id": "75354237326",
+   "название": "Autotime",
+   "seoname": "autotime",
+   "адрес": "Кольцовская ул., 56Д",
+   "координаты": [
+    39.187479,
+    51.665174
+   ],
+   "рейтинг": 4.8,
+   "оценок": 28,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://autotime-koltsovskaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (910) 732-19-42",
+    "+7 (473) 232-19-42"
+   ],
+   "часы": "пн-пт 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "pickup",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autotime/75354237326/"
+  },
+  {
+   "id": "106922665406",
+   "название": "АврораАвто-Аватр",
+   "seoname": "avroraavto_avatr",
+   "адрес": "Дорожная ул., 12, Воронеж",
+   "координаты": [
+    39.150913,
+    51.664112
+   ],
+   "рейтинг": 4.7,
+   "оценок": 26,
+   "отзывов": 18,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avatr-avroraavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (499) 239-95-74",
+    "+7 (473) 278-85-85"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "bike_parking",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "leasing_registration",
+    "loan_processing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "registration_inspection",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avroraavto_avatr/106922665406/"
+  },
+  {
+   "id": "65925099423",
+   "название": "АвтоТех36",
+   "seoname": "avtotekh36",
+   "адрес": "ул. Лебедева, 12",
+   "координаты": [
+    39.231513,
+    51.622936
+   ],
+   "рейтинг": 4.7,
+   "оценок": 18,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoteh36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (980) 340-54-45"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotekh36/65925099423/"
+  },
+  {
+   "id": "134666698320",
+   "название": "КатВыхлоп",
+   "seoname": "katvykhlop",
+   "адрес": "ул. Полины Осипенко, 29",
+   "координаты": [
+    39.248527,
+    51.642832
+   ],
+   "рейтинг": 4.6,
+   "оценок": 11,
+   "отзывов": 10,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://katvihlop.ru/"
+   ],
+   "телефоны": [
+    "+7 (980) 232-13-13",
+    "+7 (919) 177-46-76"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "студия тюнинга"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "home_visit",
+    "hybrid_car_repair",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/katvykhlop/134666698320/"
+  },
+  {
+   "id": "44635530864",
+   "название": "Citroen Автоград плюс",
+   "seoname": "citroen_avtograd_plyus",
+   "адрес": "Ленинский просп., 156",
+   "координаты": [
+    39.267778,
+    51.685797
+   ],
+   "рейтинг": 4.3,
+   "оценок": 30,
+   "отзывов": 10,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://citroen-avtogradplus.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 200-05-05",
+    "+7 (473) 262-05-70"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "продажа автомобилей с пробегом"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/citroen_avtograd_plyus/44635530864/"
+  },
+  {
+   "id": "24837069976",
+   "название": "LedProduction studio",
+   "seoname": "ledproduction_studio",
+   "адрес": "Северо-Восточный жилой район, территория потребительского автогаражного кооператива Рубин-7, 486",
+   "координаты": [
+    39.289426,
+    51.70283
+   ],
+   "рейтинг": 4.1,
+   "оценок": 3,
+   "отзывов": 2,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://ledproduction-studio.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (980) 092-43-24",
+    "+7 (995) 036-26-67"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосвет",
+    "студия тюнинга"
+   ],
+   "признаки": [
+    "additional_equipment_installation",
+    "car_park",
+    "chip_tuning",
+    "delivery",
+    "gift_certificate",
+    "guarantee",
+    "preliminary_registration",
+    "repairs",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ledproduction_studio/24837069976/"
+  },
+  {
+   "id": "194855420951",
+   "название": "ТехЭксперт",
+   "seoname": "tekhekspert",
+   "адрес": "ул. Димитрова, 64А",
+   "координаты": [
+    39.253476,
+    51.67135
+   ],
+   "рейтинг": 3.4,
+   "оценок": 5,
+   "отзывов": 1,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://tehekspert-ulica-dimitrova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 223-78-60"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "elevator_wheelchair_accessible",
+    "engine_endoscopy",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "ramp",
+    "repair_dsg",
+    "sandblasting",
+    "self_service_car_wash",
+    "termobudki",
+    "thickness_gauge_checking",
+    "toilet",
+    "toilet_for_disabled",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhekspert/194855420951/"
+  },
+  {
+   "id": "65870863033",
+   "название": "Avatr",
+   "seoname": "avatr",
+   "адрес": "Юбилейная ул., 4, д. Цна",
+   "координаты": [
+    27.588678,
+    53.972122
+   ],
+   "рейтинг": 5,
+   "оценок": 32,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avatr.by/"
+   ],
+   "телефоны": [
+    "+375 29 355-00-11"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "электромобили, продажа и сервис"
+   ],
+   "признаки": [
+    "authorized_service",
+    "payment_by_credit_card",
+    "test_drive"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avatr/65870863033/",
+   "найдено_по": "avatr сервис Советский район"
+  }
+ ],
+ "расширено_по_районам": true
+}

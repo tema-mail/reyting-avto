@@ -1,0 +1,91 @@
+{
+ "ниша": "Сервис Lynk & Co",
+ "ключ": "servis-lynk-co",
+ "запросы": [
+  "lynk co сервис",
+  "lynk co ремонт",
+  "lynk co техническое обслуживание"
+ ],
+ "найдено_в_яндексе": {
+  "lynk co сервис": 1,
+  "lynk co ремонт": 1,
+  "lynk co техническое обслуживание": 1
+ },
+ "дата_съёма": "2026-11-22",
+ "источник": "Яндекс Карты, поиск по Воронежу (регион 193)",
+ "город": "voronezh",
+ "компании": [
+  {
+   "id": "222160734327",
+   "название": "Авилон Lynk & Co",
+   "seoname": "avilon_lynk_co",
+   "адрес": "Волгоградский просп., 43, корп. 2, Москва",
+   "координаты": [
+    37.719561,
+    55.713562
+   ],
+   "рейтинг": 4.7,
+   "оценок": 67,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://lynkco-avilon.ru/"
+   ],
+   "телефоны": [
+    "+7 (495) 153-33-47"
+   ],
+   "часы": "ежедневно, 09:00–21:40",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "bike_parking",
+    "body_repair",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "cars_for_order",
+    "certified_service",
+    "elevator_wheelchair_accessible",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avilon_lynk_co/222160734327/",
+   "последний_отзыв": "2025-02-20",
+   "отзывов_за_12_мес_из_загруженных": 0,
+   "загружено_дат": 39
+  }
+ ]
+}

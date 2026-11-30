@@ -1,0 +1,5418 @@
+{
+ "ниша": "Автомойки",
+ "ключ": "avtomoyki",
+ "запросы": [
+  "автомойка"
+ ],
+ "найдено_в_яндексе": {
+  "автомойка": 55,
+  "автомойка Железнодорожный район": 47,
+  "автомойка Коминтерновский район": 56,
+  "автомойка Левобережный район": 56,
+  "автомойка Ленинский район": 44,
+  "автомойка Советский район": 60,
+  "автомойка Центральный район": 62
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Воронежу (регион 193)",
+ "город": "voronezh",
+ "компании": [
+  {
+   "id": "15921430280",
+   "название": "Автомойка на Хользунова",
+   "seoname": "avtomoyka_na_kholzunova",
+   "адрес": "Рязанская ул., 117",
+   "координаты": [
+    39.152527,
+    51.701062
+   ],
+   "рейтинг": 4,
+   "оценок": 1436,
+   "отзывов": 681,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://хользунова.рф/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-28-14",
+    "+7 (473) 229-42-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_waxing",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_na_kholzunova/15921430280/",
+   "последний_отзыв": "2026-10-17",
+   "отзывов_за_12_мес_из_загруженных": 29,
+   "загружено_дат": 49
+  },
+  {
+   "id": "1639933710",
+   "название": "Автомойка № 1",
+   "seoname": "avtomoyka_1",
+   "адрес": "ул. Свободы, 87",
+   "координаты": [
+    39.170915,
+    51.666969
+   ],
+   "рейтинг": 4.5,
+   "оценок": 866,
+   "отзывов": 382,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://moika1.ru/"
+   ],
+   "телефоны": [
+    "+7 (950) 776-02-04",
+    "+7 (473) 258-35-03",
+    "+7 (900) 945-75-00"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "шиномонтаж",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "call_button",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_1/1639933710/",
+   "последний_отзыв": "2026-11-02",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 54
+  },
+  {
+   "id": "1045959330",
+   "название": "Дубрава",
+   "seoname": "dubrava",
+   "адрес": "Московский просп., 102В",
+   "координаты": [
+    39.184819,
+    51.712732
+   ],
+   "рейтинг": 4.4,
+   "оценок": 711,
+   "отзывов": 344,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://дубравакомплекс.рф/autocomplex"
+   ],
+   "телефоны": [
+    "+7 (952) 952-38-40",
+    "+7 (473) 290-72-90",
+    "+7 (952) 951-90-42"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dubrava/1045959330/",
+   "последний_отзыв": "2026-10-29",
+   "отзывов_за_12_мес_из_загруженных": 54,
+   "загружено_дат": 61
+  },
+  {
+   "id": "17207559929",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "ул. Софьи Перовской, 1, Воронеж",
+   "координаты": [
+    39.217262,
+    51.660919
+   ],
+   "рейтинг": 4.3,
+   "оценок": 867,
+   "отзывов": 332,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/17207559929/",
+   "последний_отзыв": "2026-09-04",
+   "отзывов_за_12_мес_из_загруженных": 11,
+   "загружено_дат": 89
+  },
+  {
+   "id": "1019635292",
+   "название": "Техцентр на Казарменном 13",
+   "seoname": "tekhtsentr_na_kazarmennom_13",
+   "адрес": "Казарменный пер., 13",
+   "координаты": [
+    39.183662,
+    51.642723
+   ],
+   "рейтинг": 4.6,
+   "оценок": 562,
+   "отзывов": 291,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 240-20-90",
+    "+7 (473) 240-48-04",
+    "+7 (473) 240-09-99",
+    "+7 (473) 291-83-89",
+    "+7 (473) 230-33-44"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "good_place",
+    "guarantee",
+    "hinged_equipment",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhtsentr_na_kazarmennom_13/1019635292/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 38,
+   "загружено_дат": 87
+  },
+  {
+   "id": "1807184016",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Героев Сибиряков, 20Д",
+   "координаты": [
+    39.135679,
+    51.655487
+   ],
+   "рейтинг": 4.9,
+   "оценок": 541,
+   "отзывов": 260,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomojka-ulitsa-geroev-sibirjakov.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (473) 202-99-76"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "cafe",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/1807184016/",
+   "последний_отзыв": "2026-11-04",
+   "отзывов_за_12_мес_из_загруженных": 24,
+   "загружено_дат": 82
+  },
+  {
+   "id": "136075003605",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "просп. Труда, 107А",
+   "координаты": [
+    39.171203,
+    51.676421
+   ],
+   "рейтинг": 4.8,
+   "оценок": 375,
+   "отзывов": 252,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 210-03-55",
+    "+7 (991) 327-51-78",
+    "+7 (951) 857-03-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "disable_photopoi",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/136075003605/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 27,
+   "загружено_дат": 85
+  },
+  {
+   "id": "154390937260",
+   "название": "Мой Drive",
+   "seoname": "moy_drive",
+   "адрес": "ул. Урицкого, 48Б",
+   "координаты": [
+    39.20455,
+    51.683551
+   ],
+   "рейтинг": 4.7,
+   "оценок": 522,
+   "отзывов": 237,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 238-35-55",
+    "+7 (473) 238-35-51",
+    "+7 (473) 239-77-80"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "car_valeting",
+    "car_waxing",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_drive/154390937260/",
+   "последний_отзыв": "2026-10-10",
+   "отзывов_за_12_мес_из_загруженных": 9,
+   "загружено_дат": 48
+  },
+  {
+   "id": "30429666379",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Ленинградская ул., 56/1",
+   "координаты": [
+    39.248277,
+    51.657167
+   ],
+   "рейтинг": 4.4,
+   "оценок": 545,
+   "отзывов": 234,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (977) 089-80-66"
+   ],
+   "часы": "ежедневно, 08:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/30429666379/",
+   "последний_отзыв": "2026-10-23",
+   "отзывов_за_12_мес_из_загруженных": 11,
+   "загружено_дат": 49
+  },
+  {
+   "id": "1294461685",
+   "название": "Аква Драйв",
+   "seoname": "akva_drayv",
+   "адрес": "Выборгская ул., 37А, Воронеж",
+   "координаты": [
+    39.209839,
+    51.639398
+   ],
+   "рейтинг": 4.2,
+   "оценок": 490,
+   "отзывов": 209,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 260-66-55",
+    "+7 (920) 440-09-00"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/akva_drayv/1294461685/",
+   "последний_отзыв": "2026-10-25",
+   "отзывов_за_12_мес_из_загруженных": 9,
+   "загружено_дат": 49
+  },
+  {
+   "id": "52605629104",
+   "название": "Bq",
+   "seoname": "bq",
+   "адрес": "пер. Специалистов, 2",
+   "координаты": [
+    39.175649,
+    51.666628
+   ],
+   "рейтинг": 4.4,
+   "оценок": 396,
+   "отзывов": 200,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 206-61-06"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "access_by_agreement",
+    "cafe",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bq/52605629104/",
+   "последний_отзыв": "2026-09-29",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 66
+  },
+  {
+   "id": "67991072535",
+   "название": "У Северной Короны",
+   "seoname": "u_severnoy_korony",
+   "адрес": "ул. Владимира Невского, 25А/2, Воронеж",
+   "координаты": [
+    39.160872,
+    51.718525
+   ],
+   "рейтинг": 4.3,
+   "оценок": 362,
+   "отзывов": 167,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 211-79-96"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/u_severnoy_korony/67991072535/",
+   "последний_отзыв": "2026-11-07",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 56
+  },
+  {
+   "id": "8390790925",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "Кольцовская ул., 24Б",
+   "координаты": [
+    39.200336,
+    51.67582
+   ],
+   "рейтинг": 4.6,
+   "оценок": 286,
+   "отзывов": 144,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "good_place",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/8390790925/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 19,
+   "загружено_дат": 81
+  },
+  {
+   "id": "1382070719",
+   "название": "Мойка на кольце",
+   "seoname": "moyka_na_koltse",
+   "адрес": "ул. Матросова, 73",
+   "координаты": [
+    39.170701,
+    51.635796
+   ],
+   "рейтинг": 4.2,
+   "оценок": 269,
+   "отзывов": 135,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (950) 771-45-69",
+    "+7 (910) 347-17-13"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "car_valeting",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moyka_na_koltse/1382070719/",
+   "последний_отзыв": "2026-09-14",
+   "отзывов_за_12_мес_из_загруженных": 13,
+   "загружено_дат": 48
+  },
+  {
+   "id": "179976968584",
+   "название": "Автомойка на Урицкого",
+   "seoname": "avtomoyka_na_uritskogo",
+   "адрес": "Федеративный пер., 6А",
+   "координаты": [
+    39.20702,
+    51.682433
+   ],
+   "рейтинг": 4.9,
+   "оценок": 169,
+   "отзывов": 123,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (908) 133-19-11"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_na_uritskogo/179976968584/",
+   "последний_отзыв": "2026-10-10",
+   "отзывов_за_12_мес_из_загруженных": 41,
+   "загружено_дат": 79
+  },
+  {
+   "id": "178529634599",
+   "название": "Ducky Duck Detailing",
+   "seoname": "ducky_duck_detailing",
+   "адрес": "Краснодонская ул., 27А",
+   "координаты": [
+    39.145867,
+    51.680302
+   ],
+   "рейтинг": 5,
+   "оценок": 175,
+   "отзывов": 121,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.duckyduckdetailing.ru/"
+   ],
+   "телефоны": [
+    "+7 (960) 107-86-30",
+    "+7 (951) 865-96-40"
+   ],
+   "часы": "пн-пт 10:00–19:00; сб 10:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автомойка"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "autovinil",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ducky_duck_detailing/178529634599/"
+  },
+  {
+   "id": "1022425584",
+   "название": "ОтличнаяАвтоМойка",
+   "seoname": "otlichnayaavtomoyka",
+   "адрес": "пер. Отличников, 83",
+   "координаты": [
+    39.262148,
+    51.626127
+   ],
+   "рейтинг": 4.4,
+   "оценок": 267,
+   "отзывов": 108,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 229-02-20",
+    "+7 (960) 130-02-00"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "чистка ковров",
+    "химчистка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "bio_cleaning",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wet_cleaning",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/otlichnayaavtomoyka/1022425584/"
+  },
+  {
+   "id": "1715625868",
+   "название": "Детейлинг на Казарменном",
+   "seoname": "deteyling_na_kazarmennom",
+   "адрес": "Казарменный пер., 13/1",
+   "координаты": [
+    39.183895,
+    51.642543
+   ],
+   "рейтинг": 4.6,
+   "оценок": 196,
+   "отзывов": 98,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://kazarma13.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 240-09-99",
+    "+7 (900) 955-01-10"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "antichrome",
+    "autovinil",
+    "cafe",
+    "car_armoring",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "ceiling_cleaning",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "taxi_car_wrapping",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/deteyling_na_kazarmennom/1715625868/"
+  },
+  {
+   "id": "209397413383",
+   "название": "Riverside",
+   "seoname": "riverside",
+   "адрес": "ул. Героев Революции, 136Б, корп. 2",
+   "координаты": [
+    39.229158,
+    51.694169
+   ],
+   "рейтинг": 5,
+   "оценок": 137,
+   "отзывов": 94,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://riverside-detailing.ru/"
+   ],
+   "телефоны": [
+    "+7 (962) 331-27-90"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автомойка"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "autovinil",
+    "cafe",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "taxi_car_wrapping",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/riverside/209397413383/"
+  },
+  {
+   "id": "74363187559",
+   "название": "S&r Detailing",
+   "seoname": "s_r_detailing",
+   "адрес": "ул. Коммунаров, 24А, Воронеж",
+   "координаты": [
+    39.223589,
+    51.678873
+   ],
+   "рейтинг": 5,
+   "оценок": 139,
+   "отзывов": 92,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (980) 232-00-42",
+    "+7 (980) 242-00-42"
+   ],
+   "часы": "ср-вс 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "bike_parking",
+    "cafe",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/s_r_detailing/74363187559/"
+  },
+  {
+   "id": "194973971748",
+   "название": "Аларм Авто",
+   "seoname": "alarm_avto",
+   "адрес": "ул. Революции 1905 года, 82И",
+   "координаты": [
+    39.181027,
+    51.662166
+   ],
+   "рейтинг": 4.8,
+   "оценок": 165,
+   "отзывов": 64,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://alarmautovrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 228-91-00",
+    "+7 (903) 858-91-00"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–13:50",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "тонирование автостёкол",
+    "автосигнализация"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "armoring_headlights",
+    "car_park",
+    "car_valeting",
+    "carbon_fiber_lamination",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "installation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repairs",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/alarm_avto/194973971748/"
+  },
+  {
+   "id": "11376953428",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Кольцовская ул., 35",
+   "координаты": [
+    39.191548,
+    51.666838
+   ],
+   "рейтинг": 4,
+   "оценок": 105,
+   "отзывов": 55,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 257-93-33",
+    "+7 (473) 228-77-21",
+    "+7 (903) 858-77-21"
+   ],
+   "часы": "ежедневно, 09:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "cafe",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/11376953428/"
+  },
+  {
+   "id": "227086737296",
+   "название": "Hpd studio",
+   "seoname": "hpd_studio",
+   "адрес": "Пушкинская ул., 8, Воронеж",
+   "координаты": [
+    39.196568,
+    51.66195
+   ],
+   "рейтинг": 5,
+   "оценок": 59,
+   "отзывов": 51,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://hpd-detailing.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (900) 300-90-50"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "автоателье",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "bike_parking",
+    "cafe",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "elevator_wheelchair_accessible",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "ramp",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/hpd_studio/227086737296/"
+  },
+  {
+   "id": "14449481029",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Воронеж, улица Грамши",
+   "координаты": [
+    39.191698,
+    51.634351
+   ],
+   "рейтинг": 4.3,
+   "оценок": 116,
+   "отзывов": 48,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 118-59-50"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/14449481029/"
+  },
+  {
+   "id": "183838979821",
+   "название": "Буль-буль",
+   "seoname": "bul_bul",
+   "адрес": "ул. Остужева, 27, Воронеж",
+   "координаты": [
+    39.27101,
+    51.681705
+   ],
+   "рейтинг": 4.9,
+   "оценок": 57,
+   "отзывов": 47,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 287-69-00",
+    "+7 (960) 109-91-31"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bul_bul/183838979821/"
+  },
+  {
+   "id": "1796173148",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Рокоссовского, 42, Воронеж",
+   "координаты": [
+    39.275763,
+    51.703462
+   ],
+   "рейтинг": 4.9,
+   "оценок": 805,
+   "отзывов": 457,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [],
+   "часы": "ежедневно, 08:30–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_polishing",
+    "car_waxing",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/1796173148/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "218789236063",
+   "название": "РСА",
+   "seoname": "rsa",
+   "адрес": "ул. Богдана Хмельницкого, 73А",
+   "координаты": [
+    39.275696,
+    51.713362
+   ],
+   "рейтинг": 5,
+   "оценок": 276,
+   "отзывов": 178,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://rsaavtomoika.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (903) 651-96-69"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rsa/218789236063/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "19770906256",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Ленинский просп., 176М",
+   "координаты": [
+    39.276163,
+    51.702592
+   ],
+   "рейтинг": 3.6,
+   "оценок": 65,
+   "отзывов": 40,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "self_service_car_wash",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/19770906256/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "85818817520",
+   "название": "АвтоКомплекс",
+   "seoname": "avtokompleks",
+   "адрес": "ул. Панфилова, 8",
+   "координаты": [
+    39.262342,
+    51.732482
+   ],
+   "рейтинг": 5,
+   "оценок": 434,
+   "отзывов": 210,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtokompleks36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 417-47-77"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автосервис, автотехцентр",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "access_by_agreement",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "good_place",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "tire_fitting",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtokompleks/85818817520/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "200416384424",
+   "название": "Чисто и Точка",
+   "seoname": "chisto_i_tochka",
+   "адрес": "Ржевская ул., 25Е",
+   "координаты": [
+    39.279317,
+    51.668298
+   ],
+   "рейтинг": 5,
+   "оценок": 380,
+   "отзывов": 241,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://detailing36.ru/"
+   ],
+   "телефоны": [
+    "+7 (920) 220-74-17",
+    "+7 (952) 102-61-37",
+    "+7 (900) 957-22-34"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "ceiling_cleaning",
+    "gift_certificate",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/chisto_i_tochka/200416384424/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "42262681400",
+   "название": "Мой Сам",
+   "seoname": "moy_sam",
+   "адрес": "Ленинский просп., 166Е",
+   "координаты": [
+    39.267364,
+    51.689558
+   ],
+   "рейтинг": 4.4,
+   "оценок": 480,
+   "отзывов": 189,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "payment_from_car",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/42262681400/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "9066390645",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "Ленинский просп., 126А",
+   "координаты": [
+    39.2568,
+    51.674872
+   ],
+   "рейтинг": 4.3,
+   "оценок": 115,
+   "отзывов": 63,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 955-67-12",
+    "+7 (951) 857-03-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_waxing",
+    "disable_captions",
+    "gift_certificate",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "ramp",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/9066390645/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "117977554946",
+   "название": "Автотехмастер",
+   "seoname": "avtotekhmaster",
+   "адрес": "Ленинский просп., 174Р",
+   "координаты": [
+    39.275164,
+    51.698886
+   ],
+   "рейтинг": 4.3,
+   "оценок": 96,
+   "отзывов": 49,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://www.chirol.ru/",
+    "http://www.chirol.ru/atm_autoservice.htm"
+   ],
+   "телефоны": [
+    "+7 (473) 260-65-24",
+    "+7 (473) 290-35-55",
+    "+7 (920) 400-83-08"
+   ],
+   "часы": "ежедневно, 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "automatic_door",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "doubloons_loyalty_card",
+    "freight_car_service",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotekhmaster/117977554946/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "184138027598",
+   "название": "Виннер-В",
+   "seoname": "vinner_v",
+   "адрес": "Ленинский просп., 156",
+   "координаты": [
+    39.267252,
+    51.686082
+   ],
+   "рейтинг": 4.3,
+   "оценок": 343,
+   "отзывов": 102,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vinner-v.ru/"
+   ],
+   "телефоны": [
+    "+7 (960) 135-66-55",
+    "+7 (473) 227-97-00"
+   ],
+   "часы": "ежедневно, 08:30–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "electric car charging station",
+    "field_service",
+    "guarantee",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "removing_dents_without_painting",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "toilet_for_disabled",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vinner_v/184138027598/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "31035450428",
+   "название": "Motor Family's Detailing",
+   "seoname": "motor_family_s_detailing",
+   "адрес": "ул. Рокоссовского, 67/3",
+   "координаты": [
+    39.276364,
+    51.704038
+   ],
+   "рейтинг": 5,
+   "оценок": 44,
+   "отзывов": 40,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (929) 006-29-92",
+    "+7 (952) 555-72-94"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "тонирование автостёкол",
+    "автомойка"
+   ],
+   "признаки": [
+    "car_park",
+    "car_valeting",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor_family_s_detailing/31035450428/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "180377902753",
+   "название": "Скиф",
+   "seoname": "skif",
+   "адрес": "ул. Старых Большевиков, 45",
+   "координаты": [
+    39.251834,
+    51.67689
+   ],
+   "рейтинг": 4.2,
+   "оценок": 138,
+   "отзывов": 59,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 858-84-08"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/skif/180377902753/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "174607200036",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "ул. Димитрова, 91А",
+   "координаты": [
+    39.272068,
+    51.672901
+   ],
+   "рейтинг": 4.4,
+   "оценок": 495,
+   "отзывов": 163,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/174607200036/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "1498323750",
+   "название": "Чисто и точка",
+   "seoname": "chisto_i_tochka",
+   "адрес": "Ленинградская ул., 2А, корп. 2",
+   "координаты": [
+    39.256973,
+    51.67412
+   ],
+   "рейтинг": 0,
+   "оценок": 228,
+   "отзывов": 237,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 294-72-00",
+    "+7 (952) 102-61-37",
+    "+7 (920) 220-74-17"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "anti_gravity_film",
+    "aquablasting",
+    "bike_parking",
+    "cafe",
+    "call_button",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "carbon_fiber_lamination",
+    "chrome_plating",
+    "gift_certificate",
+    "glass_polishing",
+    "kaspi_red",
+    "leather_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet_for_disabled",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "permanent-closed",
+   "карточка": "https://yandex.ru/maps/org/chisto_i_tochka/1498323750/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "157738455540",
+   "название": "Мой Сам",
+   "seoname": "moy_sam",
+   "адрес": "Ленинский просп., 184Д",
+   "координаты": [
+    39.27709,
+    51.708354
+   ],
+   "рейтинг": 4.5,
+   "оценок": 219,
+   "отзывов": 73,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "payment_from_car",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/157738455540/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "1697966409",
+   "название": "Автомойка 999",
+   "seoname": "avtomoyka_999",
+   "адрес": "Ленинский просп., 184Б",
+   "координаты": [
+    39.27708,
+    51.708002
+   ],
+   "рейтинг": 3.7,
+   "оценок": 60,
+   "отзывов": 29,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (952) 950-78-78"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_valeting",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_999/1697966409/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "4984897930",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Панфилова, 20/1",
+   "координаты": [
+    39.264278,
+    51.732975
+   ],
+   "рейтинг": 3.8,
+   "оценок": 72,
+   "отзывов": 27,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 738-73-30",
+    "+7 (950) 778-11-42"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/4984897930/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "1858197364",
+   "название": "Motor",
+   "seoname": "motor",
+   "адрес": "ул. Остужева, 56/2",
+   "координаты": [
+    39.28572,
+    51.679279
+   ],
+   "рейтинг": 4,
+   "оценок": 147,
+   "отзывов": 89,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (930) 423-23-43"
+   ],
+   "часы": "ежедневно, 07:00–23:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_waxing",
+    "disable_photopoi",
+    "doubloons_loyalty_card",
+    "gift_certificate",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "self_service_car_wash",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "toilet_for_disabled",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor/1858197364/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "109386990760",
+   "название": "Грузовая автомойка",
+   "seoname": "gruzovaya_avtomoyka",
+   "адрес": "Дорожная ул., 17, село Бабяково",
+   "координаты": [
+    39.376005,
+    51.698855
+   ],
+   "рейтинг": 4.4,
+   "оценок": 90,
+   "отзывов": 45,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://gruzovaja-avtomojka-dorozhnaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (950) 766-74-41"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovaya_avtomoyka/109386990760/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "89047936447",
+   "название": "Ds 36",
+   "seoname": "ds_36",
+   "адрес": "пер. Димитрова, 25, Воронеж",
+   "координаты": [
+    39.270778,
+    51.66373
+   ],
+   "рейтинг": 5,
+   "оценок": 268,
+   "отзывов": 163,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 137-77-11"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "anti_gravity_film",
+    "antichrome",
+    "bike_parking",
+    "cafe",
+    "call_button",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "leather_repair",
+    "ozonation",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet_for_disabled",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ds_36/89047936447/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "235557615446",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "ул. Брусилова, 4Е",
+   "координаты": [
+    39.256151,
+    51.662941
+   ],
+   "рейтинг": 4.6,
+   "оценок": 1139,
+   "отзывов": 452,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/235557615446/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "1244472361",
+   "название": "Империя Авто",
+   "seoname": "imperiya_avto",
+   "адрес": "Ленинский просп., 172В",
+   "координаты": [
+    39.271223,
+    51.691929
+   ],
+   "рейтинг": 4.8,
+   "оценок": 220,
+   "отзывов": 140,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://iauto.su/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-20-00"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_armoring",
+    "car_body_film",
+    "car_glass_replacement",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "ceiling_cleaning",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "door_repair",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/imperiya_avto/1244472361/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "189362638393",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "Волгоградская ул., 41",
+   "координаты": [
+    39.268281,
+    51.646486
+   ],
+   "рейтинг": 4.5,
+   "оценок": 195,
+   "отзывов": 127,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 269-41-77",
+    "+7 (991) 327-51-66",
+    "+7 (951) 857-03-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/189362638393/",
+   "найдено_по": "автомойка Железнодорожный район"
+  },
+  {
+   "id": "36299839002",
+   "название": "Универсал-Авто",
+   "seoname": "universal_avto",
+   "адрес": "просп. Труда, 48Ш",
+   "координаты": [
+    39.169218,
+    51.678665
+   ],
+   "рейтинг": 4.6,
+   "оценок": 255,
+   "отзывов": 101,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://universalavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (965) 230-11-25",
+    "+7 (473) 212-11-48",
+    "+7 (952) 956-39-28"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "gas_stops",
+    "generators",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/universal_avto/36299839002/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "126429445236",
+   "название": "Конвейерный комплекс DM",
+   "seoname": "konveyyerny_kompleks_dm",
+   "адрес": "Московский просп., 144/5",
+   "координаты": [
+    39.182336,
+    51.738651
+   ],
+   "рейтинг": 5,
+   "оценок": 236,
+   "отзывов": 212,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomoikadm.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 100-46-11"
+   ],
+   "часы": "ежедневно, 08:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "car_waxing",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/konveyyerny_kompleks_dm/126429445236/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "38316311925",
+   "название": "AR-Detailing",
+   "seoname": "ar_detailing",
+   "адрес": "Электросигнальная ул., 13В",
+   "координаты": [
+    39.172739,
+    51.686583
+   ],
+   "рейтинг": 5,
+   "оценок": 815,
+   "отзывов": 264,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ar-detailing.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 650-21-88"
+   ],
+   "часы": "ежедневно, 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг",
+    "автоателье"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "bike_parking",
+    "cafe",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "car_wheels_powder_coating",
+    "carbon_fiber_lamination",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "leather_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ar_detailing/38316311925/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "237383979618",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Антонова-Овсеенко, 25Б",
+   "координаты": [
+    39.140566,
+    51.71171
+   ],
+   "рейтинг": 4.9,
+   "оценок": 88,
+   "отзывов": 54,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://vedernaya.ru/"
+   ],
+   "телефоны": [
+    "+7 (995) 250-79-70"
+   ],
+   "часы": "ежедневно, 10:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "bike_parking",
+    "cafe",
+    "call_button",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "good_place",
+    "leather_repair",
+    "ozonation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet_for_disabled",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/237383979618/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "132506140693",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "ул. Антонова-Овсеенко, 7А",
+   "координаты": [
+    39.130063,
+    51.694942
+   ],
+   "рейтинг": 4.5,
+   "оценок": 279,
+   "отзывов": 176,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 242-54-09",
+    "+7 (900) 304-47-91",
+    "+7 (951) 857-03-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/132506140693/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "62223725219",
+   "название": "Pole Position",
+   "seoname": "pole_position",
+   "адрес": "ул. Антонова-Овсеенко, 11В",
+   "координаты": [
+    39.131446,
+    51.697746
+   ],
+   "рейтинг": 4.7,
+   "оценок": 433,
+   "отзывов": 209,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://www.avtoshina-vrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-44-29",
+    "+7 (473) 234-78-52",
+    "+7 (473) 294-55-05",
+    "+7 (952) 959-82-95"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб 09:00–18:00; вс 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Шины и диски",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "buying_tires_wheels",
+    "car_park",
+    "car_servicing",
+    "car_wash",
+    "certified_service",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "delivery",
+    "discs",
+    "engine_endoscopy",
+    "freight_car_service",
+    "generators",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "installing_the_towbar",
+    "keep_tires",
+    "kz_kaspi_qr",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_fitting",
+    "tires",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/pole_position/62223725219/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "244357052610",
+   "название": "Royal Customs",
+   "seoname": "royal_customs",
+   "адрес": "Московский просп., 41",
+   "координаты": [
+    39.180797,
+    51.699849
+   ],
+   "рейтинг": 5,
+   "оценок": 200,
+   "отзывов": 141,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://royal-customs.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 858-79-94"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автосвет"
+   ],
+   "признаки": [
+    "additional_equipment_installation",
+    "anti_gravity_film",
+    "antichrome",
+    "autovinil",
+    "bike_parking",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "delivery",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "leather_repair",
+    "ozonation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repairs",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "taxi_car_wrapping",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/royal_customs/244357052610/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "212256832557",
+   "название": "DM",
+   "seoname": "dm",
+   "адрес": "Московский просп., 144/3",
+   "координаты": [
+    39.181672,
+    51.736826
+   ],
+   "рейтинг": 4.6,
+   "оценок": 1234,
+   "отзывов": 527,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomoikadm.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 100-46-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "gift_certificate",
+    "good_place",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dm/212256832557/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "236105729228",
+   "название": "Империя Авто",
+   "seoname": "imperiya_avto",
+   "адрес": "Московский просп., 151А/2, Воронеж",
+   "координаты": [
+    39.180343,
+    51.737434
+   ],
+   "рейтинг": 4.6,
+   "оценок": 197,
+   "отзывов": 141,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://iauto.su/"
+   ],
+   "телефоны": [
+    "+7 (995) 147-98-46"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "bike_parking",
+    "call_button",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "ceiling_cleaning",
+    "disable_captions",
+    "disable_photopoi",
+    "doubloons_loyalty_card",
+    "gift_certificate",
+    "glass_polishing",
+    "ozonation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "vulcanization",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/imperiya_avto/236105729228/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "65069797821",
+   "название": "GrandCAR",
+   "seoname": "grandcar",
+   "адрес": "ул. Маршала Жукова, 11В, Воронеж",
+   "координаты": [
+    39.170699,
+    51.716549
+   ],
+   "рейтинг": 5,
+   "оценок": 601,
+   "отзывов": 352,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://www.gr-carwash.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 853-64-75"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "call_button",
+    "car_park",
+    "car_waxing",
+    "payment_by_credit_card",
+    "self_service_car_wash",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/grandcar/65069797821/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "9575017289",
+   "название": "Арена",
+   "seoname": "arena",
+   "адрес": "бул. Победы, 23Б/3",
+   "координаты": [
+    39.158608,
+    51.711408
+   ],
+   "рейтинг": 4.2,
+   "оценок": 60,
+   "отзывов": 26,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 240-10-76"
+   ],
+   "часы": "пн-пт 08:00–21:00; сб,вс 08:30–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "preliminary_registration",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/arena/9575017289/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "107450473828",
+   "название": "А1",
+   "seoname": "a1",
+   "адрес": "ул. Антонова-Овсеенко, 37/7",
+   "координаты": [
+    39.157932,
+    51.724356
+   ],
+   "рейтинг": 4.7,
+   "оценок": 231,
+   "отзывов": 120,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 333-50-58",
+    "+7 (951) 541-92-80",
+    "+7 (473) 333-55-02"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомойка",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "tire_fitting",
+    "vulcanization",
+    "welding_works",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/a1/107450473828/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "238581716167",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Хользунова, 127А",
+   "координаты": [
+    39.139315,
+    51.701886
+   ],
+   "рейтинг": 4.3,
+   "оценок": 189,
+   "отзывов": 88,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://service.g-energy.org/"
+   ],
+   "телефоны": [
+    "+7 (473) 333-43-43"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "car_valeting",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/238581716167/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "1230311947",
+   "название": "Прайм",
+   "seoname": "praym",
+   "адрес": "ул. 45-й Стрелковой Дивизии, 232А",
+   "координаты": [
+    39.135354,
+    51.694657
+   ],
+   "рейтинг": 4.5,
+   "оценок": 334,
+   "отзывов": 134,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://prime36.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 293-03-90",
+    "+7 (473) 293-06-93"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомойка",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "car_valeting",
+    "car_wash",
+    "diesel_service",
+    "guarantee",
+    "keep_tires",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/praym/1230311947/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "147426454614",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "ул. Хользунова, 99А",
+   "координаты": [
+    39.164426,
+    51.701627
+   ],
+   "рейтинг": 4.6,
+   "оценок": 181,
+   "отзывов": 119,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (951) 857-03-99",
+    "+7 (991) 327-52-01",
+    "+7 (473) 210-03-78"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "disable_photopoi",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "toilet_for_disabled",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/147426454614/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "33978389075",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Московский просп., 11, корп. 3",
+   "координаты": [
+    39.183357,
+    51.686994
+   ],
+   "рейтинг": 3.7,
+   "оценок": 112,
+   "отзывов": 66,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "self_service_car_wash",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/33978389075/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "28072155633",
+   "название": "Автомойка самообслуживания",
+   "seoname": "avtomoyka_samoobsluzhivaniya",
+   "адрес": "ул. Антонова-Овсеенко, 35М",
+   "координаты": [
+    39.149454,
+    51.718193
+   ],
+   "рейтинг": 4.3,
+   "оценок": 74,
+   "отзывов": 42,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avtomojka-samoobsluzhivanija-ulitsa-antonova-ovseenko.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (910) 241-16-15",
+    "+7 (910) 245-30-58"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "грузовая автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_waxing",
+    "gift_certificate",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_samoobsluzhivaniya/28072155633/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "10760981849",
+   "название": "Мойка на Московском",
+   "seoname": "moyka_na_moskovskom",
+   "адрес": "Московский просп., 84А",
+   "координаты": [
+    39.181379,
+    51.709895
+   ],
+   "рейтинг": 1,
+   "оценок": 157,
+   "отзывов": 92,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://хользунова.рф/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-42-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moyka_na_moskovskom/10760981849/",
+   "найдено_по": "автомойка Коминтерновский район"
+  },
+  {
+   "id": "154091672065",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Просторная ул., 1В",
+   "координаты": [
+    39.259792,
+    51.622081
+   ],
+   "рейтинг": 4.1,
+   "оценок": 49,
+   "отзывов": 25,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (905) 050-60-18",
+    "+7 (980) 096-49-28"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/154091672065/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "135811913528",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "Новосибирская ул., 13",
+   "координаты": [
+    39.237783,
+    51.613682
+   ],
+   "рейтинг": 4.3,
+   "оценок": 307,
+   "отзывов": 134,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_from_car",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/135811913528/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "141743133796",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "Новосибирская ул., 13Д, корп. 1",
+   "координаты": [
+    39.238664,
+    51.610707
+   ],
+   "рейтинг": 4.7,
+   "оценок": 167,
+   "отзывов": 127,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (991) 327-52-08",
+    "+7 (951) 857-03-99",
+    "+7 (473) 243-15-35"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "чистка ковров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "disable_photopoi",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/141743133796/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1799217996",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Новосибирская ул., 88А/2, Воронеж",
+   "координаты": [
+    39.236168,
+    51.599411
+   ],
+   "рейтинг": 4.1,
+   "оценок": 109,
+   "отзывов": 45,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://robotcarwash.ru/"
+   ],
+   "телефоны": [
+    "+7 (920) 229-06-68"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/1799217996/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "205328791494",
+   "название": "Мой сам",
+   "seoname": "moy_sam",
+   "адрес": "Новосибирская ул., 2И",
+   "координаты": [
+    39.235269,
+    51.620891
+   ],
+   "рейтинг": 4.3,
+   "оценок": 425,
+   "отзывов": 136,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/205328791494/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1049072433",
+   "название": "Автомоечный комплекс 1",
+   "seoname": "avtomoyechny_kompleks_1",
+   "адрес": "Новосибирская ул., 2В",
+   "координаты": [
+    39.236153,
+    51.61925
+   ],
+   "рейтинг": 4.5,
+   "оценок": 348,
+   "отзывов": 162,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://amk-1.ru/",
+    "https://amk-1.ru/avtomoyka"
+   ],
+   "телефоны": [
+    "+7 (473) 244-27-77",
+    "+7 (473) 244-28-82",
+    "+7 (952) 959-58-01"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyechny_kompleks_1/1049072433/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "110728426482",
+   "название": "Техпоинт",
+   "seoname": "tekhpoint",
+   "адрес": "Волгоградская ул., 42, Воронеж",
+   "координаты": [
+    39.268931,
+    51.65045
+   ],
+   "рейтинг": 5,
+   "оценок": 1019,
+   "отзывов": 807,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://tehpoint36.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 651-44-33"
+   ],
+   "часы": "пн 08:55–19:05; вт-пт 08:25–19:05; сб,вс 08:55–19:05",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "kaspi_red",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "sandblasting",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "turbine repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhpoint/110728426482/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "77483294131",
+   "название": "Careta Service",
+   "seoname": "careta_service",
+   "адрес": "Монтажный пр., 13А",
+   "координаты": [
+    39.289028,
+    51.635588
+   ],
+   "рейтинг": 4.5,
+   "оценок": 305,
+   "отзывов": 143,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://caretaservice.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 206-72-11"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/careta_service/77483294131/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "212737772945",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Новосибирская ул., 13А, корп. 2",
+   "координаты": [
+    39.238984,
+    51.614317
+   ],
+   "рейтинг": 5,
+   "оценок": 55,
+   "отзывов": 46,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoservis-1747903831.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (905) 050-30-07"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_balancing"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/212737772945/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1016649336",
+   "название": "Автошина",
+   "seoname": "avtoshina",
+   "адрес": "Новосибирская ул., 1Д",
+   "координаты": [
+    39.236544,
+    51.620864
+   ],
+   "рейтинг": 4.8,
+   "оценок": 1439,
+   "отзывов": 625,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 200-20-20",
+    "+7 (910) 732-55-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Шиномонтаж",
+    "автомойка"
+   ],
+   "признаки": [
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "guarantee",
+    "keep_tires",
+    "motorcycle_tire_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "truck_tire_service",
+    "vulcanization",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoshina/1016649336/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1715862085",
+   "название": "Blaqcar",
+   "seoname": "blaqcar",
+   "адрес": "ул. Циолковского, 19Б",
+   "координаты": [
+    39.245781,
+    51.637624
+   ],
+   "рейтинг": 4.5,
+   "оценок": 173,
+   "отзывов": 96,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 249-56-86",
+    "+7 (995) 036-36-60",
+    "+7 (473) 246-56-86"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "автомойка"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/blaqcar/1715862085/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "168918505360",
+   "название": "Автосервис на Рижской",
+   "seoname": "avtoservis_na_rizhskoy",
+   "адрес": "ул. Димитрова, 157Б",
+   "координаты": [
+    39.28602,
+    51.658902
+   ],
+   "рейтинг": 4.4,
+   "оценок": 418,
+   "отзывов": 164,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://www.мойкарижская.рф/"
+   ],
+   "телефоны": [
+    "+7 (962) 326-40-88"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_na_rizhskoy/168918505360/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1360151589",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "Новосибирская ул., 69, Воронеж",
+   "координаты": [
+    39.249034,
+    51.590521
+   ],
+   "рейтинг": 4.3,
+   "оценок": 289,
+   "отзывов": 96,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/1360151589/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "190961938022",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "ул. Димитрова, 159Б/2, Воронеж",
+   "координаты": [
+    39.294489,
+    51.65382
+   ],
+   "рейтинг": 4.4,
+   "оценок": 653,
+   "отзывов": 233,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_from_car",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/190961938022/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "175977339677",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Менделеева, 1В",
+   "координаты": [
+    39.239401,
+    51.62275
+   ],
+   "рейтинг": 4.3,
+   "оценок": 140,
+   "отзывов": 60,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_valeting",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/175977339677/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "102004784741",
+   "название": "Автомойка на Рижской",
+   "seoname": "avtomoyka_na_rizhskoy",
+   "адрес": "ул. Димитрова, 157Б",
+   "координаты": [
+    39.285644,
+    51.658704
+   ],
+   "рейтинг": 3.3,
+   "оценок": 17,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://www.мойкарижская.рф/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-28-20"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "грузовая автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "glass_polishing",
+    "ozonation",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_service",
+    "self_service_car_wash",
+    "show_briefly_about_the_place_block"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka_na_rizhskoy/102004784741/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "104097960393",
+   "название": "АкваДрайв",
+   "seoname": "akvadrayv",
+   "адрес": "пер. Отличников, 41Б",
+   "координаты": [
+    39.263545,
+    51.637245
+   ],
+   "рейтинг": 4,
+   "оценок": 57,
+   "отзывов": 38,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/akvadrayv/104097960393/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "1295688472",
+   "название": "Max premium",
+   "seoname": "max_premium",
+   "адрес": "Волгоградская ул., 41В",
+   "координаты": [
+    39.262739,
+    51.636982
+   ],
+   "рейтинг": 4.3,
+   "оценок": 141,
+   "отзывов": 46,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://maxpremium36.ulcraft.com/contacts"
+   ],
+   "телефоны": [
+    "+7 (900) 944-77-29"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/max_premium/1295688472/",
+   "найдено_по": "автомойка Левобережный район"
+  },
+  {
+   "id": "185587155434",
+   "название": "Мойка 36",
+   "seoname": "moyka_36",
+   "адрес": "Львовская ул., 2",
+   "координаты": [
+    39.167934,
+    51.637536
+   ],
+   "рейтинг": 5,
+   "оценок": 269,
+   "отзывов": 234,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://moyka-36.onligo.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 302-04-40",
+    "+7 (900) 302-14-67"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "good_place",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moyka_36/185587155434/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "225232384714",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Острогожская ул., 148/4",
+   "координаты": [
+    39.177874,
+    51.614683
+   ],
+   "рейтинг": 4.7,
+   "оценок": 444,
+   "отзывов": 190,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/225232384714/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "12488916759",
+   "название": "Vio",
+   "seoname": "vio",
+   "адрес": "Пушкинская ул., 9",
+   "координаты": [
+    39.198388,
+    51.662334
+   ],
+   "рейтинг": 4.3,
+   "оценок": 5,
+   "отзывов": 3,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 328-55-15"
+   ],
+   "часы": "ежедневно, 10:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Студия перманентного макияжа",
+    "автомойка"
+   ],
+   "признаки": [
+    "car_park",
+    "elevator_wheelchair_accessible",
+    "gift_certificate",
+    "parking_disabled",
+    "preliminary_registration",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vio/12488916759/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "110451042438",
+   "название": "Космос",
+   "seoname": "kosmos",
+   "адрес": "Донбасская ул., 48/1, Воронеж",
+   "координаты": [
+    39.172125,
+    51.668344
+   ],
+   "рейтинг": 5,
+   "оценок": 70,
+   "отзывов": 57,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (996) 825-51-51"
+   ],
+   "часы": "ежедневно, 10:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг",
+    "тонирование автостёкол"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "anti_gravity_film",
+    "armoring_headlights",
+    "bike_parking",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "carbon_fiber_lamination",
+    "chrome_plating",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "leather_repair",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/kosmos/110451042438/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "174163011120",
+   "название": "Пузырь",
+   "seoname": "puzyr",
+   "адрес": "Кленовый пер., 2",
+   "координаты": [
+    39.163105,
+    51.638798
+   ],
+   "рейтинг": 1.3,
+   "оценок": 28,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 202-57-57",
+    "+7 (473) 242-22-42"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/puzyr/174163011120/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "3025899142",
+   "название": "Festival",
+   "seoname": "festival",
+   "адрес": "ул. Кривошеина, 13",
+   "координаты": [
+    39.152019,
+    51.641126
+   ],
+   "рейтинг": 4.4,
+   "оценок": 165,
+   "отзывов": 73,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 232-44-05"
+   ],
+   "часы": "ежедневно, 07:00–23:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/festival/3025899142/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "52071576774",
+   "название": "Perfect Car",
+   "seoname": "perfect_car",
+   "адрес": "ул. Героев Сибиряков, 35Б",
+   "координаты": [
+    39.137224,
+    51.64749
+   ],
+   "рейтинг": 4.9,
+   "оценок": 365,
+   "отзывов": 201,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://perfectcar36.ru/"
+   ],
+   "телефоны": [
+    "+7 (929) 007-88-05",
+    "+7 (908) 130-55-51"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "autovinil",
+    "bike_parking",
+    "car_armoring",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "car_wheels_powder_coating",
+    "carbon_fiber_lamination",
+    "ceiling_cleaning",
+    "disable_photopoi",
+    "disk_maintenance",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "leather_repair",
+    "ozonation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "toilet_for_disabled",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/perfect_car/52071576774/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "42146756224",
+   "название": "One-Detailing",
+   "seoname": "one_detailing",
+   "адрес": "ул. Революции 1905 года, 82, лит.З",
+   "координаты": [
+    39.181387,
+    51.662121
+   ],
+   "рейтинг": 4.9,
+   "оценок": 56,
+   "отзывов": 43,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://one-detailing.ru/"
+   ],
+   "телефоны": [
+    "+7 (908) 336-36-36"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "оклейка машин",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "autovinil",
+    "bike_parking",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "car_wheels_powder_coating",
+    "carbon_fiber_lamination",
+    "gift_certificate",
+    "glass_polishing",
+    "ozonation",
+    "parking_disabled",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/one_detailing/42146756224/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "23450302053",
+   "название": "Autopolish",
+   "seoname": "autopolish",
+   "адрес": "ул. Карла Маркса, 72А/2",
+   "координаты": [
+    39.204805,
+    51.666883
+   ],
+   "рейтинг": 4.2,
+   "оценок": 22,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 200-85-15"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_valeting",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autopolish/23450302053/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "214512559676",
+   "название": "Ббестдетейлинг",
+   "seoname": "bbestdeteyling",
+   "адрес": "ул. Матросова, 207",
+   "координаты": [
+    39.149601,
+    51.64477
+   ],
+   "рейтинг": 4.7,
+   "оценок": 84,
+   "отзывов": 31,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (980) 548-53-50",
+    "+7 (919) 188-39-05"
+   ],
+   "часы": "ежедневно, 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "автомойка",
+    "нанесение покрытий"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "car_wheels_powder_coating",
+    "ceiling_cleaning",
+    "disable_photopoi",
+    "disk_maintenance",
+    "gift_certificate",
+    "glass_polishing",
+    "ozonation",
+    "powder_painting",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bbestdeteyling/214512559676/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "61030797701",
+   "название": "А-Драйв",
+   "seoname": "a_drayv",
+   "адрес": "Дорожная ул., 8",
+   "координаты": [
+    39.1523,
+    51.664013
+   ],
+   "рейтинг": 5,
+   "оценок": 116,
+   "отзывов": 74,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://a-drive.su/"
+   ],
+   "телефоны": [
+    "+7 (473) 263-90-64",
+    "+7 (473) 263-44-50"
+   ],
+   "часы": "пн-пт 08:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/a_drayv/61030797701/",
+   "найдено_по": "автомойка Ленинский район"
+  },
+  {
+   "id": "228975060338",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "ул. Любы Шевцовой, 34В",
+   "координаты": [
+    39.107919,
+    51.659086
+   ],
+   "рейтинг": 4.7,
+   "оценок": 636,
+   "отзывов": 262,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/228975060338/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "196084226298",
+   "название": "Lux",
+   "seoname": "lux",
+   "адрес": "просп. Патриотов, 52Б",
+   "координаты": [
+    39.100759,
+    51.648525
+   ],
+   "рейтинг": 4.6,
+   "оценок": 170,
+   "отзывов": 85,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 858-68-14",
+    "+7 (473) 228-68-14"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "call_button",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/lux/196084226298/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "61741608132",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Северцова, 48Б",
+   "координаты": [
+    39.093871,
+    51.680106
+   ],
+   "рейтинг": 4.4,
+   "оценок": 91,
+   "отзывов": 36,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 462-24-17"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/61741608132/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "198692589659",
+   "название": "Не Мой Сам",
+   "seoname": "ne_moy_sam",
+   "адрес": "Холмистая ул., 62",
+   "координаты": [
+    39.126989,
+    51.667997
+   ],
+   "рейтинг": 5,
+   "оценок": 310,
+   "отзывов": 229,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nemoisam.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 304-47-93",
+    "+7 (951) 857-03-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "disable_captions",
+    "disable_photopoi",
+    "gift_certificate",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ne_moy_sam/198692589659/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "178426982849",
+   "название": "DM",
+   "seoname": "dm",
+   "адрес": "просп. Патриотов, 42Д, Воронеж",
+   "координаты": [
+    39.114035,
+    51.647399
+   ],
+   "рейтинг": 4.4,
+   "оценок": 481,
+   "отзывов": 213,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.avtomoikadm.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 100-46-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автомоечное оборудование"
+   ],
+   "признаки": [
+    "cafe",
+    "car_waxing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_service_car_wash",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dm/178426982849/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "102369500170",
+   "название": "Премиум Сервис",
+   "seoname": "premium_servis",
+   "адрес": "Дорожная ул., 12А",
+   "координаты": [
+    39.150735,
+    51.664755
+   ],
+   "рейтинг": 5,
+   "оценок": 83,
+   "отзывов": 60,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.avroraservice.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 261-75-25",
+    "+7 (473) 263-05-45"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/premium_servis/102369500170/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "101519666032",
+   "название": "Starwash36",
+   "seoname": "starwash36",
+   "адрес": "просп. Патриотов, 49Б/3",
+   "координаты": [
+    39.112643,
+    51.641696
+   ],
+   "рейтинг": 4.9,
+   "оценок": 36,
+   "отзывов": 25,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vk.link/starwash36"
+   ],
+   "телефоны": [
+    "+7 (952) 543-08-08"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб,вс 10:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_service_car_wash",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/starwash36/101519666032/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "145325923873",
+   "название": "Мой сам",
+   "seoname": "moy_sam",
+   "адрес": "ул. Героев Сибиряков, 35П",
+   "координаты": [
+    39.136678,
+    51.648599
+   ],
+   "рейтинг": 4.3,
+   "оценок": 266,
+   "отзывов": 102,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11",
+    "+7 (473) 299-11-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "disable_captions",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/145325923873/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "1295292948",
+   "название": "АвтоКлуб",
+   "seoname": "avtoklub",
+   "адрес": "Тепличная ул., 1Г/4",
+   "координаты": [
+    39.066435,
+    51.620423
+   ],
+   "рейтинг": 4.6,
+   "оценок": 477,
+   "отзывов": 261,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://auto-club-vrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (951) 554-40-40",
+    "+7 (952) 555-28-82"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомойка",
+    "автоклуб, мотоклуб"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "access_by_agreement",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "disable_captions",
+    "engine_endoscopy",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoklub/1295292948/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "182552996110",
+   "название": "Мой Сам",
+   "seoname": "moy_sam",
+   "адрес": "ул. Космонавтов, 6М",
+   "координаты": [
+    39.150037,
+    51.663397
+   ],
+   "рейтинг": 4.4,
+   "оценок": 223,
+   "отзывов": 103,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "disable_captions",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/182552996110/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "1706030636",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Дорожная ул., 84Д",
+   "координаты": [
+    39.132059,
+    51.662215
+   ],
+   "рейтинг": 4.4,
+   "оценок": 461,
+   "отзывов": 163,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/1706030636/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "183559522558",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "ул. Героев Сибиряков, 13В",
+   "координаты": [
+    39.13734,
+    51.653822
+   ],
+   "рейтинг": 4.2,
+   "оценок": 101,
+   "отзывов": 51,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (952) 541-03-03",
+    "+7 (952) 951-25-92"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/183559522558/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "1546854012",
+   "название": "У танка",
+   "seoname": "u_tanka",
+   "адрес": "просп. Патриотов, 31А, Воронеж",
+   "координаты": [
+    39.123821,
+    51.645256
+   ],
+   "рейтинг": 4.3,
+   "оценок": 22,
+   "отзывов": 13,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (900) 961-22-12"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_valeting",
+    "payment_by_credit_card",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/u_tanka/1546854012/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "7576225707",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Южно-Моравская ул., 1Б",
+   "координаты": [
+    39.137275,
+    51.654823
+   ],
+   "рейтинг": 4.1,
+   "оценок": 249,
+   "отзывов": 110,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "self_service_car_wash",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/7576225707/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "145538154108",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "просп. Патриотов, 67Г",
+   "координаты": [
+    39.100156,
+    51.647835
+   ],
+   "рейтинг": 4.4,
+   "оценок": 162,
+   "отзывов": 97,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "payment_by_credit_card",
+    "payment_from_car",
+    "self_service_car_wash",
+    "street_entrance",
+    "tire_blacking"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/145538154108/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "220908243782",
+   "название": "Мой Сам",
+   "seoname": "moy_sam",
+   "адрес": "просп. Патриотов, 69Д",
+   "координаты": [
+    39.093741,
+    51.64834
+   ],
+   "рейтинг": 4.1,
+   "оценок": 25,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 299-11-11",
+    "+7 (951) 553-47-84"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка",
+    "автомойка самообслуживания"
+   ],
+   "признаки": [
+    "payment_by_credit_card",
+    "payment_from_car",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_sam/220908243782/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "228938713491",
+   "название": "Пенная история",
+   "seoname": "pennaya_istoriya",
+   "адрес": "просп. Патриотов, 29/4",
+   "координаты": [
+    39.125694,
+    51.644282
+   ],
+   "рейтинг": 4.1,
+   "оценок": 76,
+   "отзывов": 32,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://pennaja-istorija-prospekt-patriotov.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (905) 659-60-01"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/pennaya_istoriya/228938713491/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "189526519658",
+   "название": "Робот-мойка",
+   "seoname": "robot_moyka",
+   "адрес": "ул. Космонавтов, 6А",
+   "координаты": [
+    39.151119,
+    51.661861
+   ],
+   "рейтинг": 4.3,
+   "оценок": 434,
+   "отзывов": 190,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://robotwash.ru/"
+   ],
+   "телефоны": [
+    "+7 (960) 102-22-00",
+    "8 (800) 550-36-67"
+   ],
+   "часы": "ежедневно, 07:00–23:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "cafe",
+    "call_button",
+    "car_waxing",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/robot_moyka/189526519658/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "1037826484",
+   "название": "Чистый цвет",
+   "seoname": "chisty_tsvet",
+   "адрес": "ул. 9 Января, 221А",
+   "координаты": [
+    39.128114,
+    51.680122
+   ],
+   "рейтинг": 4.7,
+   "оценок": 91,
+   "отзывов": 48,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://chistyj-tsvet.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (473) 239-97-16"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "cafe",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "good_place",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/chisty_tsvet/1037826484/",
+   "найдено_по": "автомойка Советский район"
+  },
+  {
+   "id": "76507091169",
+   "название": "Save Car",
+   "seoname": "save_car",
+   "адрес": "ул. Ленина, 73А/2",
+   "координаты": [
+    39.217795,
+    51.68375
+   ],
+   "рейтинг": 5,
+   "оценок": 86,
+   "отзывов": 71,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://save-car-ulitsa-lenina.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (905) 656-18-18"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "оклейка машин",
+    "автомойка"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "bike_parking",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/save_car/76507091169/",
+   "найдено_по": "автомойка Центральный район"
+  },
+  {
+   "id": "212557093784",
+   "название": "Nnd",
+   "seoname": "nnd",
+   "адрес": "ул. Шишкова, 142/3",
+   "координаты": [
+    39.190558,
+    51.715757
+   ],
+   "рейтинг": 5,
+   "оценок": 145,
+   "отзывов": 103,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 232-60-00"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "автомойка",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "bike_parking",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "chrome_plating",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "guarantee",
+    "keep_tires",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "tire_blacking",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/nnd/212557093784/",
+   "найдено_по": "автомойка Центральный район"
+  },
+  {
+   "id": "66682237302",
+   "название": "Мой-ка! Ds Самообслуживания",
+   "seoname": "moy_ka_ds_samoobsluzhivaniya",
+   "адрес": "Транспортная ул., 20",
+   "координаты": [
+    39.212843,
+    51.684424
+   ],
+   "рейтинг": 4.3,
+   "оценок": 321,
+   "отзывов": 184,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "payment_from_car",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds_samoobsluzhivaniya/66682237302/",
+   "найдено_по": "автомойка Центральный район"
+  },
+  {
+   "id": "87859124854",
+   "название": "Автомойка",
+   "seoname": "avtomoyka",
+   "адрес": "Советский пер., 5",
+   "координаты": [
+    39.212961,
+    51.691808
+   ],
+   "рейтинг": 4.5,
+   "оценок": 179,
+   "отзывов": 67,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avtocomplexvrn.tilda.ws/"
+   ],
+   "телефоны": [
+    "+7 (952) 951-12-39",
+    "+7 (960) 105-98-48"
+   ],
+   "часы": "ежедневно, 09:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_valeting",
+    "car_waxing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomoyka/87859124854/",
+   "найдено_по": "автомойка Центральный район"
+  },
+  {
+   "id": "16209596894",
+   "название": "МК Сервис",
+   "seoname": "mk_servis",
+   "адрес": "Рабочий просп., 18",
+   "координаты": [
+    39.21572,
+    51.691003
+   ],
+   "рейтинг": 4.4,
+   "оценок": 94,
+   "отзывов": 35,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://мксервис36.рф/"
+   ],
+   "телефоны": [
+    "+7 (908) 132-82-87",
+    "+7 (904) 213-09-96",
+    "+7 (473) 237-16-20"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автомойка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "car_polishing",
+    "car_valeting",
+    "car_waxing",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_blacking",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mk_servis/16209596894/",
+   "найдено_по": "автомойка Центральный район"
+  },
+  {
+   "id": "199668008591",
+   "название": "Мой-ка! Ds",
+   "seoname": "moy_ka_ds",
+   "адрес": "Московский просп., 86Б/3",
+   "координаты": [
+    39.181347,
+    51.712505
+   ],
+   "рейтинг": 4.2,
+   "оценок": 574,
+   "отзывов": 219,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.moy-ka.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 250-20-19"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автомойка"
+   ],
+   "признаки": [
+    "car_waxing",
+    "self_service_car_wash",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moy_ka_ds/199668008591/",
+   "найдено_по": "автомойка Центральный район"
+  }
+ ],
+ "расширено_по_районам": true
+}

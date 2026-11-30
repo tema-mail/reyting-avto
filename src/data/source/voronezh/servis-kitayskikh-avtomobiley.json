@@ -1,0 +1,6836 @@
+{
+ "ниша": "Сервис китайских автомобилей",
+ "ключ": "servis-kitayskikh-avtomobiley",
+ "запросы": [
+  "ремонт китайских автомобилей",
+  "сервис китайских автомобилей"
+ ],
+ "найдено_в_яндексе": {
+  "ремонт китайских автомобилей": 71,
+  "сервис китайских автомобилей": 74,
+  "ремонт китайских автомобилей Железнодорожный район": 31,
+  "ремонт китайских автомобилей Коминтерновский район": 34,
+  "ремонт китайских автомобилей Левобережный район": 56,
+  "ремонт китайских автомобилей Ленинский район": 26,
+  "ремонт китайских автомобилей Советский район": 67,
+  "ремонт китайских автомобилей Центральный район": 52
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Воронежу (регион 193)",
+ "город": "voronezh",
+ "компании": [
+  {
+   "id": "1281021139",
+   "название": "Автоклад",
+   "seoname": "avtoklad",
+   "адрес": "Митрофановская ул., 2С, микрорайон Первое Мая",
+   "координаты": [
+    39.097736,
+    51.645934
+   ],
+   "рейтинг": 5,
+   "оценок": 1754,
+   "отзывов": 928,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.avtoklad.pro/",
+    "https://vk.me/avtoklad36"
+   ],
+   "телефоны": [
+    "+7 (473) 200-02-03",
+    "+7 (962) 329-05-55"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoklad/1281021139/",
+   "последний_отзыв": "2026-11-05",
+   "отзывов_за_12_мес_из_загруженных": 23,
+   "загружено_дат": 47
+  },
+  {
+   "id": "73770552409",
+   "название": "Chery центр Фреш Север",
+   "seoname": "chery_tsentr_fresh_sever",
+   "адрес": "ул. Московское ш., 18, посёлок Солнечный",
+   "координаты": [
+    39.196292,
+    51.777636
+   ],
+   "рейтинг": 5,
+   "оценок": 1609,
+   "отзывов": 818,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://chery-freshauto-sever.ru/",
+    "https://freshauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-15-59"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/chery_tsentr_fresh_sever/73770552409/",
+   "последний_отзыв": "2026-09-25",
+   "отзывов_за_12_мес_из_загруженных": 20,
+   "загружено_дат": 84
+  },
+  {
+   "id": "110728426482",
+   "название": "Техпоинт",
+   "seoname": "tekhpoint",
+   "адрес": "Волгоградская ул., 42, Воронеж",
+   "координаты": [
+    39.268931,
+    51.65045
+   ],
+   "рейтинг": 5,
+   "оценок": 1019,
+   "отзывов": 807,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://tehpoint36.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 651-44-33"
+   ],
+   "часы": "пн 08:55–19:05; вт-пт 08:25–19:05; сб,вс 08:55–19:05",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "kaspi_red",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "sandblasting",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "turbine repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhpoint/110728426482/",
+   "последний_отзыв": "2026-10-23",
+   "отзывов_за_12_мес_из_загруженных": 55,
+   "загружено_дат": 72
+  },
+  {
+   "id": "91910927152",
+   "название": "Чанган центр Автосити",
+   "seoname": "changan_tsentr_avtositi",
+   "адрес": "просп. Патриотов, 47",
+   "координаты": [
+    39.108686,
+    51.646498
+   ],
+   "рейтинг": 5,
+   "оценок": 689,
+   "отзывов": 509,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtositi.changanauto.ru/",
+    "https://sales.avtositi-changanauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-02-79"
+   ],
+   "часы": "пн-сб 08:00–20:00; вс 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "автоаксессуары"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_door_closers",
+    "car_floor_mats",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "electric car charging station",
+    "epassport_for_vehicles",
+    "guarantee",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "repairs",
+    "street_entrance",
+    "test_drive",
+    "tire_chains",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/changan_tsentr_avtositi/91910927152/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 28,
+   "загружено_дат": 65
+  },
+  {
+   "id": "201368435297",
+   "название": "Ринг Авто, Geely",
+   "seoname": "ring_avto_geely",
+   "адрес": "А-134, 7-й километр, 4, Воронеж",
+   "координаты": [
+    39.19956,
+    51.794473
+   ],
+   "рейтинг": 5,
+   "оценок": 1082,
+   "отзывов": 507,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://geely-ringauto.ru/",
+    "https://geely36.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-33-72"
+   ],
+   "часы": "пн,вт,ср,чт,пт,вс 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "продажа автомобилей с пробегом",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "test_drive",
+    "trade_in",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ring_avto_geely/201368435297/",
+   "последний_отзыв": "2026-11-02",
+   "отзывов_за_12_мес_из_загруженных": 46,
+   "загружено_дат": 79
+  },
+  {
+   "id": "1054620666",
+   "название": "Eurorepar Car Service",
+   "seoname": "eurorepar_car_service",
+   "адрес": "просп. Патриотов, 47",
+   "координаты": [
+    39.107694,
+    51.64619
+   ],
+   "рейтинг": 4.7,
+   "оценок": 947,
+   "отзывов": 435,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://service-eurorepar.ru/servisnye-centry/"
+   ],
+   "телефоны": [
+    "+7 (473) 200-80-20",
+    "+7 (473) 220-40-47"
+   ],
+   "часы": "пн-сб 08:00–20:00; вс 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосалон",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "freight_car_service",
+    "guarantee",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "repair_of_refrigerated_trucks",
+    "spare_parts",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/eurorepar_car_service/1054620666/",
+   "последний_отзыв": "2026-07-24",
+   "отзывов_за_12_мес_из_загруженных": 10,
+   "загружено_дат": 81
+  },
+  {
+   "id": "135964043166",
+   "название": "Авто Сити Юго-Запад, Chery",
+   "seoname": "avto_siti_yugo_zapad_chery",
+   "адрес": "просп. Патриотов, 47",
+   "координаты": [
+    39.106758,
+    51.646505
+   ],
+   "рейтинг": 5,
+   "оценок": 724,
+   "отзывов": 430,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://chery-voronezh.ru/",
+    "https://avtocityvrn-chery.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 201-78-97"
+   ],
+   "часы": "пн-сб 08:00–20:00; вс 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "автоаксессуары"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_park",
+    "electric car charging station",
+    "epassport_for_vehicles",
+    "guarantee",
+    "loan_processing",
+    "parking_disabled",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "toilet",
+    "trade_in",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_siti_yugo_zapad_chery/135964043166/",
+   "последний_отзыв": "2026-10-06",
+   "отзывов_за_12_мес_из_загруженных": 18,
+   "загружено_дат": 69
+  },
+  {
+   "id": "1771391081",
+   "название": "Автосервис в Отрадном",
+   "seoname": "avtoservis_v_otradnom",
+   "адрес": "Покровская ул., 49, посёлок Отрадное",
+   "координаты": [
+    39.333858,
+    51.6757
+   ],
+   "рейтинг": 5,
+   "оценок": 676,
+   "отзывов": 345,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoservis-v-otradnom.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 418-30-20"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "generators",
+    "guarantee",
+    "hybrid_car_repair",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_v_otradnom/1771391081/",
+   "последний_отзыв": "2026-08-06",
+   "отзывов_за_12_мес_из_загруженных": 20,
+   "загружено_дат": 91
+  },
+  {
+   "id": "52267120547",
+   "название": "Gl36 Garage life",
+   "seoname": "gl36_garage_life",
+   "адрес": "ул. Героев Сибиряков, 14В",
+   "координаты": [
+    39.133298,
+    51.657757
+   ],
+   "рейтинг": 4.9,
+   "оценок": 577,
+   "отзывов": 338,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://gl-36.com/"
+   ],
+   "телефоны": [
+    "+7 (473) 205-98-37"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "студия тюнинга",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "keep_tires",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gl36_garage_life/52267120547/",
+   "последний_отзыв": "2026-09-10",
+   "отзывов_за_12_мес_из_загруженных": 29,
+   "загружено_дат": 62
+  },
+  {
+   "id": "183932886812",
+   "название": "Мотор Ленд Geely",
+   "seoname": "motor_lend_geely",
+   "адрес": "ул. Изыскателей, 23/3",
+   "координаты": [
+    39.300336,
+    51.661896
+   ],
+   "рейтинг": 4.9,
+   "оценок": 715,
+   "отзывов": 337,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://geely-motorland.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-33-40"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "выкуп автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "brokencars",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "electric car charging station",
+    "epassport_for_vehicles",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "registration_inspection",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor_lend_geely/183932886812/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 32,
+   "загружено_дат": 87
+  },
+  {
+   "id": "5568966882",
+   "название": "Тойота Бизнес Кар",
+   "seoname": "toyota_biznes_kar",
+   "адрес": "ул. Остужева, 62А",
+   "координаты": [
+    39.289302,
+    51.678477
+   ],
+   "рейтинг": 4.6,
+   "оценок": 1033,
+   "отзывов": 312,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://toyota-vrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-07-24"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "автоаксессуары"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_accessories",
+    "car_door_closers",
+    "car_floor_mats",
+    "car_park",
+    "car_wash",
+    "cars_for_order",
+    "certified_service",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "repair_dsg",
+    "repairs",
+    "street_entrance",
+    "test_drive",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trade_in",
+    "transponders",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/toyota_biznes_kar/5568966882/",
+   "последний_отзыв": "2026-08-13",
+   "отзывов_за_12_мес_из_загруженных": 19,
+   "загружено_дат": 87
+  },
+  {
+   "id": "1299897516",
+   "название": "Френч Сервис+",
+   "seoname": "french_servis_",
+   "адрес": "ул. Старых Большевиков, 53",
+   "координаты": [
+    39.251585,
+    51.675728
+   ],
+   "рейтинг": 4.7,
+   "оценок": 557,
+   "отзывов": 293,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://french-service.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 205-95-64",
+    "+7 (920) 211-83-53"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/french_servis_/1299897516/",
+   "последний_отзыв": "2026-09-30",
+   "отзывов_за_12_мес_из_загруженных": 28,
+   "загружено_дат": 86
+  },
+  {
+   "id": "1019635292",
+   "название": "Техцентр на Казарменном 13",
+   "seoname": "tekhtsentr_na_kazarmennom_13",
+   "адрес": "Казарменный пер., 13",
+   "координаты": [
+    39.183662,
+    51.642723
+   ],
+   "рейтинг": 4.6,
+   "оценок": 562,
+   "отзывов": 291,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 240-20-90",
+    "+7 (473) 240-48-04",
+    "+7 (473) 240-09-99",
+    "+7 (473) 291-83-89",
+    "+7 (473) 230-33-44"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "good_place",
+    "guarantee",
+    "hinged_equipment",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhtsentr_na_kazarmennom_13/1019635292/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 38,
+   "загружено_дат": 87
+  },
+  {
+   "id": "206769311533",
+   "название": "Рембокс",
+   "seoname": "remboks",
+   "адрес": "Острогожская ул., 148/2",
+   "координаты": [
+    39.177453,
+    51.615654
+   ],
+   "рейтинг": 4.5,
+   "оценок": 707,
+   "отзывов": 291,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://tsts-remboks.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (473) 200-30-55"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_photopoi",
+    "engine_endoscopy",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remboks/206769311533/",
+   "последний_отзыв": "2026-09-18",
+   "отзывов_за_12_мес_из_загруженных": 14,
+   "загружено_дат": 74
+  },
+  {
+   "id": "1643651077",
+   "название": "Мотор Ленд Nissan",
+   "seoname": "motor_lend_nissan",
+   "адрес": "ул. Изыскателей, 23/3, Воронеж",
+   "координаты": [
+    39.300278,
+    51.661944
+   ],
+   "рейтинг": 4.7,
+   "оценок": 840,
+   "отзывов": 262,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nissan-motorland.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 205-96-12",
+    "+7 (473) 211-32-49"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосалон"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "electric car charging station",
+    "good_place",
+    "guarantee",
+    "official_dealer",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "trade_in",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor_lend_nissan/1643651077/",
+   "последний_отзыв": "2026-04-27",
+   "отзывов_за_12_мес_из_загруженных": 6,
+   "загружено_дат": 83
+  },
+  {
+   "id": "1206771893",
+   "название": "Карабус",
+   "seoname": "karabus",
+   "адрес": "Ленинский просп., 119А/3",
+   "координаты": [
+    39.25657,
+    51.678861
+   ],
+   "рейтинг": 4.7,
+   "оценок": 581,
+   "отзывов": 242,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://carabus.su/"
+   ],
+   "телефоны": [
+    "+7 (473) 260-56-50",
+    "+7 (473) 260-56-51",
+    "+7 (473) 260-56-55"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/karabus/1206771893/"
+  },
+  {
+   "id": "1270393396",
+   "название": "Сервис-моторс 36",
+   "seoname": "servis_motors_36",
+   "адрес": "ул. Революции 1905 года, 8",
+   "координаты": [
+    39.198288,
+    51.674795
+   ],
+   "рейтинг": 4.7,
+   "оценок": 390,
+   "отзывов": 221,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (930) 402-85-44",
+    "+7 (950) 765-13-22"
+   ],
+   "часы": "ежедневно, 07:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт стартеров и генераторов",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_motors_36/1270393396/"
+  },
+  {
+   "id": "93317865990",
+   "название": "Простомастер",
+   "seoname": "prostomaster",
+   "адрес": "наб. Авиастроителей, 14",
+   "координаты": [
+    39.231325,
+    51.640503
+   ],
+   "рейтинг": 4.9,
+   "оценок": 363,
+   "отзывов": 218,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 248-08-30",
+    "+7 (473) 220-70-28",
+    "+7 (900) 925-85-58",
+    "+7 (910) 343-33-57"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–18:30",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vulcanization",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/prostomaster/93317865990/"
+  },
+  {
+   "id": "64805511113",
+   "название": "Мотор Ленд",
+   "seoname": "motor_lend",
+   "адрес": "ул. Шишкова, 75Б, Воронеж",
+   "координаты": [
+    39.195319,
+    51.705823
+   ],
+   "рейтинг": 4.5,
+   "оценок": 655,
+   "отзывов": 217,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://motorland-car.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-31-86",
+    "+7 (473) 212-21-85"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосервисное и гаражное оборудование",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "gift_certificate",
+    "guarantee",
+    "keep_tires",
+    "motorcycle_tire_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor_lend/64805511113/"
+  },
+  {
+   "id": "72749612098",
+   "название": "Агрегатка",
+   "seoname": "agregatka",
+   "адрес": "ул. Московское ш., 6/6, посёлок Солнечный",
+   "координаты": [
+    39.195986,
+    51.776274
+   ],
+   "рейтинг": 4.7,
+   "оценок": 362,
+   "отзывов": 175,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://akpp36.agregatka.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 651-53-63"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт АКПП",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "car_park",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "torque_converter_repair",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/agregatka/72749612098/"
+  },
+  {
+   "id": "37377685726",
+   "название": "Автоатлас",
+   "seoname": "avtoatlas",
+   "адрес": "ул. Героев Сибиряков, 35Б",
+   "координаты": [
+    39.137331,
+    51.647499
+   ],
+   "рейтинг": 4.8,
+   "оценок": 317,
+   "отзывов": 166,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://auto-atlas.ru/"
+   ],
+   "телефоны": [
+    "+7 (958) 735-72-37"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "basic_service",
+    "body_repair",
+    "car_wash",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "diesel_service",
+    "field_service",
+    "good_place",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoatlas/37377685726/"
+  },
+  {
+   "id": "1057062535",
+   "название": "Автомаркет",
+   "seoname": "avtomarket",
+   "адрес": "ул. Грамши, 55",
+   "координаты": [
+    39.190696,
+    51.633956
+   ],
+   "рейтинг": 4.3,
+   "оценок": 375,
+   "отзывов": 156,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://automarket68.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 239-99-78",
+    "+7 (473) 239-99-68"
+   ],
+   "часы": "пн-пт 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "car_park",
+    "guarantee",
+    "payment_by_credit_card",
+    "pickup",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomarket/1057062535/"
+  },
+  {
+   "id": "1446677474",
+   "название": "MPart",
+   "seoname": "mpart",
+   "адрес": "Ленинградская ул., 2А, корп. 3, Воронеж",
+   "координаты": [
+    39.256534,
+    51.673943
+   ],
+   "рейтинг": 5,
+   "оценок": 260,
+   "отзывов": 153,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 295-41-75",
+    "+7 (952) 959-49-06"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "студия тюнинга",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "motorcycle_tire_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "vulcanization",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mpart/1446677474/"
+  },
+  {
+   "id": "1244472361",
+   "название": "Империя Авто",
+   "seoname": "imperiya_avto",
+   "адрес": "Ленинский просп., 172В",
+   "координаты": [
+    39.271223,
+    51.691929
+   ],
+   "рейтинг": 4.8,
+   "оценок": 220,
+   "отзывов": 140,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://iauto.su/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-20-00"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_armoring",
+    "car_body_film",
+    "car_glass_replacement",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "ceiling_cleaning",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "door_repair",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/imperiya_avto/1244472361/"
+  },
+  {
+   "id": "4106959910",
+   "название": "CarTime",
+   "seoname": "cartime",
+   "адрес": "Ленинский просп., 158В",
+   "координаты": [
+    39.269992,
+    51.687917
+   ],
+   "рейтинг": 5,
+   "оценок": 220,
+   "отзывов": 115,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://cartime-36.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 852-15-53"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт АКПП",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "torque_converter_repair",
+    "variator_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/cartime/4106959910/"
+  },
+  {
+   "id": "224247078312",
+   "название": "Exeed центр Бизнес Кар",
+   "seoname": "exeed_tsentr_biznes_kar",
+   "адрес": "ул. Остужева, 64",
+   "координаты": [
+    39.290429,
+    51.678504
+   ],
+   "рейтинг": 4.9,
+   "оценок": 300,
+   "отзывов": 114,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://businesscar-exeed.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-52-07"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "автоаксессуары"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_accessories",
+    "car_door_closers",
+    "car_floor_mats",
+    "car_park",
+    "car_wash",
+    "cars_for_order",
+    "certified_service",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "repair_dsg",
+    "repairs",
+    "street_entrance",
+    "test_drive",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trade_in",
+    "transponders",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/exeed_tsentr_biznes_kar/224247078312/"
+  },
+  {
+   "id": "1083943042",
+   "название": "MomAuto",
+   "seoname": "momauto",
+   "адрес": "ул. 9 Января, 227, Воронеж",
+   "координаты": [
+    39.125309,
+    51.681214
+   ],
+   "рейтинг": 4.5,
+   "оценок": 219,
+   "отзывов": 112,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 240-00-08",
+    "+7 (952) 951-90-08"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "delivery",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/momauto/1083943042/"
+  },
+  {
+   "id": "184138027598",
+   "название": "Виннер-В",
+   "seoname": "vinner_v",
+   "адрес": "Ленинский просп., 156",
+   "координаты": [
+    39.267252,
+    51.686082
+   ],
+   "рейтинг": 4.3,
+   "оценок": 343,
+   "отзывов": 102,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vinner-v.ru/"
+   ],
+   "телефоны": [
+    "+7 (960) 135-66-55",
+    "+7 (473) 227-97-00"
+   ],
+   "часы": "ежедневно, 08:30–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "electric car charging station",
+    "field_service",
+    "guarantee",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "removing_dents_without_painting",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "toilet_for_disabled",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vinner_v/184138027598/"
+  },
+  {
+   "id": "36299839002",
+   "название": "Универсал-Авто",
+   "seoname": "universal_avto",
+   "адрес": "просп. Труда, 48Ш",
+   "координаты": [
+    39.169218,
+    51.678665
+   ],
+   "рейтинг": 4.6,
+   "оценок": 255,
+   "отзывов": 101,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://universalavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (965) 230-11-25",
+    "+7 (473) 212-11-48",
+    "+7 (952) 956-39-28"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "gas_stops",
+    "generators",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/universal_avto/36299839002/"
+  },
+  {
+   "id": "170405687600",
+   "название": "Gamma-Service36",
+   "seoname": "gamma_service36",
+   "адрес": "ул. Грамши, 73А, корп. 3",
+   "координаты": [
+    39.185241,
+    51.632851
+   ],
+   "рейтинг": 4.6,
+   "оценок": 156,
+   "отзывов": 91,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avtoservice-voronezh.com/"
+   ],
+   "телефоны": [
+    "+7 (980) 093-00-43",
+    "+7 (920) 225-75-55"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 10:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "покраска автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "raptor_painting",
+    "sandblasting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gamma_service36/170405687600/"
+  },
+  {
+   "id": "103023071306",
+   "название": "Автосервис на Ольховом",
+   "seoname": "avtoservis_na_olkhovom",
+   "адрес": "Ленинский просп., 41, корп. 2",
+   "координаты": [
+    39.236493,
+    51.647033
+   ],
+   "рейтинг": 4.5,
+   "оценок": 176,
+   "отзывов": 90,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://na-olhovom-auto.ru/"
+   ],
+   "телефоны": [
+    "+7 (958) 735-71-09"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "installing_the_towbar",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheel_balancing"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_na_olkhovom/103023071306/"
+  },
+  {
+   "id": "1042001857",
+   "название": "Автотехцентр",
+   "seoname": "avtotekhtsentr",
+   "адрес": "Народная ул., 35",
+   "координаты": [
+    39.159289,
+    51.694009
+   ],
+   "рейтинг": 4.8,
+   "оценок": 164,
+   "отзывов": 64,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 267-17-80",
+    "+7 (905) 657-14-40"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Установка ГБО",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "gce_repair",
+    "good_place",
+    "installation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "street_entrance",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotekhtsentr/1042001857/"
+  },
+  {
+   "id": "34868194714",
+   "название": "Gac Ринг Авто",
+   "seoname": "gac_ring_avto",
+   "адрес": "ул. Остужева, 64Б",
+   "координаты": [
+    39.290819,
+    51.676954
+   ],
+   "рейтинг": 4.7,
+   "оценок": 87,
+   "отзывов": 59,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://gac-ring-vrn.ru/",
+    "https://online.gac-ring-vrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 201-74-85"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "страхование автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "permanent-closed",
+   "карточка": "https://yandex.ru/maps/org/gac_ring_avto/34868194714/"
+  },
+  {
+   "id": "55710301453",
+   "название": "СТО Черноземья",
+   "seoname": "sto_chernozemya",
+   "адрес": "городской округ Воронеж, Коминтерновский район",
+   "координаты": [
+    39.176711,
+    51.755503
+   ],
+   "рейтинг": 4.2,
+   "оценок": 121,
+   "отзывов": 57,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 131-44-27",
+    "+7 (999) 516-12-12"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "basic_service",
+    "mobile_tire_service",
+    "pickup",
+    "street_entrance",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sto_chernozemya/55710301453/"
+  },
+  {
+   "id": "220499375873",
+   "название": "Баварец Авто BMW",
+   "seoname": "bavarets_avto_bmw",
+   "адрес": "Краснознамённая ул., 145Б, Воронеж",
+   "координаты": [
+    39.183064,
+    51.639289
+   ],
+   "рейтинг": 4.7,
+   "оценок": 65,
+   "отзывов": 42,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 104-50-50"
+   ],
+   "часы": "пн-сб 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "студия тюнинга"
+   ],
+   "признаки": [
+    "basic_service",
+    "good_place",
+    "preliminary_registration",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bavarets_avto_bmw/220499375873/"
+  },
+  {
+   "id": "216399049705",
+   "название": "Мастак",
+   "seoname": "mastak",
+   "адрес": "ул. Любы Шевцовой, 32А, Воронеж",
+   "координаты": [
+    39.107778,
+    51.65929
+   ],
+   "рейтинг": 4.9,
+   "оценок": 97,
+   "отзывов": 40,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 230-73-06",
+    "+7 (920) 218-33-37"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "adblue",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "good_place",
+    "installing_the_towbar",
+    "keep_tires",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mastak/216399049705/"
+  },
+  {
+   "id": "75647553407",
+   "название": "Развал-схождение",
+   "seoname": "razval_skhozhdeniye",
+   "адрес": "ул. Лебедева, 12А, Воронеж",
+   "координаты": [
+    39.232341,
+    51.621105
+   ],
+   "рейтинг": 4.4,
+   "оценок": 79,
+   "отзывов": 32,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://mercedes-service-36.ru/"
+   ],
+   "телефоны": [
+    "+7 (919) 243-66-65",
+    "+7 (910) 287-89-85"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "disable_captions",
+    "disable_photopoi",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/razval_skhozhdeniye/75647553407/"
+  },
+  {
+   "id": "184802785524",
+   "название": "Платон Авто",
+   "seoname": "platon_avto",
+   "адрес": "ул. Изыскателей, 29, корп. 1, Воронеж",
+   "координаты": [
+    39.299885,
+    51.665326
+   ],
+   "рейтинг": 4.3,
+   "оценок": 59,
+   "отзывов": 27,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 211-44-71"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/platon_avto/184802785524/"
+  },
+  {
+   "id": "201185737953",
+   "название": "Changan центр Ринг",
+   "seoname": "changan_tsentr_ring",
+   "адрес": "ул. Изыскателей, 39/2",
+   "координаты": [
+    39.298868,
+    51.669707
+   ],
+   "рейтинг": 5,
+   "оценок": 704,
+   "отзывов": 439,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://ring-changanauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 261-75-44",
+    "+7 (473) 212-01-98"
+   ],
+   "часы": "пн-чт 08:00–20:00; пт 08:00–17:00; вс 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "кузовной ремонт",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_wash",
+    "cars_for_order",
+    "leasing_registration",
+    "loan_processing",
+    "street_entrance",
+    "test_drive",
+    "trade_in"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/changan_tsentr_ring/201185737953/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "1040802342",
+   "название": "Автоград плюс",
+   "seoname": "avtograd_plyus",
+   "адрес": "Ленинский просп., 156",
+   "координаты": [
+    39.267088,
+    51.686078
+   ],
+   "рейтинг": 4.7,
+   "оценок": 467,
+   "отзывов": 128,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avtogradplus.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 300-20-39"
+   ],
+   "часы": "ежедневно, 08:30–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "cars_for_order",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "guarantee",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "registration_inspection",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtograd_plyus/1040802342/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "1305287840",
+   "название": "Боравто, Lada",
+   "seoname": "boravto_lada",
+   "адрес": "ул. Остужева, 41/2",
+   "координаты": [
+    39.288987,
+    51.680171
+   ],
+   "рейтинг": 4.9,
+   "оценок": 4581,
+   "отзывов": 2204,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://boravto-vrn.lada.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-31-27"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон"
+   ],
+   "признаки": [
+    "authorized_service",
+    "bike_parking",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "street_entrance",
+    "test_drive",
+    "toilet",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/boravto_lada/1305287840/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "1111994914",
+   "название": "Успех-777",
+   "seoname": "uspekh_777",
+   "адрес": "ул. Серова, 22, Воронеж",
+   "координаты": [
+    39.268762,
+    51.66433
+   ],
+   "рейтинг": 4.4,
+   "оценок": 377,
+   "отзывов": 179,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoservice777.ru/"
+   ],
+   "телефоны": [
+    "+7 (906) 678-67-76"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "installing_the_towbar",
+    "keep_tires",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "street_entrance",
+    "tire_fitting",
+    "vulcanization",
+    "wheel_alignment",
+    "wheel_balancing"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/uspekh_777/1111994914/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "25939231140",
+   "название": "Автолекарь",
+   "seoname": "avtolekar",
+   "адрес": "Ржевская ул., 5А, Воронеж",
+   "координаты": [
+    39.27889,
+    51.662144
+   ],
+   "рейтинг": 4.1,
+   "оценок": 3,
+   "отзывов": 2,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 466-00-60",
+    "+7 (910) 345-08-88"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "delivery",
+    "engine_endoscopy",
+    "guarantee",
+    "home_visit",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtolekar/25939231140/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "76568411895",
+   "название": "АвтоЭксперт",
+   "seoname": "avtoekspert",
+   "адрес": "ул. Остужева, 68",
+   "координаты": [
+    39.294281,
+    51.677854
+   ],
+   "рейтинг": 4.6,
+   "оценок": 117,
+   "отзывов": 55,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avto-ex.ru/",
+    "https://vrn.avto-ex.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-59-32"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repair_dsg",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoekspert/76568411895/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "18841166445",
+   "название": "RMaster",
+   "seoname": "rmaster",
+   "адрес": "ул. Богдана Хмельницкого, 45",
+   "координаты": [
+    39.277646,
+    51.715951
+   ],
+   "рейтинг": 4.5,
+   "оценок": 23,
+   "отзывов": 15,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (951) 660-86-42"
+   ],
+   "часы": "пн-сб 10:00–23:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rmaster/18841166445/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "133537021172",
+   "название": "Автоаут",
+   "seoname": "avtoaut",
+   "адрес": "Планетная ул., 26В",
+   "координаты": [
+    39.303701,
+    51.739462
+   ],
+   "рейтинг": 4.8,
+   "оценок": 34,
+   "отзывов": 29,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (951) 563-40-40"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoaut/133537021172/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "36683142785",
+   "название": "Витязь сервис",
+   "seoname": "vityaz_servis",
+   "адрес": "ул. Изыскателей, 39В",
+   "координаты": [
+    39.29982,
+    51.675343
+   ],
+   "рейтинг": 4.6,
+   "оценок": 11,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://vitjaz-servis.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (919) 187-17-83"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vityaz_servis/36683142785/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "127217533580",
+   "название": "Авторай",
+   "seoname": "avtoray",
+   "адрес": "Воронеж, микрорайон Отрожка",
+   "координаты": [
+    39.297102,
+    51.736022
+   ],
+   "рейтинг": 5,
+   "оценок": 50,
+   "отзывов": 32,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 436-19-66"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "payment_by_credit_card",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoray/127217533580/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "102500772109",
+   "название": "Д. Мотор",
+   "seoname": "d_motor",
+   "адрес": "Ленинградская ул., 29Г",
+   "координаты": [
+    39.250795,
+    51.66041
+   ],
+   "рейтинг": 4.3,
+   "оценок": 34,
+   "отзывов": 21,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://dmotor36.ru/"
+   ],
+   "телефоны": [
+    "+7 (913) 806-25-39",
+    "+7 (473) 203-85-65",
+    "+7 (908) 131-99-89"
+   ],
+   "часы": "пн-пт 10:00–19:00; сб 10:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт мототехники",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "disable_captions",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/d_motor/102500772109/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "10025165123",
+   "название": "Экобуст",
+   "seoname": "ekobust",
+   "адрес": "Калининградская ул., 87",
+   "координаты": [
+    39.283435,
+    51.739336
+   ],
+   "рейтинг": 5,
+   "оценок": 101,
+   "отзывов": 47,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 025-92-55"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ekobust/10025165123/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "144546535524",
+   "название": "ВыездСервис36",
+   "seoname": "vyyezdservis36",
+   "адрес": "Планетная ул., 26",
+   "координаты": [
+    39.302371,
+    51.739944
+   ],
+   "рейтинг": 4.7,
+   "оценок": 36,
+   "отзывов": 24,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://vyezdservice36.ru/"
+   ],
+   "телефоны": [
+    "+7 (952) 555-51-01"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автодиагностика",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vyyezdservis36/144546535524/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "11307802525",
+   "название": "Боравто Сервис",
+   "seoname": "boravto_servis",
+   "адрес": "ул. Остужева, 41",
+   "координаты": [
+    39.289739,
+    51.680089
+   ],
+   "рейтинг": 4.7,
+   "оценок": 138,
+   "отзывов": 60,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://service.borauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-50-58"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/boravto_servis/11307802525/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "1730384836",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "ул. Рокоссовского, 42",
+   "координаты": [
+    39.27571,
+    51.703333
+   ],
+   "рейтинг": 4.9,
+   "оценок": 36,
+   "отзывов": 33,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (953) 119-91-71"
+   ],
+   "часы": "пн-пт 10:00–18:00; сб 10:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/1730384836/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "100937485545",
+   "название": "Профи-Гараж",
+   "seoname": "profi_garazh",
+   "адрес": "ул. Старых Большевиков, 40",
+   "координаты": [
+    39.251904,
+    51.6778
+   ],
+   "рейтинг": 4.4,
+   "оценок": 15,
+   "отзывов": 13,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 189-58-94"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Покраска автомобилей",
+    "кузовной ремонт",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbrushing",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "bumper_repair",
+    "call_button",
+    "gift_certificate",
+    "guarantee",
+    "kaspi_red",
+    "keep_tires",
+    "motorcycle_tire_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "raptor_painting",
+    "removing_dents_without_painting",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "vulcanization",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/profi_garazh/100937485545/",
+   "найдено_по": "ремонт китайских автомобилей Железнодорожный район"
+  },
+  {
+   "id": "1194485805",
+   "название": "АвтоцентрГаз-Русавто",
+   "seoname": "avtotsentrgaz_rusavto",
+   "адрес": "ул. Антонова-Овсеенко, 7Е, Воронеж",
+   "координаты": [
+    39.126964,
+    51.690878
+   ],
+   "рейтинг": 4.3,
+   "оценок": 472,
+   "отзывов": 172,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://dilergaz.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 200-04-44"
+   ],
+   "часы": "пн-пт 08:00–20:00; сб,вс 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "body_repair",
+    "car_wash",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "preliminary_registration",
+    "registration_inspection",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotsentrgaz_rusavto/1194485805/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "189954183144",
+   "название": "Garage19",
+   "seoname": "garage19",
+   "адрес": "ул. Еремеева, 6А",
+   "координаты": [
+    39.182056,
+    51.678345
+   ],
+   "рейтинг": 5,
+   "оценок": 443,
+   "отзывов": 286,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://pdrgarage36.ru/"
+   ],
+   "телефоны": [
+    "+7 (930) 501-17-31",
+    "+7 (980) 536-26-75"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "покраска автомобилей",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "bumper_repair",
+    "preliminary_registration",
+    "raptor_painting",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/garage19/189954183144/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "224113202711",
+   "название": "Кент Сервис БМВ",
+   "seoname": "kent_servis_bmv",
+   "адрес": "Ясный пр., 1Б",
+   "координаты": [
+    39.151456,
+    51.687594
+   ],
+   "рейтинг": 5,
+   "оценок": 88,
+   "отзывов": 52,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://kentservice.ru/"
+   ],
+   "телефоны": [
+    "+7 (995) 036-91-19"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_captions",
+    "field_service",
+    "good_place",
+    "hybrid_car_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "toilet_for_disabled",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/kent_servis_bmv/224113202711/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "196621320230",
+   "название": "Техцентр-Сто36",
+   "seoname": "tekhtsentr_sto36",
+   "адрес": "ул. Антонова-Овсеенко, 15А, корп. 2, Воронеж",
+   "координаты": [
+    39.133012,
+    51.69957
+   ],
+   "рейтинг": 4.7,
+   "оценок": 36,
+   "отзывов": 21,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://sto36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (960) 107-88-32"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhtsentr_sto36/196621320230/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "1205277916",
+   "название": "MPart",
+   "seoname": "mpart",
+   "адрес": "ул. Антонова-Овсеенко, 22/2",
+   "координаты": [
+    39.133612,
+    51.703148
+   ],
+   "рейтинг": 4.9,
+   "оценок": 393,
+   "отзывов": 202,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 257-36-96",
+    "+7 (950) 777-60-77",
+    "+7 (980) 248-30-24"
+   ],
+   "часы": "ежедневно, 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gas_stops",
+    "generators",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "keep_tires",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mpart/1205277916/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "230029535401",
+   "название": "Vmavto",
+   "seoname": "vmavto",
+   "адрес": "ул. Антонова-Овсеенко, 30",
+   "координаты": [
+    39.135493,
+    51.706673
+   ],
+   "рейтинг": 4.8,
+   "оценок": 192,
+   "отзывов": 100,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://expertavto-vrn.com/"
+   ],
+   "телефоны": [
+    "+7 (958) 735-67-73"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "good_place",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vmavto/230029535401/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "231574480610",
+   "название": "Автосервис ПроСТО",
+   "seoname": "avtoservis_prosto",
+   "адрес": "просп. Труда, 48К",
+   "координаты": [
+    39.169261,
+    51.679197
+   ],
+   "рейтинг": 5,
+   "оценок": 276,
+   "отзывов": 233,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://prosto-tryda48.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 463-33-78"
+   ],
+   "часы": "пн-сб 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт МКПП",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "hydroblock_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "torque_converter_repair",
+    "variator_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_prosto/231574480610/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "1376995849",
+   "название": "Спутник",
+   "seoname": "sputnik",
+   "адрес": "ул. Хользунова, 122А",
+   "координаты": [
+    39.136827,
+    51.70333
+   ],
+   "рейтинг": 4.6,
+   "оценок": 327,
+   "отзывов": 167,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://sputnik36.ru/"
+   ],
+   "телефоны": [
+    "+7 (952) 956-78-70",
+    "+7 (473) 202-05-50"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "guarantee",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sputnik/1376995849/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "132484043240",
+   "название": "У Игоря",
+   "seoname": "u_igorya",
+   "адрес": "ул. 9 Января, 260",
+   "координаты": [
+    39.132019,
+    51.68256
+   ],
+   "рейтинг": 4.5,
+   "оценок": 95,
+   "отзывов": 62,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://u-igorja.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (910) 345-90-00",
+    "+7 (980) 345-90-00"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_photopoi",
+    "engine_endoscopy",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/u_igorya/132484043240/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "199123256252",
+   "название": "Топ Сервис",
+   "seoname": "top_servis",
+   "адрес": "ул. Хользунова, 91А",
+   "координаты": [
+    39.174926,
+    51.702215
+   ],
+   "рейтинг": 4.9,
+   "оценок": 37,
+   "отзывов": 32,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://top-servis-1757344680.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (900) 932-83-83",
+    "+7 (900) 245-23-50"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/top_servis/199123256252/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "148189435337",
+   "название": "Дг сервис",
+   "seoname": "dg_servis",
+   "адрес": "ул. Антонова-Овсеенко, 16Б",
+   "координаты": [
+    39.13057,
+    51.702662
+   ],
+   "рейтинг": 5,
+   "оценок": 140,
+   "отзывов": 129,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (951) 561-91-45",
+    "+7 (900) 300-30-80",
+    "+7 (952) 959-22-55",
+    "+7 (900) 300-30-60"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "injector_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dg_servis/148189435337/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "48717570423",
+   "название": "Автовин36",
+   "seoname": "avtovin36",
+   "адрес": "ул. Антонова-Овсеенко, 34",
+   "координаты": [
+    39.137939,
+    51.711507
+   ],
+   "рейтинг": 5,
+   "оценок": 33,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (952) 559-55-11"
+   ],
+   "часы": "пн-сб 08:00–18:00; вс 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "delivery",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "spare_parts",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtovin36/48717570423/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "179006910345",
+   "название": "Вариант-Партс",
+   "seoname": "variant_parts",
+   "адрес": "ул. Хользунова, 91А",
+   "координаты": [
+    39.173277,
+    51.70213
+   ],
+   "рейтинг": 4.3,
+   "оценок": 7,
+   "отзывов": 3,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://variant-parts.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 221-47-23",
+    "+7 (911) 343-56-55"
+   ],
+   "часы": "пн-пт 10:00–19:00; сб 10:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/variant_parts/179006910345/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "66587021223",
+   "название": "Юджин сервис",
+   "seoname": "yudzhin_servis",
+   "адрес": "Краснодонская ул., 31В",
+   "координаты": [
+    39.14484,
+    51.683954
+   ],
+   "рейтинг": 5,
+   "оценок": 199,
+   "отзывов": 143,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://юджинсервис.рф/"
+   ],
+   "телефоны": [
+    "+7 (473) 261-75-45"
+   ],
+   "часы": "вт-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "экспресс-пункт замены масла"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "street_entrance",
+    "toilet",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yudzhin_servis/66587021223/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "134948550063",
+   "название": "Автомеханик",
+   "seoname": "avtomekhanik",
+   "адрес": "Ипподромная ул., 17",
+   "координаты": [
+    39.19944,
+    51.700535
+   ],
+   "рейтинг": 4.3,
+   "оценок": 131,
+   "отзывов": 78,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 134-36-37",
+    "+7 (960) 134-36-07"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт электрооборудования",
+    "автосигнализация"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "installation",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "street_entrance",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomekhanik/134948550063/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "60403065309",
+   "название": "Автосервис136",
+   "seoname": "avtoservis136",
+   "адрес": "ул. Антонова-Овсеенко, 30",
+   "координаты": [
+    39.135186,
+    51.706408
+   ],
+   "рейтинг": 5,
+   "оценок": 53,
+   "отзывов": 50,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://автосервис-136.рф/"
+   ],
+   "телефоны": [
+    "+7 (960) 122-32-32"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis136/60403065309/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "1129925201",
+   "название": "Орбита",
+   "seoname": "orbita",
+   "адрес": "ул. 9 Января, 260А",
+   "координаты": [
+    39.133245,
+    51.683322
+   ],
+   "рейтинг": 4.9,
+   "оценок": 416,
+   "отзывов": 184,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (902) 673-61-41",
+    "+7 (952) 958-72-75",
+    "+7 (952) 958-78-04",
+    "+7 (473) 230-05-75",
+    "+7 (908) 147-02-03",
+    "+7 (951) 859-01-20"
+   ],
+   "часы": "вт-сб 09:00–18:30, перерыв 13:00–13:30",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/orbita/1129925201/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "97942729043",
+   "название": "АвтоРем",
+   "seoname": "avtorem",
+   "адрес": "ул. Хользунова, 91А",
+   "координаты": [
+    39.171876,
+    51.702067
+   ],
+   "рейтинг": 5,
+   "оценок": 67,
+   "отзывов": 56,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (995) 147-77-50"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосервисное и гаражное оборудование",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "chip_tuning",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtorem/97942729043/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "58540383657",
+   "название": "Фёрст Моторс",
+   "seoname": "fyorst_motors",
+   "адрес": "ул. Хользунова, 91А, Воронеж",
+   "координаты": [
+    39.172206,
+    51.702076
+   ],
+   "рейтинг": 4.3,
+   "оценок": 6,
+   "отзывов": 6,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (951) 553-33-44"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/fyorst_motors/58540383657/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "24786718984",
+   "название": "Мотор Ленд",
+   "seoname": "motor_lend",
+   "адрес": "ул. Шишкова, 75Б, Воронеж",
+   "координаты": [
+    39.195263,
+    51.705916
+   ],
+   "рейтинг": 4.6,
+   "оценок": 352,
+   "отзывов": 109,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://motorland-car.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-21-85"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "motorcycle_tire_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "vulcanization",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor_lend/24786718984/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "1906528532",
+   "название": "Автомастер клуб",
+   "seoname": "avtomaster_klub",
+   "адрес": "ул. Антонова-Овсеенко, 36Д/2",
+   "координаты": [
+    39.13908,
+    51.712736
+   ],
+   "рейтинг": 4.4,
+   "оценок": 157,
+   "отзывов": 74,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomaster-klub.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (980) 556-31-41"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "сварочные работы"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "street_entrance",
+    "turbine repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster_klub/1906528532/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "98017131681",
+   "название": "Маслёнка36",
+   "seoname": "maslyonka36",
+   "адрес": "Загородная ул., 1А, Воронеж",
+   "координаты": [
+    39.166644,
+    51.669154
+   ],
+   "рейтинг": 5,
+   "оценок": 221,
+   "отзывов": 116,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://maslyonka36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (900) 928-64-64"
+   ],
+   "часы": "пн-сб 10:00–19:00; вс 10:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "моторные масла"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "disable_captions",
+    "engine_endoscopy",
+    "freight_car_service",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/maslyonka36/98017131681/",
+   "найдено_по": "ремонт китайских автомобилей Коминтерновский район"
+  },
+  {
+   "id": "183268421358",
+   "название": "Рустахосервис",
+   "seoname": "rustakhoservis",
+   "адрес": "ул. Матросова, 66/3, Воронеж",
+   "координаты": [
+    39.157184,
+    51.643294
+   ],
+   "рейтинг": 4.3,
+   "оценок": 63,
+   "отзывов": 24,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://rustahoservis-ulitsa-matrosova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (962) 327-44-13",
+    "+7 (905) 653-00-88",
+    "+7 (473) 204-52-85",
+    "+7 (473) 228-71-74",
+    "+7 (473) 204-52-00"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Заправка автокондиционеров",
+    "ремонт промышленных холодильников",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "preliminary_registration",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rustakhoservis/183268421358/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "53150255368",
+   "название": "Спутник",
+   "seoname": "sputnik",
+   "адрес": "просп. Патриотов, 23Б, Воронеж",
+   "координаты": [
+    39.132086,
+    51.645346
+   ],
+   "рейтинг": 4.7,
+   "оценок": 529,
+   "отзывов": 280,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://sputnik36.ru/"
+   ],
+   "телефоны": [
+    "+7 (952) 957-45-86",
+    "+7 (473) 202-05-50"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "injector_repair",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sputnik/53150255368/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "193844636511",
+   "название": "Грузовой сервис",
+   "seoname": "gruzovoy_servis",
+   "адрес": "ул. Менделеева, 7/1, Воронеж",
+   "координаты": [
+    39.247515,
+    51.622193
+   ],
+   "рейтинг": 4.8,
+   "оценок": 56,
+   "отзывов": 36,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://truckserviss.ru/"
+   ],
+   "телефоны": [
+    "+7 (958) 735-84-13",
+    "+7 (473) 202-22-80"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "освидетельствование газовых баллонов",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "gas_cylinders",
+    "gbo",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_servis/193844636511/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "88822956105",
+   "название": "СВС Грузовой автосервис",
+   "seoname": "svs_gruzovoy_avtoservis",
+   "адрес": "Иркутская ул., 5А",
+   "координаты": [
+    39.277418,
+    51.635887
+   ],
+   "рейтинг": 4.7,
+   "оценок": 16,
+   "отзывов": 12,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 749-76-07",
+    "+7 (915) 545-76-07"
+   ],
+   "часы": "пн-пт 09:00–18:30",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт грузовых автомобилей",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "body_repair",
+    "car_park",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/svs_gruzovoy_avtoservis/88822956105/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "174807052654",
+   "название": "136 Micron",
+   "seoname": "136_micron",
+   "адрес": "Новосибирская ул., 13Л",
+   "координаты": [
+    39.239921,
+    51.610527
+   ],
+   "рейтинг": 5,
+   "оценок": 55,
+   "отзывов": 54,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (900) 308-09-75"
+   ],
+   "часы": "пн-сб 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "покраска автомобилей",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "authorized_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "gift_certificate",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "preliminary_registration",
+    "sandblasting",
+    "scratch_repair",
+    "thickness_gauge_checking",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/136_micron/174807052654/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "3784708670",
+   "название": "Диагностик Про",
+   "seoname": "diagnostik_pro",
+   "адрес": "ул. Грамши, 73А, корп. 4, Воронеж",
+   "координаты": [
+    39.18728,
+    51.632899
+   ],
+   "рейтинг": 5,
+   "оценок": 47,
+   "отзывов": 43,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://diagnostik-pro.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (996) 307-01-18"
+   ],
+   "часы": "пн-пт 10:00–19:00; сб 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "preliminary_registration",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/diagnostik_pro/3784708670/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "137723906917",
+   "название": "Вст-авто",
+   "seoname": "vst_avto",
+   "адрес": "Монтажный пр., 14Б",
+   "координаты": [
+    39.294835,
+    51.646504
+   ],
+   "рейтинг": 4.5,
+   "оценок": 12,
+   "отзывов": 8,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vst-avto.ru/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-99-47"
+   ],
+   "часы": "пн-чт 09:00–18:00; пт 09:00–17:00; сб 10:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "guarantee",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "spare_parts",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vst_avto/137723906917/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "43716083843",
+   "название": "Мотор36",
+   "seoname": "motor36",
+   "адрес": "Новосибирская ул., 92Б",
+   "координаты": [
+    39.236419,
+    51.592683
+   ],
+   "рейтинг": 4.8,
+   "оценок": 142,
+   "отзывов": 85,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://motor36-auto.ru/avtoservis_motor36/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-93-26"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "delivery",
+    "diesel_service",
+    "freight_car_service",
+    "good_place",
+    "installation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "repair_of_diesel_engines",
+    "repairs",
+    "stove_radiator_washing",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motor36/43716083843/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "14931103606",
+   "название": "Поршень 36",
+   "seoname": "porshen_36",
+   "адрес": "ул. Волкова, 10/4",
+   "координаты": [
+    39.214975,
+    51.608703
+   ],
+   "рейтинг": 4.5,
+   "оценок": 11,
+   "отзывов": 7,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://motor36-auto.ru/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-61-02"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "keep_tires",
+    "payment_by_credit_card",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "vulcanization",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/porshen_36/14931103606/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "93985704026",
+   "название": "Свой Сервис",
+   "seoname": "svoy_servis",
+   "адрес": "ул. Лебедева, 4Б",
+   "координаты": [
+    39.230436,
+    51.625006
+   ],
+   "рейтинг": 5,
+   "оценок": 160,
+   "отзывов": 98,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://авторемонт-36.рф/"
+   ],
+   "телефоны": [
+    "+7 (962) 331-28-84"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/svoy_servis/93985704026/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "217636059441",
+   "название": "Роял Авто",
+   "seoname": "royal_avto",
+   "адрес": "Ростовская ул., 4",
+   "координаты": [
+    39.251664,
+    51.621219
+   ],
+   "рейтинг": 4.4,
+   "оценок": 184,
+   "отзывов": 95,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://royal-auto-auto.ru/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-60-99"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "turbine repair",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/royal_avto/217636059441/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "100421287896",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Базовая ул., 6А",
+   "координаты": [
+    39.280686,
+    51.65122
+   ],
+   "рейтинг": 4.9,
+   "оценок": 165,
+   "отзывов": 99,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 555-59-35",
+    "+7 (952) 100-80-03"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urgent_departure",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/100421287896/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "239211113609",
+   "название": "Авторитет",
+   "seoname": "avtoritet",
+   "адрес": "ул. Димитрова, 138",
+   "координаты": [
+    39.293712,
+    51.652751
+   ],
+   "рейтинг": 5,
+   "оценок": 54,
+   "отзывов": 49,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoritet-ulitsa-dimitrova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (920) 446-64-00"
+   ],
+   "часы": "ежедневно, 10:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "ramp",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoritet/239211113609/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "77294995144",
+   "название": "Black Bear Garage",
+   "seoname": "black_bear_garage",
+   "адрес": "Новосибирская ул., 82",
+   "координаты": [
+    39.23277,
+    51.604553
+   ],
+   "рейтинг": 4.7,
+   "оценок": 14,
+   "отзывов": 11,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://blek-bir-garazh.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (900) 946-64-65"
+   ],
+   "часы": "пн-пт 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "field_service",
+    "guarantee",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/black_bear_garage/77294995144/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "1281220592",
+   "название": "Авант-Авто",
+   "seoname": "avant_avto",
+   "адрес": "ул. Героев Стратосферы, 22Г/2",
+   "координаты": [
+    39.247428,
+    51.634467
+   ],
+   "рейтинг": 4.5,
+   "оценок": 197,
+   "отзывов": 88,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://авантавто.рф/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-05-00",
+    "+7 (910) 240-00-35"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 10:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Детейлинг",
+    "студия тюнинга",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_gravity_film",
+    "aquaprint",
+    "authorized_service",
+    "autovinil",
+    "basic_service",
+    "bike_parking",
+    "car_armoring",
+    "car_door_closers",
+    "car_interior_wallpapering",
+    "car_noise_insulation",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "carbon_fiber_lamination",
+    "cars_russification",
+    "chip_tuning",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "glass_polishing",
+    "glass_tinting",
+    "guarantee",
+    "hybrid_car_repair",
+    "installation_of_exhaust_systems",
+    "installing_the_towbar",
+    "leather_repair",
+    "ozonation",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "sandblasting",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "tuning_of_motor_vehicles",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avant_avto/1281220592/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "77483294131",
+   "название": "Careta Service",
+   "seoname": "careta_service",
+   "адрес": "Монтажный пр., 13А",
+   "координаты": [
+    39.289028,
+    51.635588
+   ],
+   "рейтинг": 4.5,
+   "оценок": 305,
+   "отзывов": 143,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://caretaservice.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 206-72-11"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/careta_service/77483294131/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "235986814120",
+   "название": "СпецГараж 36",
+   "seoname": "spetsgarazh_36",
+   "адрес": "Воронеж, гаражно-строительный кооператив Каскад",
+   "координаты": [
+    39.268088,
+    51.627682
+   ],
+   "рейтинг": 5,
+   "оценок": 42,
+   "отзывов": 40,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (962) 331-27-51"
+   ],
+   "часы": "ежедневно, 09:00–23:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "disable_captions",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/spetsgarazh_36/235986814120/",
+   "найдено_по": "ремонт китайских автомобилей Левобережный район"
+  },
+  {
+   "id": "38481786040",
+   "название": "СПС! Авто",
+   "seoname": "sps_avto",
+   "адрес": "Острогожская ул., 150",
+   "координаты": [
+    39.177865,
+    51.613726
+   ],
+   "рейтинг": 5,
+   "оценок": 47,
+   "отзывов": 35,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://spsauto.su/"
+   ],
+   "телефоны": [
+    "+7 (960) 107-88-45",
+    "+7 (473) 300-66-38",
+    "+7 (473) 300-66-25"
+   ],
+   "часы": "пн-пт 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автоподбор",
+    "автосвет"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sps_avto/38481786040/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "201908661932",
+   "название": "Ремонт автомобилей",
+   "seoname": "remont_avtomobiley",
+   "адрес": "городской округ Воронеж, Ленинский район",
+   "координаты": [
+    39.161549,
+    51.643332
+   ],
+   "рейтинг": 4.9,
+   "оценок": 22,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 235-04-53"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remont_avtomobiley/201908661932/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "109936044647",
+   "название": "City Works",
+   "seoname": "city_works",
+   "адрес": "ул. Матросова, 117",
+   "координаты": [
+    39.164368,
+    51.638203
+   ],
+   "рейтинг": 5,
+   "оценок": 162,
+   "отзывов": 143,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.cityworks.pro/"
+   ],
+   "телефоны": [
+    "+7 (473) 261-75-06"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт МКПП",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "good_place",
+    "parking_disabled",
+    "ramp",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/city_works/109936044647/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "198793895024",
+   "название": "Car Pro36",
+   "seoname": "car_pro36",
+   "адрес": "Кольцовская ул., 62/2",
+   "координаты": [
+    39.187307,
+    51.66512
+   ],
+   "рейтинг": 5,
+   "оценок": 36,
+   "отзывов": 32,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://carpro36.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 960-71-26"
+   ],
+   "часы": "пн-пт 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/car_pro36/198793895024/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "243390293123",
+   "название": "ARD-Сервис",
+   "seoname": "ard_servis",
+   "адрес": "Воронеж, Ударная улица",
+   "координаты": [
+    39.148479,
+    51.64438
+   ],
+   "рейтинг": 4.9,
+   "оценок": 30,
+   "отзывов": 26,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 654-54-78",
+    "+7 (952) 959-45-10"
+   ],
+   "часы": "ежедневно, 09:30–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ard_servis/243390293123/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "64363496768",
+   "название": "Мерседес-Сервис",
+   "seoname": "mersedes_servis",
+   "адрес": "ул. Лебедева, 12А/2, Воронеж",
+   "координаты": [
+    39.231368,
+    51.622072
+   ],
+   "рейтинг": 5,
+   "оценок": 285,
+   "отзывов": 151,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://mercedes-service-36.ru/"
+   ],
+   "телефоны": [
+    "+7 (962) 331-28-50",
+    "+7 (919) 243-66-65"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mersedes_servis/64363496768/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "205149598932",
+   "название": "Мастер Хаб",
+   "seoname": "master_khab",
+   "адрес": "ул. Матросова, 201",
+   "координаты": [
+    39.150776,
+    51.644349
+   ],
+   "рейтинг": 4.5,
+   "оценок": 16,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://site-c5b1926.1c-umi.ru/"
+   ],
+   "телефоны": [
+    "+7 (952) 105-08-48"
+   ],
+   "часы": "ежедневно, 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/master_khab/205149598932/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "107576972809",
+   "название": "АзимутАвто",
+   "seoname": "azimutavto",
+   "адрес": "Острогожская ул., 144Д",
+   "координаты": [
+    39.176952,
+    51.617317
+   ],
+   "рейтинг": 4.6,
+   "оценок": 120,
+   "отзывов": 45,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://azimutavtovrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 280-27-37",
+    "+7 (473) 280-19-18",
+    "+7 (473) 280-29-19",
+    "+7 (900) 303-65-64",
+    "+7 (950) 774-72-74"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "автосалон"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "cars_for_order",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "test_drive",
+    "tire_fitting",
+    "trailer_repair",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/azimutavto/107576972809/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "54082002420",
+   "название": "АвтомаG",
+   "seoname": "avtomag",
+   "адрес": "ул. Островского, 95",
+   "координаты": [
+    39.191142,
+    51.634267
+   ],
+   "рейтинг": 3.9,
+   "оценок": 114,
+   "отзывов": 53,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (920) 449-99-14",
+    "+7 (900) 307-16-99"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "gift_certificate",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomag/54082002420/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "200374205769",
+   "название": "ИмперияАвто",
+   "seoname": "imperiyaavto",
+   "адрес": "ул. Скрибиса, 3, Воронеж",
+   "координаты": [
+    39.207653,
+    51.636366
+   ],
+   "рейтинг": 4.4,
+   "оценок": 121,
+   "отзывов": 69,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://iauto.su/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-10-89",
+    "+7 (920) 221-98-89"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "развал-схождение",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "disable_captions",
+    "engine_endoscopy",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "vulcanization",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "permanent-closed",
+   "карточка": "https://yandex.ru/maps/org/imperiyaavto/200374205769/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "185231873183",
+   "название": "Морган Моторс",
+   "seoname": "morgan_motors",
+   "адрес": "ул. Матросова, 205",
+   "координаты": [
+    39.150098,
+    51.644644
+   ],
+   "рейтинг": 4.3,
+   "оценок": 17,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://morgan-motors-ulitsa-matrosova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (960) 112-12-13",
+    "+7 (906) 675-66-08"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "заправка автокондиционеров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "guarantee",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/morgan_motors/185231873183/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "136372433009",
+   "название": "Артсервис",
+   "seoname": "artservis",
+   "адрес": "ул. Революции 1905 года, 82И",
+   "координаты": [
+    39.181106,
+    51.661748
+   ],
+   "рейтинг": 4.5,
+   "оценок": 90,
+   "отзывов": 39,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://arts36.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-10-10",
+    "+7 (952) 954-63-03"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/artservis/136372433009/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "77309515079",
+   "название": "Спец-Макс сервис",
+   "seoname": "spets_maks_servis",
+   "адрес": "ул. Новаторов, 1",
+   "координаты": [
+    39.15618,
+    51.641266
+   ],
+   "рейтинг": 4.3,
+   "оценок": 33,
+   "отзывов": 18,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (910) 749-77-45"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "certified_service",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/spets_maks_servis/77309515079/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "75354237326",
+   "название": "Autotime",
+   "seoname": "autotime",
+   "адрес": "Кольцовская ул., 56Д",
+   "координаты": [
+    39.187479,
+    51.665174
+   ],
+   "рейтинг": 4.8,
+   "оценок": 28,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://autotime-koltsovskaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (910) 732-19-42",
+    "+7 (473) 232-19-42"
+   ],
+   "часы": "пн-пт 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "pickup",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autotime/75354237326/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "13032128564",
+   "название": "Бокс 25",
+   "seoname": "boks_25",
+   "адрес": "ул. Кривошеина, 74",
+   "координаты": [
+    39.142741,
+    51.640543
+   ],
+   "рейтинг": 4.3,
+   "оценок": 64,
+   "отзывов": 36,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://boks25.ru/",
+    "https://boks25.ru/uslugi-autosevisa/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-70-44",
+    "+7 (920) 211-70-44"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Установка ГБО",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "disable_captions",
+    "gce_repair",
+    "guarantee",
+    "installation",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "stove_radiator_washing",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/boks_25/13032128564/",
+   "найдено_по": "ремонт китайских автомобилей Ленинский район"
+  },
+  {
+   "id": "24251961843",
+   "название": "А-Драйв, Voyah",
+   "seoname": "a_drayv_voyah",
+   "адрес": "Дорожная ул., 8В",
+   "координаты": [
+    39.151956,
+    51.664092
+   ],
+   "рейтинг": 4.9,
+   "оценок": 170,
+   "отзывов": 92,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://voyah-adrive-voronezh.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-05-62"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "car_park",
+    "car_wash",
+    "electric car charging station",
+    "street_entrance",
+    "test_drive",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/a_drayv_voyah/24251961843/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "37005943288",
+   "название": "Авто сити, Tenet",
+   "seoname": "avto_siti_tenet",
+   "адрес": "просп. Патриотов, 47",
+   "координаты": [
+    39.106943,
+    51.646454
+   ],
+   "рейтинг": 5,
+   "оценок": 142,
+   "отзывов": 133,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://tenet-avtocity.ru/",
+    "https://tenet-avtocityvrn.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 212-10-43"
+   ],
+   "часы": "пн-сб 08:00–20:00; вс 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "bike_parking",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "cars_for_order",
+    "cars_russification",
+    "coffee_to_go",
+    "electric car charging station",
+    "epassport_for_vehicles",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "test_drive",
+    "tire_fitting",
+    "toilet",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_siti_tenet/37005943288/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "87675553216",
+   "название": "Автосервис СВ",
+   "seoname": "avtoservis_sv",
+   "адрес": "ул. Героев Сибиряков, 14В",
+   "координаты": [
+    39.133574,
+    51.657786
+   ],
+   "рейтинг": 4.5,
+   "оценок": 56,
+   "отзывов": 28,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://sv-autoservice.tilda.ws/"
+   ],
+   "телефоны": [
+    "+7 (473) 229-11-10",
+    "+7 (920) 229-11-10"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_sv/87675553216/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "1356695725",
+   "название": "Автомания",
+   "seoname": "avtomaniya",
+   "адрес": "просп. Патриотов, 57Д, Воронеж",
+   "координаты": [
+    39.103314,
+    51.638385
+   ],
+   "рейтинг": 4.4,
+   "оценок": 152,
+   "отзывов": 59,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avtomania-36.ru/"
+   ],
+   "телефоны": [
+    "+7 (910) 245-11-91",
+    "+7 (473) 207-56-61",
+    "+7 (473) 207-56-62",
+    "+7 (473) 207-56-63",
+    "+7 (910) 248-03-84"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaniya/1356695725/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "20478102629",
+   "название": "Автомир, Belgee",
+   "seoname": "avtomir_belgee",
+   "адрес": "ул. Космонавтов, 6",
+   "координаты": [
+    39.150228,
+    51.662799
+   ],
+   "рейтинг": 5,
+   "оценок": 385,
+   "отзывов": 250,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vrn.avtomir.ru/new-cars/belgee/"
+   ],
+   "телефоны": [
+    "+7 (473) 211-55-46"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "продажа автомобилей с пробегом",
+    "выкуп автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomir_belgee/20478102629/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "155310399118",
+   "название": "CarFix",
+   "seoname": "carfix",
+   "адрес": "просп. Патриотов, 3",
+   "координаты": [
+    39.123677,
+    51.641227
+   ],
+   "рейтинг": 4.7,
+   "оценок": 35,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (906) 680-77-28",
+    "+7 (951) 872-81-03"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/carfix/155310399118/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "218119729120",
+   "название": "Dr. Car. 36",
+   "seoname": "dr_car_36",
+   "адрес": "просп. Патриотов, 25Д",
+   "координаты": [
+    39.128276,
+    51.643471
+   ],
+   "рейтинг": 5,
+   "оценок": 46,
+   "отзывов": 37,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://dr-car-36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (905) 654-59-85",
+    "+7 (920) 224-56-53"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "field_service",
+    "gift_certificate",
+    "good_place",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dr_car_36/218119729120/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "171604212301",
+   "название": "Ам-авто",
+   "seoname": "am_avto",
+   "адрес": "Воронеж, микрорайон Тенистый, территория потребительского автогаражного кооператива Тенистый",
+   "координаты": [
+    39.068603,
+    51.620392
+   ],
+   "рейтинг": 4.5,
+   "оценок": 10,
+   "отзывов": 8,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (900) 950-81-71"
+   ],
+   "часы": "пн-сб 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "engine_endoscopy",
+    "good_place",
+    "preliminary_registration",
+    "thickness_gauge_checking",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/am_avto/171604212301/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "157965732518",
+   "название": "Servis Neupokoeva",
+   "seoname": "servis_neupokoeva",
+   "адрес": "ул. Курчатова, 18А",
+   "координаты": [
+    39.117831,
+    51.554853
+   ],
+   "рейтинг": 5,
+   "оценок": 159,
+   "отзывов": 143,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (929) 009-00-39"
+   ],
+   "часы": "пн-сб 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "guarantee",
+    "preliminary_registration",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_neupokoeva/157965732518/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "85554805513",
+   "название": "City Works",
+   "seoname": "city_works",
+   "адрес": "ул. Героев Сибиряков, 14В",
+   "координаты": [
+    39.134099,
+    51.65694
+   ],
+   "рейтинг": 5,
+   "оценок": 338,
+   "отзывов": 232,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://cityworks.pro/",
+    "https://cityworks.pro/"
+   ],
+   "телефоны": [
+    "+7 (473) 254-66-63",
+    "+7 (906) 674-80-66"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт МКПП",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "turbine repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/city_works/85554805513/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "11071677340",
+   "название": "Alv_Service",
+   "seoname": "alv_service",
+   "адрес": "ул. Матросова, 207А, Воронеж",
+   "координаты": [
+    39.149394,
+    51.644644
+   ],
+   "рейтинг": 4.7,
+   "оценок": 158,
+   "отзывов": 77,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoservis36-1658232918.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (951) 567-66-61"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "call_button",
+    "car_park",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "field_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/alv_service/11071677340/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "106240733409",
+   "название": "Gl Экспресс",
+   "seoname": "gl_ekspress",
+   "адрес": "Острогожская ул., 166Е",
+   "координаты": [
+    39.128534,
+    51.568843
+   ],
+   "рейтинг": 5,
+   "оценок": 83,
+   "отзывов": 62,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://автосервисворонеж136.рф/"
+   ],
+   "телефоны": [
+    "+7 (966) 778-71-24",
+    "+7 (993) 297-11-27"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_service_car_wash",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gl_ekspress/106240733409/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "134568942291",
+   "название": "Автосервис Нива-Chevrolet",
+   "seoname": "avtoservis_niva_chevrolet",
+   "адрес": "Апрельская ул., 1А, микрорайон Первое Мая",
+   "координаты": [
+    39.096331,
+    51.649055
+   ],
+   "рейтинг": 5,
+   "оценок": 148,
+   "отзывов": 82,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (908) 149-51-15",
+    "+7 (910) 340-00-79"
+   ],
+   "часы": "пн-пт 08:00–17:00, перерыв 12:00–13:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "street_entrance",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_niva_chevrolet/134568942291/",
+   "найдено_по": "ремонт китайских автомобилей Советский район"
+  },
+  {
+   "id": "203217621319",
+   "название": "Сервис у Сергея",
+   "seoname": "servis_u_sergeya",
+   "адрес": "ул. Ломоносова, 114/10Гк3",
+   "координаты": [
+    39.200731,
+    51.730433
+   ],
+   "рейтинг": 5,
+   "оценок": 34,
+   "отзывов": 29,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (962) 328-38-78"
+   ],
+   "часы": "ежедневно, 10:00–00:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installation",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repairs",
+    "stove_radiator_washing",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_u_sergeya/203217621319/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "132131257919",
+   "название": "Дизель Моторс",
+   "seoname": "dizel_motors",
+   "адрес": "ул. Антонова-Овсеенко, 16Б, Воронеж",
+   "координаты": [
+    39.13151,
+    51.702425
+   ],
+   "рейтинг": 4.9,
+   "оценок": 148,
+   "отзывов": 64,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://dizel-motors-ulitsa-antonova-ovseenko.clients.site/",
+    "https://neuro-1676615.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (980) 240-55-44",
+    "+7 (919) 181-77-26"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "freight_car_service",
+    "good_place",
+    "guarantee",
+    "injector_repair",
+    "injectors_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "street_entrance",
+    "turbine repair"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dizel_motors/132131257919/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "82420526493",
+   "название": "Автоэксперт",
+   "seoname": "avtoekspert",
+   "адрес": "ул. Героев Сибиряков, 4В, Воронеж",
+   "координаты": [
+    39.129401,
+    51.661674
+   ],
+   "рейтинг": 4.7,
+   "оценок": 177,
+   "отзывов": 100,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://автоэксперт36.рф/"
+   ],
+   "телефоны": [
+    "+7 (980) 113-25-47"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoekspert/82420526493/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "1062298571",
+   "название": "Жемчужина",
+   "seoname": "zhemchuzhina",
+   "адрес": "ул. 9 Января, 211А, Воронеж",
+   "координаты": [
+    39.130657,
+    51.67829
+   ],
+   "рейтинг": 4.4,
+   "оценок": 170,
+   "отзывов": 54,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://autoservise36.ru/"
+   ],
+   "телефоны": [
+    "+7 (906) 587-54-11",
+    "+7 (920) 220-99-55",
+    "+7 (473) 333-40-60"
+   ],
+   "часы": "вт-сб 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "kaspi_red",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "turbine repair",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/zhemchuzhina/1062298571/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "1227040363",
+   "название": "Relzone Carzone",
+   "seoname": "relzone_carzone",
+   "адрес": "ул. Героев Революции, 136Б/2",
+   "координаты": [
+    39.228445,
+    51.693699
+   ],
+   "рейтинг": 4.4,
+   "оценок": 457,
+   "отзывов": 169,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 202-50-70",
+    "+7 (473) 202-50-72"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "adblue",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "aquablasting",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "coffee_to_go",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gas_stops",
+    "generators",
+    "gift_certificate",
+    "guarantee",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/relzone_carzone/1227040363/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "115445060674",
+   "название": "Autohata36",
+   "seoname": "autohata36",
+   "адрес": "ул. Ломоносова, 114/10Гк2",
+   "координаты": [
+    39.200853,
+    51.729586
+   ],
+   "рейтинг": 4.9,
+   "оценок": 56,
+   "отзывов": 44,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://servak36.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (951) 543-55-75"
+   ],
+   "часы": "ежедневно, 08:00–00:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автотехпомощь"
+   ],
+   "признаки": [
+    "good_place"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autohata36/115445060674/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "60677523826",
+   "название": "Добрый Авто",
+   "seoname": "dobry_avto",
+   "адрес": "Брянская ул., 5, Воронеж",
+   "координаты": [
+    39.180046,
+    51.69185
+   ],
+   "рейтинг": 4.8,
+   "оценок": 40,
+   "отзывов": 29,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://dobryj-avto.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (951) 543-14-17"
+   ],
+   "часы": "пн-пт 09:30–18:00; сб 09:30–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт МКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dobry_avto/60677523826/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "149045404126",
+   "название": "Autoritet",
+   "seoname": "autoritet",
+   "адрес": "ул. Героев Революции, 136Б/3",
+   "координаты": [
+    39.228043,
+    51.693636
+   ],
+   "рейтинг": 4.4,
+   "оценок": 16,
+   "отзывов": 7,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (473) 333-59-59",
+    "+7 (950) 777-58-77"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autoritet/149045404126/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "216307636738",
+   "название": "Help Avto",
+   "seoname": "help_avto",
+   "адрес": "Студенческая ул., 18А",
+   "координаты": [
+    39.201727,
+    51.673376
+   ],
+   "рейтинг": 4.5,
+   "оценок": 75,
+   "отзывов": 43,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 130-50-30",
+    "+7 (908) 147-09-96"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "street_entrance",
+    "torque_converter_repair"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/help_avto/216307636738/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "89439804360",
+   "название": "ЭталонАвто",
+   "seoname": "etalonavto",
+   "адрес": "Московский просп., 142",
+   "координаты": [
+    39.180711,
+    51.73235
+   ],
+   "рейтинг": 4.4,
+   "оценок": 89,
+   "отзывов": 34,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://etalonavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (473) 297-70-00",
+    "+7 (473) 230-63-07"
+   ],
+   "часы": "пн-пт 09:00–18:00, перерыв 13:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "автомойка"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "commercial_vehicles_repair",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repair_dsg",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/etalonavto/89439804360/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  },
+  {
+   "id": "240317041361",
+   "название": "AllAuto",
+   "seoname": "allauto",
+   "адрес": "ул. Героев Революции, 136Б/3, Воронеж",
+   "координаты": [
+    39.228309,
+    51.694131
+   ],
+   "рейтинг": 5,
+   "оценок": 183,
+   "отзывов": 184,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://allauto.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (980) 541-55-04"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт АКПП",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "chip_tuning",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "hybrid_car_repair",
+    "installation",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repairs",
+    "street_entrance",
+    "toilet",
+    "torque_converter_repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "permanent-closed",
+   "карточка": "https://yandex.ru/maps/org/allauto/240317041361/",
+   "найдено_по": "ремонт китайских автомобилей Центральный район"
+  }
+ ],
+ "расширено_по_районам": true
+}
