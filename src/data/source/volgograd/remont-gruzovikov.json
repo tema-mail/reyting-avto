@@ -1,0 +1,3586 @@
+{
+ "ниша": "Ремонт грузовиков",
+ "ключ": "remont-gruzovikov",
+ "запросы": [
+  "ремонт грузовых автомобилей"
+ ],
+ "найдено_в_яндексе": {
+  "ремонт грузовых автомобилей": 47,
+  "ремонт грузовых автомобилей Тракторозаводский район": 19,
+  "ремонт грузовых автомобилей Краснооктябрьский район": 23,
+  "ремонт грузовых автомобилей Центральный район": 28,
+  "ремонт грузовых автомобилей Дзержинский район": 38,
+  "ремонт грузовых автомобилей Ворошиловский район": 13,
+  "ремонт грузовых автомобилей Советский район": 22,
+  "ремонт грузовых автомобилей Кировский район": 20,
+  "ремонт грузовых автомобилей Красноармейский район": 20
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Волгограду (регион 38)",
+ "город": "volgograd",
+ "компании": [
+  {
+   "id": "59276467515",
+   "название": "Авторитэйл, ГАЗ",
+   "seoname": "avtoriteyl_gaz",
+   "адрес": "Тайшетский пр., 4",
+   "координаты": [
+    44.472104,
+    48.754074
+   ],
+   "рейтинг": 5,
+   "оценок": 75,
+   "отзывов": 71,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://34.autoretail.ru/?utm-source=yandex"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-45-71"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "запчасти для грузовых автомобилей"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_park",
+    "payment_by_credit_card",
+    "test_drive",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoriteyl_gaz/59276467515/",
+   "последний_отзыв": "2026-10-27",
+   "отзывов_за_12_мес_из_загруженных": 48,
+   "загружено_дат": 49
+  },
+  {
+   "id": "67233178544",
+   "название": "ГрандАвто",
+   "seoname": "grandavto",
+   "адрес": "Волгоград, ГК Новостройка, 42",
+   "координаты": [
+    44.428054,
+    48.658111
+   ],
+   "рейтинг": 4.8,
+   "оценок": 74,
+   "отзывов": 66,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://grandauto-1694159143.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (904) 771-31-71",
+    "+7 (988) 048-79-29"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "эвакуация автомобилей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "aquablasting",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "home_visit",
+    "hybrid_car_repair",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "toilet",
+    "urgent_departure",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/grandavto/67233178544/",
+   "последний_отзыв": "2026-09-26",
+   "отзывов_за_12_мес_из_загруженных": 28,
+   "загружено_дат": 51
+  },
+  {
+   "id": "108838807544",
+   "название": "Зубр",
+   "seoname": "zubr",
+   "адрес": "Краснополянская ул., 23",
+   "координаты": [
+    44.490289,
+    48.780278
+   ],
+   "рейтинг": 4.4,
+   "оценок": 225,
+   "отзывов": 59,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://sto-zubr.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 96-22-25",
+    "+7 (8442) 98-98-85",
+    "+7 (8442) 98-98-60"
+   ],
+   "часы": "пн-пт 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "freight_car_service",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_fitting",
+    "trailer_repair",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/zubr/108838807544/",
+   "последний_отзыв": "2026-05-31",
+   "отзывов_за_12_мес_из_загруженных": 3,
+   "загружено_дат": 53
+  },
+  {
+   "id": "130765676716",
+   "название": "КаргоСервис",
+   "seoname": "kargoservis",
+   "адрес": "ул. Шурухина, 45Б, Волгоград",
+   "координаты": [
+    44.597436,
+    48.815096
+   ],
+   "рейтинг": 4.9,
+   "оценок": 149,
+   "отзывов": 57,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://cargocervice.ru/"
+   ],
+   "телефоны": [
+    "+7 (929) 787-68-18",
+    "+7 (937) 080-99-11",
+    "+7 (929) 785-68-18"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "show_briefly_about_the_place_block",
+    "termobudki",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/kargoservis/130765676716/",
+   "последний_отзыв": "2026-09-16",
+   "отзывов_за_12_мес_из_загруженных": 8,
+   "загружено_дат": 67
+  },
+  {
+   "id": "65026556533",
+   "название": "ВолгаТракСервис",
+   "seoname": "volgatrakservis",
+   "адрес": "ул. Домостроителей, 13",
+   "координаты": [
+    44.462483,
+    48.772062
+   ],
+   "рейтинг": 4,
+   "оценок": 216,
+   "отзывов": 56,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (988) 985-35-53"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "автостёкла"
+   ],
+   "признаки": [
+    "authorized_service",
+    "auto_glass_repair",
+    "basic_service",
+    "body_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "injectors_repair",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "trailer_repair",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgatrakservis/65026556533/",
+   "последний_отзыв": "2026-09-13",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 60
+  },
+  {
+   "id": "66528160665",
+   "название": "Волготранс",
+   "seoname": "volgotrans",
+   "адрес": "Краснополянская ул., 33",
+   "координаты": [
+    44.4884,
+    48.781194
+   ],
+   "рейтинг": 5,
+   "оценок": 130,
+   "отзывов": 53,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vlgtrans.ru/"
+   ],
+   "телефоны": [
+    "+7 (909) 380-40-40",
+    "8 (800) 301-80-35"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт грузовых автомобилей",
+    "автомобильные грузоперевозки"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "fast_vehicle_feed",
+    "field_service",
+    "freight_car_service",
+    "guarantee",
+    "installing_the_towbar",
+    "modular cargo",
+    "own_car_fleet",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "refrigerated_transport",
+    "repair_of_refrigerated_trucks",
+    "self_car_service",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "transportation_of_trailers",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgotrans/66528160665/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 18,
+   "загружено_дат": 72
+  },
+  {
+   "id": "186907729158",
+   "название": "СТО грузовиков",
+   "seoname": "sto_gruzovikov",
+   "адрес": "ул. Академика Зелинского, 12А, посёлок Замечётинский",
+   "координаты": [
+    44.598704,
+    48.815872
+   ],
+   "рейтинг": 4.2,
+   "оценок": 136,
+   "отзывов": 50,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://sto-gruzovikov.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 96-50-60",
+    "+7 (937) 707-70-05"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "запчасти для грузовых автомобилей",
+    "развал-схождение"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "diesel_service",
+    "field_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sto_gruzovikov/186907729158/",
+   "последний_отзыв": "2025-09-11",
+   "отзывов_за_12_мес_из_загруженных": 0,
+   "загружено_дат": 59
+  },
+  {
+   "id": "1621165995",
+   "название": "ТТМ центр",
+   "seoname": "ttm_tsentr",
+   "адрес": "Историческая ул., 191Б",
+   "координаты": [
+    44.468522,
+    48.773965
+   ],
+   "рейтинг": 4.3,
+   "оценок": 117,
+   "отзывов": 38,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://ttm-centr34.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 478-42-43",
+    "+7 (937) 533-52-00",
+    "+7 (917) 846-13-70",
+    "+7 (902) 099-38-38"
+   ],
+   "часы": "пн-пт 08:00–20:00; сб,вс 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "грузовые автомобили, грузовая техника",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "street_entrance",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ttm_tsentr/1621165995/",
+   "последний_отзыв": "2026-11-09",
+   "отзывов_за_12_мес_из_загруженных": 16,
+   "загружено_дат": 48
+  },
+  {
+   "id": "103282961581",
+   "название": "ИБС-Авто",
+   "seoname": "ibs_avto",
+   "адрес": "ул. Домостроителей, 13",
+   "координаты": [
+    44.462663,
+    48.772021
+   ],
+   "рейтинг": 4.3,
+   "оценок": 137,
+   "отзывов": 35,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://www.ibs-auto.ru/",
+    "https://ремонт-осей-волгоград.рф/"
+   ],
+   "телефоны": [
+    "+7 (8442) 50-04-00"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ibs_avto/103282961581/",
+   "последний_отзыв": "2026-07-01",
+   "отзывов_за_12_мес_из_загруженных": 8,
+   "загружено_дат": 42
+  },
+  {
+   "id": "1199542095",
+   "название": "Волгакамазавтосервис",
+   "seoname": "volgakamazavtoservis",
+   "адрес": "Моторная ул., 40",
+   "координаты": [
+    44.40889,
+    48.763707
+   ],
+   "рейтинг": 4.2,
+   "оценок": 148,
+   "отзывов": 31,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://volteh-kamazservis.ru/",
+    "https://volteh-kamazservis.ru/servisnyy-tsentry-shacman.php"
+   ],
+   "телефоны": [
+    "+7 (8442) 43-00-56"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "спецтехника и спецавтомобили"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "refuse_and_street_sweeping_vehicles",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgakamazavtoservis/1199542095/",
+   "последний_отзыв": "2026-07-07",
+   "отзывов_за_12_мес_из_загруженных": 2,
+   "загружено_дат": 37
+  },
+  {
+   "id": "1666655917",
+   "название": "ВолгаАвтоТрейд",
+   "seoname": "volgaavtotreyd",
+   "адрес": "Моторная ул., 34",
+   "координаты": [
+    44.410183,
+    48.76347
+   ],
+   "рейтинг": 4.4,
+   "оценок": 112,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://www.vat34.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 43-04-30",
+    "+7 (961) 661-42-11",
+    "+7 (961) 078-40-59"
+   ],
+   "часы": "пн-пт 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовые автомобили, грузовая техника",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "cars_russification",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "hinged_equipment",
+    "installing_the_towbar",
+    "official_dealer",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgaavtotreyd/1666655917/",
+   "последний_отзыв": "2026-08-14",
+   "отзывов_за_12_мес_из_загруженных": 6,
+   "загружено_дат": 44
+  },
+  {
+   "id": "1548118705",
+   "название": "Тахографтраксервис",
+   "seoname": "takhograftrakservis",
+   "адрес": "ул. Костюченко, 4/1, территория Рабочий посёлок Водстрой",
+   "координаты": [
+    44.553548,
+    48.84302
+   ],
+   "рейтинг": 4.3,
+   "оценок": 110,
+   "отзывов": 29,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://tts134.ru/ТахографТраксервис"
+   ],
+   "телефоны": [
+    "8 (800) 444-71-34"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомобильные тахографы"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/takhograftrakservis/1548118705/",
+   "последний_отзыв": "2026-03-13",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 36
+  },
+  {
+   "id": "1044921056",
+   "название": "Тягач",
+   "seoname": "tyagach",
+   "адрес": "ул. Автомобилистов, 1",
+   "координаты": [
+    44.443482,
+    48.644089
+   ],
+   "рейтинг": 4.5,
+   "оценок": 113,
+   "отзывов": 21,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://tyagach34.ru/",
+    "https://tyagach-service.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-52-32",
+    "+7 (8442) 46-52-32",
+    "+7 (8442) 50-48-07",
+    "+7 (927) 510-48-07"
+   ],
+   "часы": "пн-пт 09:00–17:00, перерыв 12:00–12:30; сб 09:00–12:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр",
+    "запчасти для грузовых автомобилей"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "trailer_repair",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tyagach/1044921056/",
+   "последний_отзыв": "2025-09-12",
+   "отзывов_за_12_мес_из_загруженных": 0,
+   "загружено_дат": 35
+  },
+  {
+   "id": "144313731173",
+   "название": "Волготранс",
+   "seoname": "volgotrans",
+   "адрес": "ул. имени Ф.Г. Логинова, 29Б, Волжский",
+   "координаты": [
+    44.79549,
+    48.81579
+   ],
+   "рейтинг": 4.8,
+   "оценок": 26,
+   "отзывов": 20,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volzsky.vlgtrans.ru/"
+   ],
+   "телефоны": [
+    "+7 (909) 380-40-40"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовые автомобили, грузовая техника",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "mobile_tire_service",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "self_car_service",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgotrans/144313731173/",
+   "последний_отзыв": "2026-11-06",
+   "отзывов_за_12_мес_из_загруженных": 8,
+   "загружено_дат": 22
+  },
+  {
+   "id": "206152040913",
+   "название": "КАМАЗ центр",
+   "seoname": "kamaz_tsentr",
+   "адрес": "Моторная ул., 9Д, Волгоград",
+   "координаты": [
+    44.410811,
+    48.762655
+   ],
+   "рейтинг": 4.5,
+   "оценок": 93,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volteh-kamaz.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-11-85"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "грузовые автомобили, грузовая техника"
+   ],
+   "признаки": [
+    "car_park",
+    "cars_for_order",
+    "delivery",
+    "leasing_registration",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "test_drive",
+    "toilet",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/kamaz_tsentr/206152040913/",
+   "последний_отзыв": "2026-09-01",
+   "отзывов_за_12_мес_из_загруженных": 8,
+   "загружено_дат": 30
+  },
+  {
+   "id": "157705886929",
+   "название": "Русбизнесавто",
+   "seoname": "rusbiznesavto",
+   "адрес": "Рузаевская ул., 3Г",
+   "координаты": [
+    44.499366,
+    48.783546
+   ],
+   "рейтинг": 4.4,
+   "оценок": 62,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://www.rbauto.ru/",
+    "https://rbaparts.ru/"
+   ],
+   "телефоны": [
+    "8 (800) 551-33-02"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовые автомобили, грузовая техника",
+    "автосервис, автотехцентр",
+    "дорожно-строительная техника"
+   ],
+   "признаки": [
+    "freight_car_service",
+    "hinged_equipment",
+    "repairs",
+    "trailer_repair"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rusbiznesavto/157705886929/"
+  },
+  {
+   "id": "21537152601",
+   "название": "Грузовой автосервис Вездеход",
+   "seoname": "gruzovoy_avtoservis_vezdekhod",
+   "адрес": "ш. Авиаторов, 10",
+   "координаты": [
+    44.45137,
+    48.758002
+   ],
+   "рейтинг": 4.8,
+   "оценок": 16,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://sto-vezdehod.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 98-03-08"
+   ],
+   "часы": "ежедневно, 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "diesel_service",
+    "guarantee",
+    "payment_by_credit_card",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_avtoservis_vezdekhod/21537152601/"
+  },
+  {
+   "id": "1671213908",
+   "название": "ТРАКзона",
+   "seoname": "trakzona",
+   "адрес": "ул. Автомобилистов, 3",
+   "координаты": [
+    44.443098,
+    48.644247
+   ],
+   "рейтинг": 4.2,
+   "оценок": 45,
+   "отзывов": 11,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 668-21-06"
+   ],
+   "часы": "пн-пт 08:30–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника"
+   ],
+   "признаки": [
+    "basic_service",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/trakzona/1671213908/"
+  },
+  {
+   "id": "206035033334",
+   "название": "Ретрак Юг",
+   "seoname": "retrak_yug",
+   "адрес": "Волгоградская область, Городищенский район, Строительная улица, 1Б",
+   "координаты": [
+    44.558615,
+    48.846534
+   ],
+   "рейтинг": 4.5,
+   "оценок": 16,
+   "отзывов": 10,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://retruckservice.ru/"
+   ],
+   "телефоны": [
+    "+7 (927) 258-56-40",
+    "+7 (909) 391-77-31"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "commercial_vehicles_repair",
+    "cylinder_liners",
+    "diesel_service",
+    "field_service",
+    "installing_the_towbar",
+    "repair_of_diesel_engines",
+    "tire_fitting",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/retrak_yug/206035033334/"
+  },
+  {
+   "id": "81215768524",
+   "название": "Волготранс",
+   "seoname": "volgotrans",
+   "адрес": "ул. Домостроителей, 5К, Волгоград",
+   "координаты": [
+    44.454542,
+    48.770299
+   ],
+   "рейтинг": 4.5,
+   "оценок": 10,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://truckvlg.ru/"
+   ],
+   "телефоны": [
+    "+7 (909) 380-40-40"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр",
+    "ремонт спецтехники"
+   ],
+   "признаки": [
+    "authorized_service",
+    "car_park",
+    "field_service",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "trailer_repair"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgotrans/81215768524/"
+  },
+  {
+   "id": "197924159993",
+   "название": "ТракСпецСервис",
+   "seoname": "trakspetsservis",
+   "адрес": "ул. Фрунзе, 91, рабочий посёлок Городище",
+   "координаты": [
+    44.454884,
+    48.817827
+   ],
+   "рейтинг": 4.5,
+   "оценок": 10,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 894-50-02"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "trailer_repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/trakspetsservis/197924159993/"
+  },
+  {
+   "id": "1583333917",
+   "название": "Грузовой автосервис",
+   "seoname": "gruzovoy_avtoservis",
+   "адрес": "ул. Неждановой, 8/725",
+   "координаты": [
+    44.442331,
+    48.706458
+   ],
+   "рейтинг": 4.3,
+   "оценок": 49,
+   "отзывов": 8,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 537-60-86"
+   ],
+   "часы": "пн-пт 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "basic_service",
+    "preliminary_registration",
+    "street_entrance",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_avtoservis/1583333917/"
+  },
+  {
+   "id": "236128552143",
+   "название": "Ремонт грузовых автомобилей",
+   "seoname": "remont_gruzovykh_avtomobiley",
+   "адрес": "Автомагистральная ул., 17, железнодорожная станция Орловка",
+   "координаты": [
+    44.578186,
+    48.874792
+   ],
+   "рейтинг": 4.3,
+   "оценок": 6,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 535-00-55"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт грузовых автомобилей",
+    "запчасти для грузовых автомобилей"
+   ],
+   "признаки": [
+    "basic_service",
+    "tire_fitting",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remont_gruzovykh_avtomobiley/236128552143/"
+  },
+  {
+   "id": "147775009561",
+   "название": "Бриг-Логистик",
+   "seoname": "brig_logistik",
+   "адрес": "Краснополянская ул., 55Г",
+   "координаты": [
+    44.482939,
+    48.788257
+   ],
+   "рейтинг": 4.4,
+   "оценок": 23,
+   "отзывов": 3,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://brig.faw.ru/"
+   ],
+   "телефоны": [
+    "+7 (905) 397-88-89"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовые автомобили, грузовая техника",
+    "ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "repairs",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/brig_logistik/147775009561/"
+  },
+  {
+   "id": "225175502973",
+   "название": "Грузовой сервис",
+   "seoname": "gruzovoy_servis",
+   "адрес": "Промысловая ул., 44, стр. 4",
+   "координаты": [
+    44.4701,
+    48.543533
+   ],
+   "рейтинг": 3.9,
+   "оценок": 40,
+   "отзывов": 18,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://gruzovoj-servis-promyslovaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (961) 063-00-04"
+   ],
+   "часы": "пн-пт 08:30–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "гидравлическое и пневматическое оборудование"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "street_entrance",
+    "trailer_repair",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_servis/225175502973/"
+  },
+  {
+   "id": "1042955124",
+   "название": "Прецизион",
+   "seoname": "pretsizion",
+   "адрес": "Переяславская ул., 1А",
+   "координаты": [
+    44.606425,
+    48.821758
+   ],
+   "рейтинг": 4.6,
+   "оценок": 448,
+   "отзывов": 151,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://precizion.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 26-33-33",
+    "+7 (8442) 26-32-32",
+    "+7 (8442) 26-31-31",
+    "+7 (8442) 26-37-37",
+    "+7 (8442) 50-35-33",
+    "+7 (937) 097-73-33"
+   ],
+   "часы": "пн-пт 08:00–17:30",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/pretsizion/1042955124/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "196060021862",
+   "название": "Грузовой Автосервис",
+   "seoname": "gruzovoy_avtoservis",
+   "адрес": "Переяславская ул., 3А",
+   "координаты": [
+    44.605801,
+    48.822941
+   ],
+   "рейтинг": 3.4,
+   "оценок": 3,
+   "отзывов": 2,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://gruzovoj-avtoservis-volgograd.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (917) 036-62-48"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Ремонт грузовых автомобилей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "field_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_avtoservis/196060021862/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "35079868370",
+   "название": "Гараж Старт",
+   "seoname": "garazh_start",
+   "адрес": "Льговская ул., 1Г",
+   "координаты": [
+    44.582872,
+    48.796252
+   ],
+   "рейтинг": 5,
+   "оценок": 170,
+   "отзывов": 124,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://garazh-start.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 96-64-16",
+    "+7 (937) 722-19-88"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/garazh_start/35079868370/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "1723509740",
+   "название": "ГрузСервис",
+   "seoname": "gruzservis",
+   "адрес": "ул. Лавренёва, 2Б",
+   "координаты": [
+    44.607429,
+    48.823728
+   ],
+   "рейтинг": 4.3,
+   "оценок": 138,
+   "отзывов": 53,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 316-64-33",
+    "+7 (906) 407-13-84",
+    "+7 (8442) 31-46-46"
+   ],
+   "часы": "пн-пт 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "freight_car_service",
+    "guarantee",
+    "payment_by_credit_card",
+    "street_entrance",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzservis/1723509740/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "155149686432",
+   "название": "Трак Регион",
+   "seoname": "trak_region",
+   "адрес": "ул. Академика Зелинского, 12А, корп. 1, посёлок Замечётинский, Волгоград",
+   "координаты": [
+    44.596507,
+    48.814398
+   ],
+   "рейтинг": 4.6,
+   "оценок": 115,
+   "отзывов": 38,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 660-86-26",
+    "+7 (904) 777-83-87"
+   ],
+   "часы": "пн-пт 09:00–18:00, перерыв 12:00–13:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "chip_tuning",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "trailer_repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/trak_region/155149686432/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "149397587503",
+   "название": "Моторс Кардио",
+   "seoname": "motors_kardio",
+   "адрес": "Латошинская ул., 93В",
+   "координаты": [
+    44.629505,
+    48.867419
+   ],
+   "рейтинг": 2.9,
+   "оценок": 80,
+   "отзывов": 31,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 888-40-10",
+    "+7 (917) 838-61-69"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт АКПП",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "installation",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motors_kardio/149397587503/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "96674723988",
+   "название": "Дифорс",
+   "seoname": "difors",
+   "адрес": "ул. Шурухина, 45Б",
+   "координаты": [
+    44.597395,
+    48.814974
+   ],
+   "рейтинг": 5,
+   "оценок": 154,
+   "отзывов": 109,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgograd.diforce-diesel.com/"
+   ],
+   "телефоны": [
+    "+7 (928) 110-51-15"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "good_place",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/difors/96674723988/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "1026197261",
+   "название": "Вольво",
+   "seoname": "volvo",
+   "адрес": "ул. Костюченко, 4, территория Рабочий посёлок Водстрой",
+   "координаты": [
+    44.553949,
+    48.842697
+   ],
+   "рейтинг": 4.3,
+   "оценок": 131,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://linktr.ee/volvogroup"
+   ],
+   "телефоны": [
+    "8 (800) 444-71-34",
+    "+7 (8442) 35-40-35"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автосалон",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "car_wash"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volvo/1026197261/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "99327736332",
+   "название": "Якудза Мастер",
+   "seoname": "yakudza_master",
+   "адрес": "ул. Могилевича, 55",
+   "координаты": [
+    44.579309,
+    48.801177
+   ],
+   "рейтинг": 4.6,
+   "оценок": 67,
+   "отзывов": 24,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 510-37-67"
+   ],
+   "часы": "ежедневно, 07:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "preliminary_registration",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yakudza_master/99327736332/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "182375909437",
+   "название": "Авто-Дизель",
+   "seoname": "avto_dizel",
+   "адрес": "Переяславская ул., 3Б",
+   "координаты": [
+    44.604972,
+    48.822999
+   ],
+   "рейтинг": 4.1,
+   "оценок": 45,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://avtodizel34.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 26-36-26",
+    "+7 (961) 677-55-77",
+    "+7 (961) 677-11-77",
+    "+7 (961) 677-44-77"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "автосервис, автотехцентр",
+    "диагностический центр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "delivery",
+    "diesel_service",
+    "freight_car_service",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "pickup",
+    "street_entrance",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_dizel/182375909437/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "170801018418",
+   "название": "Renault trucks",
+   "seoname": "renault_trucks",
+   "адрес": "ул. Костюченко, 4/1, территория Рабочий посёлок Водстрой",
+   "координаты": [
+    44.553436,
+    48.842976
+   ],
+   "рейтинг": 3.3,
+   "оценок": 14,
+   "отзывов": 6,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "грузовые автомобили, грузовая техника",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/renault_trucks/170801018418/",
+   "найдено_по": "ремонт грузовых автомобилей Тракторозаводский район"
+  },
+  {
+   "id": "168552802357",
+   "название": "Юность",
+   "seoname": "yunost",
+   "адрес": "ул. Генерала Штеменко, 56Б",
+   "координаты": [
+    44.552854,
+    48.779359
+   ],
+   "рейтинг": 4.4,
+   "оценок": 128,
+   "отзывов": 45,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 085-99-11"
+   ],
+   "часы": "пн-пт круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "engine_endoscopy",
+    "freight_car_service",
+    "guarantee",
+    "heater_flushing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yunost/168552802357/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "217106225691",
+   "название": "Грузовой автосервис",
+   "seoname": "gruzovoy_avtoservis",
+   "адрес": "Производственный пр., 13, рабочий посёлок Городище",
+   "координаты": [
+    44.522958,
+    48.81603
+   ],
+   "рейтинг": 4.3,
+   "оценок": 6,
+   "отзывов": 4,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (917) 839-79-82"
+   ],
+   "часы": "пн-пт 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей"
+   ],
+   "признаки": [],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_avtoservis/217106225691/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "202290847115",
+   "название": "Alex Motors",
+   "seoname": "alex_motors",
+   "адрес": "ул. Таращанцев, 68Г",
+   "координаты": [
+    44.578722,
+    48.78467
+   ],
+   "рейтинг": 4.5,
+   "оценок": 320,
+   "отзывов": 153,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://alexmotors34.ru/"
+   ],
+   "телефоны": [
+    "+7 (905) 392-47-39",
+    "+7 (961) 062-22-11"
+   ],
+   "часы": "ежедневно, 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "нанесение покрытий",
+    "тонирование автостёкол"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "armoring_headlights",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "freight_car_service",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/alex_motors/202290847115/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "1044305102",
+   "название": "Автобокс",
+   "seoname": "avtoboks",
+   "адрес": "просп. имени В.И. Ленина, 69А",
+   "координаты": [
+    44.546974,
+    48.752843
+   ],
+   "рейтинг": 4,
+   "оценок": 13,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoboks-prospekt-imeni-vi-lenina.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (904) 759-53-64"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "self_service_car_wash",
+    "starting_the_car",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoboks/1044305102/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "109592994938",
+   "название": "ВолгаТрак",
+   "seoname": "volgatrak",
+   "адрес": "Краснополянская ул., 86",
+   "координаты": [
+    44.497082,
+    48.786538
+   ],
+   "рейтинг": 4.5,
+   "оценок": 17,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (905) 390-22-25"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "ремонт спецтехники"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "trailer_repair",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgatrak/109592994938/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "1070473755",
+   "название": "Топ Драйв",
+   "seoname": "top_drayv",
+   "адрес": "ул. Землячки, 31А, корп. 2",
+   "координаты": [
+    44.504307,
+    48.761184
+   ],
+   "рейтинг": 5,
+   "оценок": 159,
+   "отзывов": 101,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://top-drive34.ru/"
+   ],
+   "телефоны": [
+    "+7 (927) 511-65-57",
+    "+7 (937) 540-57-40",
+    "+7 (937) 740-66-07",
+    "+7 (903) 374-55-40",
+    "+7 (927) 510-46-65",
+    "+7 (8442) 50-46-65"
+   ],
+   "часы": "пн-пт 07:00–20:30; сб,вс 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "грузовые автомобили, грузовая техника",
+    "производство автозапчастей"
+   ],
+   "признаки": [
+    "adblue",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "car_park",
+    "payment_by_credit_card",
+    "pickup",
+    "sale",
+    "spare_parts",
+    "street_entrance",
+    "tire_chains",
+    "wholesale"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/top_drayv/1070473755/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "41317531456",
+   "название": "Техцентр",
+   "seoname": "tekhtsentr",
+   "адрес": "Краснополянская ул., 80",
+   "координаты": [
+    44.492519,
+    48.785486
+   ],
+   "рейтинг": 4.1,
+   "оценок": 31,
+   "отзывов": 7,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://maz34.ru/",
+    "https://v-a-l.ru/",
+    "https://bus-paz.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 26-44-44"
+   ],
+   "часы": "пн-пт 08:30–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "adblue",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "freight_car_service",
+    "generators",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hydraulic_cylinders",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhtsentr/41317531456/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "203264798971",
+   "название": "Восток",
+   "seoname": "vostok",
+   "адрес": "ул. Землячки, 29",
+   "координаты": [
+    44.499657,
+    48.760855
+   ],
+   "рейтинг": 4.9,
+   "оценок": 553,
+   "отзывов": 358,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoservicevolgograd.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 083-23-70",
+    "+7 (961) 078-78-31"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "glass_polishing",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "installing_the_towbar",
+    "keep_tires",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vostok/203264798971/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "99302201574",
+   "название": "Автосфера",
+   "seoname": "avtosfera",
+   "адрес": "ул. Землячки, 60Б",
+   "координаты": [
+    44.502527,
+    48.75947
+   ],
+   "рейтинг": 4.8,
+   "оценок": 55,
+   "отзывов": 27,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avtosfera.online/",
+    "https://avtosfera-ulitsa-zemljachki.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (927) 253-98-88"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "adblue",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "delivery",
+    "diesel_service",
+    "generators",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "ramp",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_chains",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "transportation_storage_dangerous_goods",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtosfera/99302201574/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "158357218008",
+   "название": "Dafmaster",
+   "seoname": "dafmaster",
+   "адрес": "ул. Землячки, 31А, корп. 2",
+   "координаты": [
+    44.503718,
+    48.760959
+   ],
+   "рейтинг": 4.5,
+   "оценок": 79,
+   "отзывов": 19,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 50-70-30",
+    "+7 (8442) 50-50-47"
+   ],
+   "часы": "пн-пт 08:00–19:00; сб,вс 08:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "adblue",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "generators",
+    "guarantee",
+    "hinged_equipment",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "ramp",
+    "repair_of_refrigerated_trucks",
+    "self_service_car_wash",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_chains",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dafmaster/158357218008/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "91426826437",
+   "название": "Тандем",
+   "seoname": "tandem",
+   "адрес": "ул. имени Менделеева, 139Д",
+   "координаты": [
+    44.521466,
+    48.773023
+   ],
+   "рейтинг": 4.2,
+   "оценок": 23,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (902) 658-55-11"
+   ],
+   "часы": "пн-сб 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tandem/91426826437/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "102155016186",
+   "название": "Автоколонна 1513",
+   "seoname": "avtokolonna_1513",
+   "адрес": "Рузаевская ул., 3/1",
+   "координаты": [
+    44.496107,
+    48.784275
+   ],
+   "рейтинг": 4.1,
+   "оценок": 5,
+   "отзывов": 0,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (988) 988-50-89"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtokolonna_1513/102155016186/",
+   "найдено_по": "ремонт грузовых автомобилей Краснооктябрьский район"
+  },
+  {
+   "id": "91347086475",
+   "название": "Аванта-Сервис",
+   "seoname": "avanta_servis",
+   "адрес": "ул. Гвоздкова, 1А",
+   "координаты": [
+    44.441472,
+    48.671219
+   ],
+   "рейтинг": 4.8,
+   "оценок": 247,
+   "отзывов": 148,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avanta-servis-ulitsa-gvozdkova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (937) 102-82-82",
+    "+7 (8442) 46-94-59",
+    "+7 (8442) 46-94-45"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avanta_servis/91347086475/",
+   "найдено_по": "ремонт грузовых автомобилей Центральный район"
+  },
+  {
+   "id": "1112007753",
+   "название": "Авто 34 Рус",
+   "seoname": "avto_34_rus",
+   "адрес": "Электролесовская ул., 15, Волгоград",
+   "координаты": [
+    44.455861,
+    48.666993
+   ],
+   "рейтинг": 4.3,
+   "оценок": 228,
+   "отзывов": 83,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://vlgauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 338-12-77",
+    "+7 (8442) 98-12-77"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "заправка автокондиционеров",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_34_rus/1112007753/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "59535568680",
+   "название": "Спарта",
+   "seoname": "sparta",
+   "адрес": "Краснополянская ул., 72, стр. 2",
+   "координаты": [
+    44.482608,
+    48.777777
+   ],
+   "рейтинг": 4.7,
+   "оценок": 192,
+   "отзывов": 82,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://sparta-remont.ru/"
+   ],
+   "телефоны": [
+    "+7 (960) 877-71-17"
+   ],
+   "часы": "пн-пт 08:00–19:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "металлообработка"
+   ],
+   "признаки": [
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "good_place",
+    "guarantee",
+    "machining_process",
+    "milling",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sparta/59535568680/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "13998729668",
+   "название": "Реф-Холод",
+   "seoname": "ref_kholod",
+   "адрес": "Моторная ул., 15А",
+   "координаты": [
+    44.409743,
+    48.760061
+   ],
+   "рейтинг": 4.7,
+   "оценок": 17,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://tri-medvedja-1692508040.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (937) 710-93-03",
+    "+7 (937) 741-11-10"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт промышленных холодильников",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "adblue",
+    "anti_corrosion_treatment",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "spare_parts",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ref_kholod/13998729668/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "1426169190",
+   "название": "АвтоЛегион-Сервис",
+   "seoname": "avtolegion_servis",
+   "адрес": "Новорядская ул., 120А, посёлок Ангарский",
+   "координаты": [
+    44.487922,
+    48.727038
+   ],
+   "рейтинг": 4.8,
+   "оценок": 864,
+   "отзывов": 357,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 36-57-72"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_glass_replacement",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "door_repair",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "keep_tires",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repair_dsg",
+    "scratch_repair",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtolegion_servis/1426169190/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "18788974728",
+   "название": "Грузовик",
+   "seoname": "gruzovik",
+   "адрес": "ш. Авиаторов, 3",
+   "координаты": [
+    44.47208,
+    48.757123
+   ],
+   "рейтинг": 3.3,
+   "оценок": 33,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (988) 499-23-93",
+    "+7 (917) 337-48-68"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "автомобильные прицепы"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "hinged_equipment",
+    "installing_the_towbar",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "spare_parts_cargo_trailers",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovik/18788974728/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "196150850943",
+   "название": "Дизельцентр",
+   "seoname": "dizeltsentr",
+   "адрес": "ш. Авиаторов, 3, Волгоград",
+   "координаты": [
+    44.473426,
+    48.756532
+   ],
+   "рейтинг": 4.3,
+   "оценок": 110,
+   "отзывов": 46,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://dizelist234.ru/"
+   ],
+   "телефоны": [
+    "+7 (906) 408-62-23",
+    "+7 (927) 512-06-88"
+   ],
+   "часы": "пн-пт 09:00–18:00, перерыв 13:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "diesel_service",
+    "payment_by_credit_card",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/dizeltsentr/196150850943/",
+   "найдено_по": "ремонт грузовых автомобилей Дзержинский район"
+  },
+  {
+   "id": "90232766123",
+   "название": "Легас Трейд",
+   "seoname": "legas_treyd",
+   "адрес": "ул. Неждановой, 8/730",
+   "координаты": [
+    44.44241,
+    48.707179
+   ],
+   "рейтинг": 4.4,
+   "оценок": 7,
+   "отзывов": 6,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 503-14-28",
+    "+7 (927) 546-26-66"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "freight_car_service"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/legas_treyd/90232766123/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "138584881740",
+   "название": "Волга ХОД сервис",
+   "seoname": "volga_khod_servis",
+   "адрес": "ул. Азизбекова, 72, стр. 2",
+   "координаты": [
+    44.455054,
+    48.705337
+   ],
+   "рейтинг": 4.8,
+   "оценок": 17,
+   "отзывов": 17,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volga-hod-servis.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (999) 628-12-43"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "electric car charging station",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "guarantee",
+    "home_visit",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_refrigerated_trucks",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volga_khod_servis/138584881740/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "1464741198",
+   "название": "Центр кузовного ремонта",
+   "seoname": "tsentr_kuzovnogo_remonta",
+   "адрес": "Елецкий пер., 535Г",
+   "координаты": [
+    44.478534,
+    48.708476
+   ],
+   "рейтинг": 4.6,
+   "оценок": 38,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 527-55-59",
+    "+7 (917) 725-25-10",
+    "+7 (988) 963-11-85"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "автосервис, автотехцентр",
+    "покраска автомобилей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tsentr_kuzovnogo_remonta/1464741198/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "6515012917",
+   "название": "Волгоградский эвакуатор",
+   "seoname": "volgogradskiy_evakuator",
+   "адрес": "Звёздная ул., 3/1",
+   "координаты": [
+    44.426965,
+    48.663361
+   ],
+   "рейтинг": 4.7,
+   "оценок": 21,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgogradskij-evakuator-34.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (968) 284-40-64",
+    "+7 (968) 284-40-67"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Эвакуация автомобилей",
+    "автосервис, автотехцентр",
+    "перевозка автомобилей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "preliminary_registration",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgogradskiy_evakuator/6515012917/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "1850915982",
+   "название": "АвтоСтарт",
+   "seoname": "avtostart",
+   "адрес": "Суровикинская ул., 9",
+   "координаты": [
+    44.443395,
+    48.672788
+   ],
+   "рейтинг": 4.3,
+   "оценок": 137,
+   "отзывов": 58,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avto-start34.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 080-41-82",
+    "+7 (927) 519-30-30"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "автосервис, автотехцентр",
+    "ремонт электрооборудования"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "street_entrance",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtostart/1850915982/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "52901046703",
+   "название": "Доктор дизель",
+   "seoname": "doktor_dizel",
+   "адрес": "ул. Генерала Гурова, 1",
+   "координаты": [
+    44.469054,
+    48.729791
+   ],
+   "рейтинг": 4.3,
+   "оценок": 90,
+   "отзывов": 52,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (988) 988-07-98"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "onsite_diagnostics_cars",
+    "turbine repair",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/doktor_dizel/52901046703/",
+   "найдено_по": "ремонт грузовых автомобилей Ворошиловский район"
+  },
+  {
+   "id": "1276879956",
+   "название": "Toptread",
+   "seoname": "toptread",
+   "адрес": "Волгоградская ул., 37, территория Рабочий посёлок Горьковский, Волгоград",
+   "координаты": [
+    44.346753,
+    48.683613
+   ],
+   "рейтинг": 4.2,
+   "оценок": 69,
+   "отзывов": 23,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 253-43-57",
+    "+7 (906) 170-01-99",
+    "+7 (927) 510-10-42",
+    "+7 (8442) 50-10-42"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "кузовной ремонт",
+    "автосигнализация",
+    "автокондиционеры",
+    "автоэмали, автомобильные краски",
+    "шиномонтаж",
+    "автостёкла"
+   ],
+   "признаки": [
+    "auto_glass_repair",
+    "basic_service",
+    "body_repair",
+    "glass_tinting",
+    "installation",
+    "keep_tires",
+    "mobile_tire_service",
+    "payment_by_credit_card",
+    "repairs",
+    "street_entrance",
+    "tire_fitting",
+    "truck_tire_service",
+    "wheel_alignment",
+    "wholesale"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/toptread/1276879956/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "1113024694",
+   "название": "МаксимКар",
+   "seoname": "maksimkar",
+   "адрес": "Волгоградская ул., 176Б, территория Рабочий посёлок Горьковский, Волгоград",
+   "координаты": [
+    44.314438,
+    48.686282
+   ],
+   "рейтинг": 4.2,
+   "оценок": 243,
+   "отзывов": 96,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 35-01-59",
+    "+7 (995) 027-52-50"
+   ],
+   "часы": "пн-пт 08:00–19:00; сб 08:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "payment_by_credit_card",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/maksimkar/1113024694/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "139256901903",
+   "название": "Ремзона 1",
+   "seoname": "remzona_1",
+   "адрес": "ул. Автомобилистов, 2Б",
+   "координаты": [
+    44.443107,
+    48.645512
+   ],
+   "рейтинг": 4.2,
+   "оценок": 3,
+   "отзывов": 3,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (904) 407-22-32"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "ремонт автоэлектрики",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "payment_by_credit_card"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remzona_1/139256901903/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "1581365497",
+   "название": "Автомини",
+   "seoname": "avtomini",
+   "адрес": "Казахская ул., 47",
+   "координаты": [
+    44.425347,
+    48.671584
+   ],
+   "рейтинг": 4.4,
+   "оценок": 24,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 663-59-25",
+    "+7 (902) 311-40-18",
+    "+7 (927) 257-10-68",
+    "+7 (961) 660-10-15"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "body_repair",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomini/1581365497/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "181448059747",
+   "название": "AutoFast",
+   "seoname": "autofast",
+   "адрес": "ул. Тимирязева, 11А",
+   "координаты": [
+    44.437693,
+    48.678849
+   ],
+   "рейтинг": 4.8,
+   "оценок": 104,
+   "отзывов": 56,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://autofast34.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 666-46-33",
+    "+7 (987) 653-88-81",
+    "+7 (8442) 56-33-43"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Развал-схождение",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autofast/181448059747/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "83944955913",
+   "название": "Автовек",
+   "seoname": "avtovek",
+   "адрес": "территория посёлок имени Саши Чекалина, 50",
+   "координаты": [
+    44.428644,
+    48.564948
+   ],
+   "рейтинг": 4.3,
+   "оценок": 23,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (929) 785-33-55",
+    "+7 (937) 080-44-77",
+    "+7 (937) 533-44-40"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtovek/83944955913/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "177838179557",
+   "название": "Траксто",
+   "seoname": "traksto",
+   "адрес": "ул. Генерала Шумилова, 7",
+   "координаты": [
+    44.444721,
+    48.567974
+   ],
+   "рейтинг": 4.8,
+   "оценок": 17,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://traksto.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (917) 648-88-56"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "disable_photopoi",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/traksto/177838179557/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "177303196231",
+   "название": "Автоэлектрик грузовиков",
+   "seoname": "avtoelektrik_gruzovikov",
+   "адрес": "Промысловая ул., 44, стр. 4, Волгоград",
+   "координаты": [
+    44.470238,
+    48.543284
+   ],
+   "рейтинг": 3.9,
+   "оценок": 8,
+   "отзывов": 1,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vk.link/elektrikgruzovikov",
+    "http://dzen.ru/elektrikvyezd",
+    "http://электрик-выезд.рф/"
+   ],
+   "телефоны": [
+    "+7 (937) 715-09-88"
+   ],
+   "часы": "ежедневно, 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "грузовые автомобили, грузовая техника",
+    "автотехпомощь"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "field_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "home_visit",
+    "hybrid_car_repair",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "urea",
+    "urgent_departure",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoelektrik_gruzovikov/177303196231/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "108340314623",
+   "название": "Юг Волга",
+   "seoname": "yug_volga",
+   "адрес": "Лазоревая ул., 354",
+   "координаты": [
+    44.444609,
+    48.555656
+   ],
+   "рейтинг": 4.7,
+   "оценок": 320,
+   "отзывов": 128,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ugvolga.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 180-90-90",
+    "+7 (900) 180-90-90",
+    "+7 (900) 180-90-90",
+    "+7 (8442) 26-80-94"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Металлообработка",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "coffee_to_go",
+    "diesel_service",
+    "engine_endoscopy",
+    "hybrid_car_repair",
+    "milling",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "plasma_cutting_metal",
+    "preliminary_registration",
+    "restoration_of_details",
+    "retail_trade",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yug_volga/108340314623/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "86600293985",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Волгоградская область, Светлоярский район, Червлёновское сельское поселение",
+   "координаты": [
+    44.353898,
+    48.450544
+   ],
+   "рейтинг": 4.7,
+   "оценок": 49,
+   "отзывов": 25,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 888-22-26"
+   ],
+   "часы": "ежедневно, 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "car_wash",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/86600293985/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "140840496512",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Лазоревая ул., 346",
+   "координаты": [
+    44.447697,
+    48.553999
+   ],
+   "рейтинг": 4.1,
+   "оценок": 7,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 066-03-66"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовая автомойка",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/140840496512/",
+   "найдено_по": "ремонт грузовых автомобилей Советский район"
+  },
+  {
+   "id": "152635050256",
+   "название": "Грузовой автосервис",
+   "seoname": "gruzovoy_avtoservis",
+   "адрес": "Вилянская ул., 18",
+   "координаты": [
+    44.612934,
+    48.52652
+   ],
+   "рейтинг": 4.3,
+   "оценок": 13,
+   "отзывов": 4,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 502-55-96"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "payment_by_credit_card"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/gruzovoy_avtoservis/152635050256/",
+   "найдено_по": "ремонт грузовых автомобилей Кировский район"
+  },
+  {
+   "id": "63929564520",
+   "название": "АвтоСтарт",
+   "seoname": "avtostart",
+   "адрес": "Лазоревая ул., 56",
+   "координаты": [
+    44.511539,
+    48.514543
+   ],
+   "рейтинг": 4.8,
+   "оценок": 235,
+   "отзывов": 124,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avto-start34.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 080-52-27",
+    "+7 (927) 519-30-30"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "ремонт автоэлектрики",
+    "ремонт турбин"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "service_maintenance",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtostart/63929564520/",
+   "найдено_по": "ремонт грузовых автомобилей Красноармейский район"
+  }
+ ],
+ "расширено_по_районам": true
+}

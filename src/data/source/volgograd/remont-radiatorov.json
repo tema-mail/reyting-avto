@@ -1,0 +1,5048 @@
+{
+ "ниша": "Ремонт радиаторов",
+ "ключ": "remont-radiatorov",
+ "запросы": [
+  "ремонт радиатора автомобиля",
+  "ремонт системы охлаждения автомобиля"
+ ],
+ "найдено_в_яндексе": {
+  "ремонт радиатора автомобиля": 60,
+  "ремонт системы охлаждения автомобиля": 47,
+  "ремонт радиатора автомобиля Тракторозаводский район": 9,
+  "ремонт радиатора автомобиля Краснооктябрьский район": 3,
+  "ремонт радиатора автомобиля Центральный район": 21,
+  "ремонт радиатора автомобиля Дзержинский район": 26,
+  "ремонт радиатора автомобиля Ворошиловский район": 25,
+  "ремонт радиатора автомобиля Советский район": 35,
+  "ремонт радиатора автомобиля Кировский район": 31,
+  "ремонт радиатора автомобиля Красноармейский район": 17
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Волгограду (регион 38)",
+ "город": "volgograd",
+ "компании": [
+  {
+   "id": "1018109675",
+   "название": "Арконт, Nissan",
+   "seoname": "arkont_nissan",
+   "адрес": "ул. Маршала Ерёменко, 7Б, Волгоград",
+   "координаты": [
+    44.542287,
+    48.76914
+   ],
+   "рейтинг": 4.9,
+   "оценок": 1181,
+   "отзывов": 535,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://nissan.service-arkont.ru/volgograd"
+   ],
+   "телефоны": [
+    "+7 (8442) 68-57-39"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/arkont_nissan/1018109675/",
+   "последний_отзыв": "2026-11-05",
+   "отзывов_за_12_мес_из_загруженных": 28,
+   "загружено_дат": 92
+  },
+  {
+   "id": "232212372994",
+   "название": "Агат, Lada",
+   "seoname": "agat_lada",
+   "адрес": "просп. имени В.И. Ленина, 118Б, Волгоград",
+   "координаты": [
+    44.589473,
+    48.785704
+   ],
+   "рейтинг": 4.6,
+   "оценок": 1321,
+   "отзывов": 530,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://vgg.agat.lada.ru/?dealer=581924553"
+   ],
+   "телефоны": [
+    "+7 (8442) 68-53-14"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "payment_by_credit_card",
+    "street_entrance",
+    "test_drive",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/agat_lada/232212372994/",
+   "последний_отзыв": "2026-11-01",
+   "отзывов_за_12_мес_из_загруженных": 47,
+   "загружено_дат": 71
+  },
+  {
+   "id": "43628826709",
+   "название": "LADA Агат на Авиаторов",
+   "seoname": "lada_agat_na_aviatorov",
+   "адрес": "ш. Авиаторов, 2Б, Волгоград",
+   "координаты": [
+    44.476936,
+    48.754409
+   ],
+   "рейтинг": 4.6,
+   "оценок": 1186,
+   "отзывов": 518,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://agat34.lada.ru/?dealer=43736679"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-25-19"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "payment_by_credit_card",
+    "registration_inspection",
+    "test_drive",
+    "trade_in",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/lada_agat_na_aviatorov/43628826709/",
+   "последний_отзыв": "2026-10-29",
+   "отзывов_за_12_мес_из_загруженных": 47,
+   "загружено_дат": 73
+  },
+  {
+   "id": "73146318419",
+   "название": "АвтоСтарт",
+   "seoname": "avtostart",
+   "адрес": "ш. Авиаторов, 5",
+   "координаты": [
+    44.469282,
+    48.756472
+   ],
+   "рейтинг": 4.9,
+   "оценок": 1196,
+   "отзывов": 504,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgograd.start-point.ru/"
+   ],
+   "телефоны": [
+    "+7 (927) 519-30-30",
+    "+7 (962) 760-05-57",
+    "+7 (961) 063-95-55",
+    "+7 (905) 061-38-25"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "ремонт автоэлектрики",
+    "ремонт электрооборудования"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtostart/73146318419/",
+   "последний_отзыв": "2026-08-10",
+   "отзывов_за_12_мес_из_загруженных": 25,
+   "загружено_дат": 86
+  },
+  {
+   "id": "224673367785",
+   "название": "Вирбакавто",
+   "seoname": "virbakavto",
+   "адрес": "Череповецкая ул., 132",
+   "координаты": [
+    44.46057,
+    48.691648
+   ],
+   "рейтинг": 4.9,
+   "оценок": 1185,
+   "отзывов": 485,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgograd.virbacavto.ru/",
+    "https://www.virbacavto.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 59-04-13",
+    "8 (800) 600-77-15"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Аккумуляторы, ИБП и зарядные устройства",
+    "шины и диски"
+   ],
+   "признаки": [
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_servicing",
+    "delivery",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "keep_tires",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/virbakavto/224673367785/",
+   "последний_отзыв": "2026-10-09",
+   "отзывов_за_12_мес_из_загруженных": 34,
+   "загружено_дат": 80
+  },
+  {
+   "id": "88655542517",
+   "название": "Fit Service",
+   "seoname": "fit_service",
+   "адрес": "ул. Землячки, 39Г",
+   "координаты": [
+    44.512448,
+    48.763583
+   ],
+   "рейтинг": 4.9,
+   "оценок": 700,
+   "отзывов": 439,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgograd.fitauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 60-92-95"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "экспресс-пункт замены масла"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/fit_service/88655542517/",
+   "последний_отзыв": "2026-11-07",
+   "отзывов_за_12_мес_из_загруженных": 62,
+   "загружено_дат": 87
+  },
+  {
+   "id": "1206443606",
+   "название": "Volkswagen сервис Арконт",
+   "seoname": "volkswagen_servis_arkont",
+   "адрес": "просп. имени В.И. Ленина, 113Д, Волгоград",
+   "координаты": [
+    44.567895,
+    48.772399
+   ],
+   "рейтинг": 4.9,
+   "оценок": 986,
+   "отзывов": 398,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volkswagen.service-arkont.ru/volgograd"
+   ],
+   "телефоны": [
+    "+7 (8442) 68-57-37",
+    "+7 (8442) 20-11-59",
+    "+7 (8442) 20-11-69"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volkswagen_servis_arkont/1206443606/",
+   "последний_отзыв": "2026-10-29",
+   "отзывов_за_12_мес_из_загруженных": 32,
+   "загружено_дат": 93
+  },
+  {
+   "id": "44294995349",
+   "название": "Jack Cars",
+   "seoname": "jack_cars",
+   "адрес": "Козловская ул., 44А",
+   "координаты": [
+    44.480812,
+    48.689577
+   ],
+   "рейтинг": 4.7,
+   "оценок": 788,
+   "отзывов": 383,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://jackcars.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 51-55-15",
+    "+7 (927) 511-55-15"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "installation",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repairs",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/jack_cars/44294995349/",
+   "последний_отзыв": "2026-11-02",
+   "отзывов_за_12_мес_из_загруженных": 20,
+   "загружено_дат": 55
+  },
+  {
+   "id": "203264798971",
+   "название": "Восток",
+   "seoname": "vostok",
+   "адрес": "ул. Землячки, 29",
+   "координаты": [
+    44.499657,
+    48.760855
+   ],
+   "рейтинг": 4.9,
+   "оценок": 553,
+   "отзывов": 358,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoservicevolgograd.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 083-23-70"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "детейлинг"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "glass_polishing",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "installing_the_towbar",
+    "keep_tires",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vostok/203264798971/",
+   "последний_отзыв": "2026-09-28",
+   "отзывов_за_12_мес_из_загруженных": 42,
+   "загружено_дат": 83
+  },
+  {
+   "id": "123708316263",
+   "название": "Пробегсервис",
+   "seoname": "probegservis",
+   "адрес": "Историческая ул., 170",
+   "координаты": [
+    44.470613,
+    48.773385
+   ],
+   "рейтинг": 4.8,
+   "оценок": 475,
+   "отзывов": 287,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://сервис.пробегсервис.рф/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-46-93"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "engine_endoscopy",
+    "flywheel_repair",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hydroblock_repair",
+    "injector_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "torque_converter_repair",
+    "turbine repair",
+    "variator_repair",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/probegservis/123708316263/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 53,
+   "загружено_дат": 71
+  },
+  {
+   "id": "1035827057",
+   "название": "Легион Авто",
+   "seoname": "legion_avto",
+   "адрес": "ул. Танкистов, 11А, микрорайон Жилгородок",
+   "координаты": [
+    44.504225,
+    48.77265
+   ],
+   "рейтинг": 4.9,
+   "оценок": 392,
+   "отзывов": 221,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 791-86-86",
+    "+7 (8442) 91-86-86"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб,вс 09:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/legion_avto/1035827057/",
+   "последний_отзыв": "2026-10-07",
+   "отзывов_за_12_мес_из_загруженных": 49,
+   "загружено_дат": 89
+  },
+  {
+   "id": "219758646782",
+   "название": "De Service",
+   "seoname": "de_service",
+   "адрес": "Логовская ул., 3",
+   "координаты": [
+    44.438838,
+    48.667307
+   ],
+   "рейтинг": 5,
+   "оценок": 209,
+   "отзывов": 149,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://cp.gipix-lite.ru/booking/booking-51e64b45"
+   ],
+   "телефоны": [
+    "+7 (919) 988-40-44"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "adblue",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "certified_service",
+    "chip_tuning",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "generators",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_chains",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/de_service/219758646782/",
+   "последний_отзыв": "2026-10-26",
+   "отзывов_за_12_мес_из_загруженных": 45,
+   "загружено_дат": 70
+  },
+  {
+   "id": "91347086475",
+   "название": "Аванта-Сервис",
+   "seoname": "avanta_servis",
+   "адрес": "ул. Гвоздкова, 1А",
+   "координаты": [
+    44.441472,
+    48.671219
+   ],
+   "рейтинг": 4.8,
+   "оценок": 247,
+   "отзывов": 148,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avanta-servis-ulitsa-gvozdkova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (937) 102-82-82",
+    "+7 (8442) 46-94-59",
+    "+7 (8442) 46-94-45"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "cylinder_blocks_boring",
+    "cylinder_liners",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "injector_repair",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avanta_servis/91347086475/",
+   "последний_отзыв": "2026-09-16",
+   "отзывов_за_12_мес_из_загруженных": 16,
+   "загружено_дат": 76
+  },
+  {
+   "id": "92322754626",
+   "название": "Агат, Geely",
+   "seoname": "agat_geely",
+   "адрес": "просп. имени В.И. Ленина, 116Г",
+   "координаты": [
+    44.586819,
+    48.783871
+   ],
+   "рейтинг": 5,
+   "оценок": 359,
+   "отзывов": 125,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://geely-agat34.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-48-95"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/agat_geely/92322754626/",
+   "последний_отзыв": "2026-10-30",
+   "отзывов_за_12_мес_из_загруженных": 38,
+   "загружено_дат": 83
+  },
+  {
+   "id": "35079868370",
+   "название": "Гараж Старт",
+   "seoname": "garazh_start",
+   "адрес": "Льговская ул., 1Г",
+   "координаты": [
+    44.582872,
+    48.796252
+   ],
+   "рейтинг": 5,
+   "оценок": 170,
+   "отзывов": 124,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://garazh-start.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 96-64-16",
+    "+7 (937) 722-19-88"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "urea",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/garazh_start/35079868370/",
+   "последний_отзыв": "2026-09-05",
+   "отзывов_за_12_мес_из_загруженных": 50,
+   "загружено_дат": 82
+  },
+  {
+   "id": "137060014514",
+   "название": "Емк",
+   "seoname": "yemk",
+   "адрес": "просп. имени В.И. Ленина, 98Л/1, Волгоград",
+   "координаты": [
+    44.552664,
+    48.7483
+   ],
+   "рейтинг": 4.4,
+   "оценок": 233,
+   "отзывов": 118,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://emk34.ru/"
+   ],
+   "телефоны": [
+    "+7 (988) 490-62-20",
+    "+7 (903) 468-32-99"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "chip_tuning",
+    "cylinder_blocks_boring",
+    "painting_car_rims",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yemk/137060014514/"
+  },
+  {
+   "id": "244706340045",
+   "название": "Rm Service",
+   "seoname": "rm_service",
+   "адрес": "просп. имени В.И. Ленина, 59, стр. 9",
+   "координаты": [
+    44.541275,
+    48.735145
+   ],
+   "рейтинг": 5,
+   "оценок": 170,
+   "отзывов": 108,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 545-03-21"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб,вс 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "good_place",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "street_entrance",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rm_service/244706340045/"
+  },
+  {
+   "id": "1285784551",
+   "название": "Автомастер34",
+   "seoname": "avtomaster34",
+   "адрес": "Историческая ул., 191/3",
+   "координаты": [
+    44.463352,
+    48.775323
+   ],
+   "рейтинг": 4.7,
+   "оценок": 188,
+   "отзывов": 104,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://автомастер34.рф/",
+    "http://автомастер34-азия-корея.рф/"
+   ],
+   "телефоны": [
+    "+7 (903) 468-33-34"
+   ],
+   "часы": "ежедневно, 08:30–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "hinged_equipment",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "pickup",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster34/1285784551/"
+  },
+  {
+   "id": "113803361658",
+   "название": "Сервисный центр Subaru Арконт",
+   "seoname": "servisny_tsentr_subaru_arkont",
+   "адрес": "ул. Землячки, 25, Волгоград",
+   "координаты": [
+    44.496104,
+    48.758893
+   ],
+   "рейтинг": 4.9,
+   "оценок": 225,
+   "отзывов": 98,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://subaru.service-arkont.ru/volgograd"
+   ],
+   "телефоны": [
+    "+7 (8442) 68-57-90"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "electric car charging station",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servisny_tsentr_subaru_arkont/113803361658/"
+  },
+  {
+   "id": "14054644819",
+   "название": "Тех34",
+   "seoname": "tekh34",
+   "адрес": "Волгоград, район Второй Волгоград",
+   "координаты": [
+    44.479524,
+    48.687065
+   ],
+   "рейтинг": 5,
+   "оценок": 171,
+   "отзывов": 96,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://www.teh34.ru/",
+    "https://oto-register.autoins.ru/pto/"
+   ],
+   "телефоны": [
+    "+7 (904) 400-59-99"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 10:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "пункт техосмотра"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekh34/14054644819/"
+  },
+  {
+   "id": "174779410263",
+   "название": "G-Energy Service",
+   "seoname": "g_energy_service",
+   "адрес": "ул. Рокоссовского, 6Б",
+   "координаты": [
+    44.493201,
+    48.710222
+   ],
+   "рейтинг": 4.8,
+   "оценок": 175,
+   "отзывов": 91,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://g-energy.org/service/ru/station/g-energy-service-volgograd_RU-0128"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-25-94"
+   ],
+   "часы": "ежедневно, 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/g_energy_service/174779410263/"
+  },
+  {
+   "id": "56536639643",
+   "название": "Сервис Плюс",
+   "seoname": "servis_plyus",
+   "адрес": "Коммунальная ул., 75",
+   "координаты": [
+    44.527783,
+    48.720405
+   ],
+   "рейтинг": 4.7,
+   "оценок": 137,
+   "отзывов": 87,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://servis-pljus-1758884466.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (917) 333-53-35",
+    "+7 (917) 333-55-88"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "good_place",
+    "preliminary_registration",
+    "street_entrance",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_plyus/56536639643/"
+  },
+  {
+   "id": "1112007753",
+   "название": "Авто 34 Рус",
+   "seoname": "avto_34_rus",
+   "адрес": "Электролесовская ул., 15",
+   "координаты": [
+    44.455861,
+    48.666993
+   ],
+   "рейтинг": 4.3,
+   "оценок": 228,
+   "отзывов": 83,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://vlgauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 338-12-77",
+    "+7 (8442) 98-12-77"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "заправка автокондиционеров",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_34_rus/1112007753/"
+  },
+  {
+   "id": "35796887968",
+   "название": "Драйвер",
+   "seoname": "drayver",
+   "адрес": "Череповецкая ул., 29",
+   "координаты": [
+    44.466274,
+    48.69439
+   ],
+   "рейтинг": 4.5,
+   "оценок": 194,
+   "отзывов": 72,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://servicedriver.ru/",
+    "http://jivo.chat/dVRVvQ3TgG"
+   ],
+   "телефоны": [
+    "+7 (917) 338-50-05",
+    "+7 (8442) 98-50-05"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_valeting",
+    "car_wash",
+    "car_waxing",
+    "electric car charging station",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/drayver/35796887968/"
+  },
+  {
+   "id": "37238543974",
+   "название": "Осно-Сервис",
+   "seoname": "osno_servis",
+   "адрес": "ш. Авиаторов, 11, Волгоград",
+   "координаты": [
+    44.46295,
+    48.757733
+   ],
+   "рейтинг": 5,
+   "оценок": 149,
+   "отзывов": 72,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://osno-servis.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (906) 404-69-69"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/osno_servis/37238543974/"
+  },
+  {
+   "id": "29735258873",
+   "название": "De. po. sg",
+   "seoname": "de_po_sg",
+   "адрес": "Козловская ул., 34",
+   "координаты": [
+    44.486057,
+    48.692843
+   ],
+   "рейтинг": 4.4,
+   "оценок": 116,
+   "отзывов": 67,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (995) 027-72-57",
+    "+7 (995) 027-75-57"
+   ],
+   "часы": "пн-пт 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/de_po_sg/29735258873/"
+  },
+  {
+   "id": "67233178544",
+   "название": "ГрандАвто",
+   "seoname": "grandavto",
+   "адрес": "Волгоград, ГК Новостройка, 42",
+   "координаты": [
+    44.428054,
+    48.658111
+   ],
+   "рейтинг": 4.8,
+   "оценок": 74,
+   "отзывов": 66,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://grandauto-1694159143.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (904) 771-31-71",
+    "+7 (988) 048-79-29"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "эвакуация автомобилей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "aquablasting",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "field_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "heater_flushing",
+    "home_visit",
+    "hybrid_car_repair",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "toilet",
+    "urgent_departure",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/grandavto/67233178544/"
+  },
+  {
+   "id": "229863871901",
+   "название": "Авторемонт",
+   "seoname": "avtoremont",
+   "адрес": "Глубокоовражная ул., 35К",
+   "координаты": [
+    44.501713,
+    48.70869
+   ],
+   "рейтинг": 4.5,
+   "оценок": 96,
+   "отзывов": 60,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 872-64-25"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "эвакуация автомобилей"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont/229863871901/"
+  },
+  {
+   "id": "126629659029",
+   "название": "Ссс-р",
+   "seoname": "sss_r",
+   "адрес": "Ардатовская ул., 9",
+   "координаты": [
+    44.472975,
+    48.693089
+   ],
+   "рейтинг": 4.9,
+   "оценок": 115,
+   "отзывов": 48,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://sss-r-avtoservis.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (906) 403-53-33",
+    "+7 (961) 677-43-34"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–17:00; вс 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sss_r/126629659029/"
+  },
+  {
+   "id": "172420554903",
+   "название": "Технология",
+   "seoname": "tekhnologiya",
+   "адрес": "Волгоград, КИГ № 7, 406",
+   "координаты": [
+    44.413565,
+    48.622986
+   ],
+   "рейтинг": 5,
+   "оценок": 68,
+   "отзывов": 48,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://технология34.рф/"
+   ],
+   "телефоны": [
+    "+7 (903) 377-70-34"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "развал-схождение",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tekhnologiya/172420554903/"
+  },
+  {
+   "id": "82216695092",
+   "название": "Бибикино",
+   "seoname": "bibikino",
+   "адрес": "ул. Рокоссовского, 63",
+   "координаты": [
+    44.508545,
+    48.720854
+   ],
+   "рейтинг": 5,
+   "оценок": 56,
+   "отзывов": 45,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (995) 674-17-90"
+   ],
+   "часы": "вт-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "экспресс-пункт замены масла",
+    "автомойка"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "access_by_agreement",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "cafe",
+    "car_park",
+    "car_polishing",
+    "car_wash",
+    "car_waxing",
+    "diesel_service",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_blacking",
+    "toilet",
+    "urea",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bibikino/82216695092/"
+  },
+  {
+   "id": "45213715708",
+   "название": "GarAuto",
+   "seoname": "garauto",
+   "адрес": "Волгоград, посёлок Ангарский, Новорядская улица",
+   "координаты": [
+    44.486978,
+    48.725563
+   ],
+   "рейтинг": 4.7,
+   "оценок": 93,
+   "отзывов": 43,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (987) 649-11-05"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "keep_tires",
+    "parking_disabled",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_balancing",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/garauto/45213715708/"
+  },
+  {
+   "id": "23974863593",
+   "название": "Technical Point",
+   "seoname": "technical_point",
+   "адрес": "ул. Тракторостроителей, 35, Волгоград",
+   "координаты": [
+    44.599351,
+    48.787599
+   ],
+   "рейтинг": 4.7,
+   "оценок": 45,
+   "отзывов": 34,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://technical-point-volgograd.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 45-94-46"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "заправка автокондиционеров",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/technical_point/23974863593/"
+  },
+  {
+   "id": "1199542095",
+   "название": "Волгакамазавтосервис",
+   "seoname": "volgakamazavtoservis",
+   "адрес": "Моторная ул., 40",
+   "координаты": [
+    44.40889,
+    48.763707
+   ],
+   "рейтинг": 4.2,
+   "оценок": 148,
+   "отзывов": 31,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://volteh-kamazservis.ru/",
+    "https://volteh-kamazservis.ru/servisnyy-tsentry-shacman.php"
+   ],
+   "телефоны": [
+    "+7 (8442) 43-00-56"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "спецтехника и спецавтомобили"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "refuse_and_street_sweeping_vehicles",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/volgakamazavtoservis/1199542095/"
+  },
+  {
+   "id": "84054269986",
+   "название": "Автоклиника 134",
+   "seoname": "avtoklinika_134",
+   "адрес": "просп. имени В.И. Ленина, 69А",
+   "координаты": [
+    44.546809,
+    48.752886
+   ],
+   "рейтинг": 4.9,
+   "оценок": 48,
+   "отзывов": 31,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoklinika-134.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (927) 518-12-62"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "preliminary_registration",
+    "repairs",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoklinika_134/84054269986/"
+  },
+  {
+   "id": "198246767678",
+   "название": "Бикс авто",
+   "seoname": "biks_avto",
+   "адрес": "Университетский просп., 85А/1",
+   "координаты": [
+    44.44111,
+    48.65168
+   ],
+   "рейтинг": 4.4,
+   "оценок": 76,
+   "отзывов": 29,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://bixauto.net/"
+   ],
+   "телефоны": [
+    "+7 (988) 498-82-20",
+    "+7 (927) 527-18-88"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gas_stops",
+    "generators",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_balancing"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/biks_avto/198246767678/"
+  },
+  {
+   "id": "171542258583",
+   "название": "AvtoVod",
+   "seoname": "avtovod",
+   "адрес": "Продольная ул., 2А",
+   "координаты": [
+    44.494111,
+    48.715494
+   ],
+   "рейтинг": 4.9,
+   "оценок": 35,
+   "отзывов": 28,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avtovod.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (902) 654-14-44"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "disable_captions",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "ramp",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtovod/171542258583/"
+  },
+  {
+   "id": "1174449489",
+   "название": "Автосервис+",
+   "seoname": "avtoservis_",
+   "адрес": "ул. Качинцев, 77Б",
+   "координаты": [
+    44.505222,
+    48.737976
+   ],
+   "рейтинг": 4.2,
+   "оценок": 36,
+   "отзывов": 15,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoserviceplus34.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (903) 317-30-70",
+    "+7 (904) 778-00-08",
+    "+7 (961) 693-06-00"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "развал-схождение",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_/1174449489/"
+  },
+  {
+   "id": "18679296246",
+   "название": "Автосервис+",
+   "seoname": "avtoservis_",
+   "адрес": "ул. Герцена, 6, Волгоград",
+   "координаты": [
+    44.546331,
+    48.752784
+   ],
+   "рейтинг": 4.3,
+   "оценок": 12,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (906) 401-29-29"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_/18679296246/"
+  },
+  {
+   "id": "8949621522",
+   "название": "Автореанимация34",
+   "seoname": "avtoreanimatsiya34",
+   "адрес": "Котлубанская ул., 100/1, Волгоград",
+   "координаты": [
+    44.467613,
+    48.694515
+   ],
+   "рейтинг": 4.1,
+   "оценок": 5,
+   "отзывов": 1,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (996) 483-10-33",
+    "+7 (927) 510-34-15",
+    "+7 (8442) 50-09-11"
+   ],
+   "часы": "ежедневно, 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "chip_tuning",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoreanimatsiya34/8949621522/"
+  },
+  {
+   "id": "88386258393",
+   "название": "AvtoMasteR",
+   "seoname": "avtomaster",
+   "адрес": "Коммунистическая ул., 5Б",
+   "координаты": [
+    44.509797,
+    48.709661
+   ],
+   "рейтинг": 3.8,
+   "оценок": 12,
+   "отзывов": 8,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomaster34.ru/prays-list"
+   ],
+   "телефоны": [
+    "+7 (927) 510-20-91",
+    "+7 (8442) 50-20-91"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "commercial_vehicles_repair",
+    "guarantee",
+    "injectors_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster/88386258393/"
+  },
+  {
+   "id": "189423083878",
+   "название": "Агат, Tenet",
+   "seoname": "agat_tenet",
+   "адрес": "просп. имени В.И. Ленина, 118Б, Волгоград",
+   "координаты": [
+    44.589101,
+    48.78529
+   ],
+   "рейтинг": 4.9,
+   "оценок": 58,
+   "отзывов": 37,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://agat34-tenet.ru/",
+    "https://tenet-agat-134.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-28-09"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "epassport_for_vehicles",
+    "guarantee",
+    "loan_processing",
+    "payment_by_credit_card",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/agat_tenet/189423083878/",
+   "найдено_по": "ремонт радиатора автомобиля Тракторозаводский район"
+  },
+  {
+   "id": "149397587503",
+   "название": "Моторс Кардио",
+   "seoname": "motors_kardio",
+   "адрес": "Латошинская ул., 93В",
+   "координаты": [
+    44.629505,
+    48.867419
+   ],
+   "рейтинг": 2.9,
+   "оценок": 80,
+   "отзывов": 31,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 888-40-10",
+    "+7 (917) 838-61-69"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт АКПП",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "freight_car_service",
+    "installation",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "repair_of_refrigerated_trucks",
+    "repairs",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motors_kardio/149397587503/",
+   "найдено_по": "ремонт радиатора автомобиля Тракторозаводский район"
+  },
+  {
+   "id": "39408816950",
+   "название": "АвтоРеМонт",
+   "seoname": "avtoremont",
+   "адрес": "Переяславская ул., 16",
+   "координаты": [
+    44.605306,
+    48.820265
+   ],
+   "рейтинг": 4.4,
+   "оценок": 19,
+   "отзывов": 13,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (905) 331-91-18",
+    "+7 (991) 080-71-70"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont/39408816950/",
+   "найдено_по": "ремонт радиатора автомобиля Тракторозаводский район"
+  },
+  {
+   "id": "1687716142",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Ясная ул., 9",
+   "координаты": [
+    44.588382,
+    48.80207
+   ],
+   "рейтинг": 4.5,
+   "оценок": 102,
+   "отзывов": 37,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 085-64-15",
+    "+7 (927) 521-87-49",
+    "+7 (927) 085-64-15"
+   ],
+   "часы": "пн-пт 08:30–18:00; сб 08:30–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "автоакустика"
+   ],
+   "признаки": [
+    "street_entrance",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/1687716142/",
+   "найдено_по": "ремонт радиатора автомобиля Тракторозаводский район"
+  },
+  {
+   "id": "94568805185",
+   "название": "Артливин",
+   "seoname": "artlivin",
+   "адрес": "ул. имени Менделеева, 143А, Волгоград",
+   "координаты": [
+    44.520452,
+    48.774087
+   ],
+   "рейтинг": 4.5,
+   "оценок": 12,
+   "отзывов": 11,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 50-11-50",
+    "+7 (927) 510-11-50",
+    "+7 (934) 000-00-88",
+    "+7 (966) 777-11-16"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "certified_service",
+    "engine_endoscopy",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/artlivin/94568805185/",
+   "найдено_по": "ремонт радиатора автомобиля Тракторозаводский район"
+  },
+  {
+   "id": "37203490572",
+   "название": "Рен-сервис",
+   "seoname": "ren_servis",
+   "адрес": "ул. Чапаева, 28, Волгоград",
+   "координаты": [
+    44.502484,
+    48.719557
+   ],
+   "рейтинг": 4.9,
+   "оценок": 429,
+   "отзывов": 227,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (904) 402-23-33"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ren_servis/37203490572/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "6114757082",
+   "название": "Форд Сервис",
+   "seoname": "ford_servis",
+   "адрес": "Глубокоовражная ул., 363А",
+   "координаты": [
+    44.498182,
+    48.707757
+   ],
+   "рейтинг": 5,
+   "оценок": 178,
+   "отзывов": 133,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://ford-servis-glubokoovrazhnaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (905) 332-34-41"
+   ],
+   "часы": "вт,ср,пт,сб 10:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/ford_servis/6114757082/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "112663256610",
+   "название": "О3",
+   "seoname": "o3",
+   "адрес": "ул. Хиросимы, 28",
+   "координаты": [
+    44.520712,
+    48.728829
+   ],
+   "рейтинг": 4.8,
+   "оценок": 18,
+   "отзывов": 14,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 069-80-35",
+    "+7 (996) 484-17-98",
+    "+7 (961) 090-90-94"
+   ],
+   "часы": "пн-сб 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "home_visit",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "toilet",
+    "toilet_for_disabled",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/o3/112663256610/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "131188956997",
+   "название": "Моторс",
+   "seoname": "motors",
+   "адрес": "просп. Маршала Жукова, 94",
+   "координаты": [
+    44.494415,
+    48.737698
+   ],
+   "рейтинг": 4.9,
+   "оценок": 23,
+   "отзывов": 20,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 510-52-22",
+    "+7 (8442) 50-52-22"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "carbon_fiber_lamination",
+    "cars_russification",
+    "ceiling_cleaning",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "disk_maintenance",
+    "elevator_wheelchair_accessible",
+    "engine_endoscopy",
+    "gift_certificate",
+    "glass_polishing",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leather_repair",
+    "ozonation",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "ramp",
+    "removing_dents_without_painting",
+    "repair_dsg",
+    "sandblasting",
+    "scratch_repair",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/motors/131188956997/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "161042977434",
+   "название": "АвтоМастерская Про",
+   "seoname": "avtomasterskaya_pro",
+   "адрес": "ГК Кача, 1-й массив, 1",
+   "координаты": [
+    44.502225,
+    48.742977
+   ],
+   "рейтинг": 3.9,
+   "оценок": 5,
+   "отзывов": 2,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avtomaterskaja-pro-34rus.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (906) 409-38-26"
+   ],
+   "часы": "ежедневно, 08:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomasterskaya_pro/161042977434/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "22022700785",
+   "название": "Авторемонт Газель",
+   "seoname": "avtoremont_gazel",
+   "адрес": "ул. Качинцев, 65",
+   "координаты": [
+    44.511757,
+    48.737839
+   ],
+   "рейтинг": 4.7,
+   "оценок": 43,
+   "отзывов": 15,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 890-94-31"
+   ],
+   "часы": "ежедневно, 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "field_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "street_entrance",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont_gazel/22022700785/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "107793534539",
+   "название": "Белый Сервис",
+   "seoname": "bely_servis",
+   "адрес": "просп. имени В.И. Ленина, 98Л",
+   "координаты": [
+    44.552603,
+    48.748783
+   ],
+   "рейтинг": 4.2,
+   "оценок": 41,
+   "отзывов": 13,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (902) 313-47-25"
+   ],
+   "часы": "пн-пт 08:00–18:00, перерыв 12:00–13:00; сб 10:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "студия тюнинга"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "autovinil",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "installation_of_exhaust_systems",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bely_servis/107793534539/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "1044305102",
+   "название": "Автобокс",
+   "seoname": "avtoboks",
+   "адрес": "просп. имени В.И. Ленина, 69А",
+   "координаты": [
+    44.546974,
+    48.752843
+   ],
+   "рейтинг": 4,
+   "оценок": 13,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoboks-prospekt-imeni-vi-lenina.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (904) 759-53-64"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "self_service_car_wash",
+    "starting_the_car",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoboks/1044305102/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "187441146870",
+   "название": "АвтоСервис-Шехватова",
+   "seoname": "avtoservis_shekhvatova",
+   "адрес": "ул. Герцена, 6",
+   "координаты": [
+    44.546606,
+    48.75262
+   ],
+   "рейтинг": 4.1,
+   "оценок": 3,
+   "отзывов": 2,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (906) 401-29-29"
+   ],
+   "часы": "пн-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт АКПП"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "payment_by_credit_card",
+    "preliminary_registration"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_shekhvatova/187441146870/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "11317750173",
+   "название": "ЧипФорс",
+   "seoname": "chipfors",
+   "адрес": "ул. Качинцев, 77",
+   "координаты": [
+    44.505516,
+    48.735614
+   ],
+   "рейтинг": 4.3,
+   "оценок": 19,
+   "отзывов": 3,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 555-66-63"
+   ],
+   "часы": "ежедневно, 10:00–22:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "onsite_diagnostics_cars",
+    "preliminary_registration",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/chipfors/11317750173/",
+   "найдено_по": "ремонт радиатора автомобиля Центральный район"
+  },
+  {
+   "id": "42084958259",
+   "название": "Ремзона",
+   "seoname": "remzona",
+   "адрес": "ул. Пржевальского, 21, Волгоград",
+   "координаты": [
+    44.508898,
+    48.778263
+   ],
+   "рейтинг": 5,
+   "оценок": 243,
+   "отзывов": 104,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 98-48-98",
+    "+7 (909) 384-74-74"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "preliminary_registration",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remzona/42084958259/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1109678447",
+   "название": "Интуравто",
+   "seoname": "inturavto",
+   "адрес": "Авторемонтная ул., 11, Волгоград",
+   "координаты": [
+    44.439495,
+    48.755054
+   ],
+   "рейтинг": 4.5,
+   "оценок": 91,
+   "отзывов": 40,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (902) 312-07-88",
+    "+7 (961) 688-48-93"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–12:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автохимчистка",
+    "детейлинг"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "antichrome",
+    "aquablasting",
+    "arches_noise_insulation",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_armoring",
+    "car_body_film",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "cars_russification",
+    "ceiling_cleaning",
+    "certified_service",
+    "chip_tuning",
+    "chrome_plating",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "gift_certificate",
+    "glass_polishing",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "leather_repair",
+    "ozonation",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "repair_dsg",
+    "scratch_repair",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/inturavto/1109678447/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1426169190",
+   "название": "АвтоЛегион-Сервис",
+   "seoname": "avtolegion_servis",
+   "адрес": "Новорядская ул., 120А, посёлок Ангарский",
+   "координаты": [
+    44.487922,
+    48.727038
+   ],
+   "рейтинг": 4.8,
+   "оценок": 864,
+   "отзывов": 357,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 36-57-72"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_glass_replacement",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "door_repair",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "keep_tires",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "repair_dsg",
+    "scratch_repair",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtolegion_servis/1426169190/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "92352324051",
+   "название": "911lab",
+   "seoname": "911lab",
+   "адрес": "ул. Домостроителей, 5Д",
+   "координаты": [
+    44.456021,
+    48.768848
+   ],
+   "рейтинг": 4.9,
+   "оценок": 25,
+   "отзывов": 24,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (995) 032-01-11"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "автоателье"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "engine_endoscopy",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "toilet",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/911lab/92352324051/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1632280797",
+   "название": "АвтоГрад",
+   "seoname": "avtograd",
+   "адрес": "Ангарская ул., 160",
+   "координаты": [
+    44.46005,
+    48.728626
+   ],
+   "рейтинг": 4.3,
+   "оценок": 234,
+   "отзывов": 77,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 510-40-98",
+    "+7 (905) 393-54-24",
+    "+7 (927) 251-65-67",
+    "+7 (961) 089-95-36"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_wash",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtograd/1632280797/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1266917662",
+   "название": "Вирбакавто",
+   "seoname": "virbakavto",
+   "адрес": "ул. Землячки, 19Д",
+   "координаты": [
+    44.490882,
+    48.75727
+   ],
+   "рейтинг": 4.9,
+   "оценок": 1454,
+   "отзывов": 652,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://volgograd.virbacavto.ru/",
+    "http://virbacauto.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 59-04-13",
+    "8 (800) 600-77-15"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Аккумуляторы, ИБП и зарядные устройства",
+    "шины и диски"
+   ],
+   "признаки": [
+    "basic_service",
+    "call_button",
+    "car_park",
+    "car_servicing",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "keep_tires",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/virbakavto/1266917662/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "233966094524",
+   "название": "Зона Ремонта",
+   "seoname": "zona_remonta",
+   "адрес": "ул. Землячки, 47Г",
+   "координаты": [
+    44.524349,
+    48.755954
+   ],
+   "рейтинг": 4.3,
+   "оценок": 25,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 088-18-18"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "смазочные материалы"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "mobile_tire_service",
+    "payment_by_credit_card",
+    "pickup",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/zona_remonta/233966094524/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "45281799400",
+   "название": "А. С-Авто",
+   "seoname": "a_s_avto",
+   "адрес": "Историческая ул., 185Г",
+   "координаты": [
+    44.471245,
+    48.767532
+   ],
+   "рейтинг": 4.3,
+   "оценок": 15,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://eurorepar-as.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 26-61-86"
+   ],
+   "часы": "ежедневно, 08:30–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "gift_certificate",
+    "guarantee",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/a_s_avto/45281799400/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "21923826087",
+   "название": "Автопомощь 34",
+   "seoname": "avtopomoshch_34",
+   "адрес": "15-й ряд, 38, гаражный кооператив Домостроитель",
+   "координаты": [
+    44.510217,
+    48.768652
+   ],
+   "рейтинг": 4.4,
+   "оценок": 14,
+   "отзывов": 7,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 549-07-77"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "disable_photopoi",
+    "hybrid_car_repair",
+    "self_car_service",
+    "show_briefly_about_the_place_block",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtopomoshch_34/21923826087/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "149415511347",
+   "название": "СТО Механиков",
+   "seoname": "sto_mekhanikov",
+   "адрес": "ул. 51-й Гвардейской Дивизии, 28К",
+   "координаты": [
+    44.489167,
+    48.767182
+   ],
+   "рейтинг": 4.7,
+   "оценок": 34,
+   "отзывов": 15,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 666-60-60"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/sto_mekhanikov/149415511347/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "52492129707",
+   "название": "ZonaRemonta",
+   "seoname": "zonaremonta",
+   "адрес": "ул. Землячки, 47Г",
+   "координаты": [
+    44.52367,
+    48.758082
+   ],
+   "рейтинг": 3.3,
+   "оценок": 27,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 088-18-18",
+    "+7 (927) 507-92-98"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/zonaremonta/52492129707/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1010137256",
+   "название": "Элси",
+   "seoname": "elsi",
+   "адрес": "Череповецкая ул., 80",
+   "координаты": [
+    44.470493,
+    48.697532
+   ],
+   "рейтинг": 4.7,
+   "оценок": 204,
+   "отзывов": 93,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoservice34.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 844-74-40",
+    "+7 (8442) 95-12-43"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "generators",
+    "good_place",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/elsi/1010137256/",
+   "найдено_по": "ремонт радиатора автомобиля Дзержинский район"
+  },
+  {
+   "id": "1850915982",
+   "название": "АвтоСтарт",
+   "seoname": "avtostart",
+   "адрес": "Суровикинская ул., 9, Волгоград",
+   "координаты": [
+    44.443395,
+    48.672788
+   ],
+   "рейтинг": 4.3,
+   "оценок": 137,
+   "отзывов": 58,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avto-start34.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 080-41-82",
+    "+7 (927) 519-30-30"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "ремонт электрооборудования",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "street_entrance",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtostart/1850915982/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "1242584706",
+   "название": "Mvs-motors",
+   "seoname": "mvs_motors",
+   "адрес": "Череповецкая ул., 102",
+   "координаты": [
+    44.46465,
+    48.693984
+   ],
+   "рейтинг": 4.3,
+   "оценок": 417,
+   "отзывов": 181,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://mvs-motors.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 830-48-31"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "field_service",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "pickup",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/mvs_motors/1242584706/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "13665724253",
+   "название": "Кондерка",
+   "seoname": "konderka",
+   "адрес": "Острогожская ул., 26А, Волгоград",
+   "координаты": [
+    44.462329,
+    48.692078
+   ],
+   "рейтинг": 4.8,
+   "оценок": 25,
+   "отзывов": 20,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://кондёрка.рф/"
+   ],
+   "телефоны": [
+    "+7 (917) 641-07-93"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автомобильные радиаторы",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "installation",
+    "pickup",
+    "preliminary_registration",
+    "repairs",
+    "show_briefly_about_the_place_block"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/konderka/13665724253/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "192768436488",
+   "название": "Авто-помощь 34",
+   "seoname": "avto_pomoshch_34",
+   "адрес": "Автотранспортная ул., 29А, Волгоград",
+   "координаты": [
+    44.434925,
+    48.692472
+   ],
+   "рейтинг": 4.9,
+   "оценок": 28,
+   "отзывов": 17,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 522-70-71"
+   ],
+   "часы": "пн-пт 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_refrigerated_trucks",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avto_pomoshch_34/192768436488/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "224092431816",
+   "название": "Автотехцентр",
+   "seoname": "avtotekhtsentr",
+   "адрес": "Автотранспортная ул., 1А",
+   "координаты": [
+    44.452516,
+    48.686673
+   ],
+   "рейтинг": 4.9,
+   "оценок": 90,
+   "отзывов": 56,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (999) 333-80-08"
+   ],
+   "часы": "пн-пт 09:00–21:00; сб,вс 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "painting_car_rims",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "scratch_repair",
+    "service_maintenance",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "trailer_repair",
+    "vibrationstand",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotekhtsentr/224092431816/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "22480398173",
+   "название": "Бумер-м-134",
+   "seoname": "bumer_m_134",
+   "адрес": "3-я Ельшанская ул., 10",
+   "координаты": [
+    44.460881,
+    48.679959
+   ],
+   "рейтинг": 4.9,
+   "оценок": 24,
+   "отзывов": 22,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avtoservis-3-ja-elshanskaja-ulitsa.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (988) 533-06-70"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб 10:00–14:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "basic_service",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/bumer_m_134/22480398173/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "112887110451",
+   "название": "СПА авто",
+   "seoname": "spa_avto",
+   "адрес": "Перекопская ул., 3, стр. 294",
+   "координаты": [
+    44.426044,
+    48.659966
+   ],
+   "рейтинг": 4.5,
+   "оценок": 14,
+   "отзывов": 13,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (905) 332-21-17",
+    "+7 (8442) 51-50-09",
+    "+7 (8442) 55-10-09"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "OSAGO_repair",
+    "Possible_with_dog",
+    "adblue",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "chip_tuning",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "disable_captions",
+    "disable_photopoi",
+    "engine_endoscopy",
+    "field_service",
+    "gas_stops",
+    "generators",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "hydraulic_cylinders",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "repair_dsg",
+    "sandblasting",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_chains",
+    "toilet",
+    "urea",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/spa_avto/112887110451/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "151074371755",
+   "название": "Customs Box",
+   "seoname": "customs_box",
+   "адрес": "Автотранспортная ул., 29А",
+   "координаты": [
+    44.435188,
+    48.693375
+   ],
+   "рейтинг": 4.7,
+   "оценок": 20,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 082-62-82"
+   ],
+   "часы": "пн-сб 10:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "студия тюнинга"
+   ],
+   "признаки": [],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/customs_box/151074371755/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "1665481402",
+   "название": "Автоцентр",
+   "seoname": "avtotsentr",
+   "адрес": "Суровикинская ул., 9",
+   "координаты": [
+    44.443361,
+    48.67275
+   ],
+   "рейтинг": 4.3,
+   "оценок": 90,
+   "отзывов": 45,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (909) 392-21-64",
+    "+7 (988) 014-49-15"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "магазин бытовой техники",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "automotive_products",
+    "basic_service",
+    "call_button",
+    "car_park",
+    "guarantee",
+    "motorcycle_tire_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "spare_parts",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtotsentr/1665481402/",
+   "найдено_по": "ремонт радиатора автомобиля Ворошиловский район"
+  },
+  {
+   "id": "191358152016",
+   "название": "Фреш Партс",
+   "seoname": "fresh_parts",
+   "адрес": "ул. имени Хорошева, 18Б, Волгоград",
+   "координаты": [
+    44.479336,
+    48.737048
+   ],
+   "рейтинг": 5,
+   "оценок": 168,
+   "отзывов": 102,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://fresh-parts.ru/"
+   ],
+   "телефоны": [
+    "+7 (904) 756-10-39"
+   ],
+   "часы": "пн-пт 09:00–20:00; сб,вс 10:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "adblue",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "certified_service",
+    "coffee_to_go",
+    "commercial_vehicles_repair",
+    "delivery",
+    "engine_endoscopy",
+    "gas_stops",
+    "generators",
+    "gift_certificate",
+    "guarantee",
+    "keep_tires",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "tire_fitting",
+    "toilet",
+    "urea",
+    "vulcanization",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/fresh_parts/191358152016/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "18344173904",
+   "название": "Брайт Парк",
+   "seoname": "brayt_park",
+   "адрес": "ул. Зевина, 3Д",
+   "координаты": [
+    44.42902,
+    48.644574
+   ],
+   "рейтинг": 5,
+   "оценок": 787,
+   "отзывов": 588,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://brightpark-amk.lada.ru/pages/car-service"
+   ],
+   "телефоны": [
+    "+7 (988) 010-27-31",
+    "+7 (8442) 20-57-84"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "good_place",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_fitting",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/brayt_park/18344173904/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "100690416278",
+   "название": "Свои мастера",
+   "seoname": "svoi_mastera",
+   "адрес": "Плодородная ул., 50/173",
+   "координаты": [
+    44.417679,
+    48.662462
+   ],
+   "рейтинг": 5,
+   "оценок": 43,
+   "отзывов": 34,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (902) 654-17-75"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "diesel_service",
+    "gift_certificate",
+    "good_place",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "repair_of_refrigerated_trucks",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/svoi_mastera/100690416278/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "43031474986",
+   "название": "Rx Service",
+   "seoname": "rx_service",
+   "адрес": "ул. Джамбула Джабаева, 28/44А",
+   "координаты": [
+    44.411873,
+    48.652105
+   ],
+   "рейтинг": 4.8,
+   "оценок": 135,
+   "отзывов": 59,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (927) 542-88-81"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "diesel_service",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "street_entrance",
+    "trailer_repair",
+    "turbine repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/rx_service/43031474986/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "1033515609",
+   "название": "АвтоПлюс34",
+   "seoname": "avtoplyus34",
+   "адрес": "Казахская ул., 8Д",
+   "координаты": [
+    44.456587,
+    48.67663
+   ],
+   "рейтинг": 5,
+   "оценок": 462,
+   "отзывов": 335,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://avplus34.ru/magazin-avtozapchastej-avtoplyus-34"
+   ],
+   "телефоны": [
+    "+7 (917) 338-99-93",
+    "+7 (937) 086-73-33",
+    "+7 (904) 778-56-91"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Магазин автозапчастей и автотоваров",
+    "автосервис, автотехцентр",
+    "нанесение покрытий"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "delivery",
+    "diesel_service",
+    "gift_certificate",
+    "guarantee",
+    "payment_by_credit_card",
+    "pickup",
+    "street_entrance",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoplyus34/1033515609/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "143108049621",
+   "название": "Лидер авто",
+   "seoname": "lider_avto",
+   "адрес": "Электролесовская ул., 70Л",
+   "координаты": [
+    44.440178,
+    48.653622
+   ],
+   "рейтинг": 4.4,
+   "оценок": 9,
+   "отзывов": 7,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (904) 404-64-14"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "автохимчистка"
+   ],
+   "признаки": [
+    "body_repair",
+    "call_button",
+    "parking_disabled",
+    "street_entrance",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/lider_avto/143108049621/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "152174871868",
+   "название": "Поршень",
+   "seoname": "porshen",
+   "адрес": "ул. 64-й Армии, 145Г",
+   "координаты": [
+    44.425616,
+    48.629168
+   ],
+   "рейтинг": 4.6,
+   "оценок": 21,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 718-88-56",
+    "+7 (937) 518-99-63"
+   ],
+   "часы": "ежедневно, 09:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "street_entrance",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/porshen/152174871868/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "113422098446",
+   "название": "Авторемонт",
+   "seoname": "avtoremont",
+   "адрес": "ул. Джамбула Джабаева, 15",
+   "координаты": [
+    44.413106,
+    48.653644
+   ],
+   "рейтинг": 4.4,
+   "оценок": 55,
+   "отзывов": 25,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 703-00-82",
+    "+7 (904) 751-58-48"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "payment_by_credit_card",
+    "street_entrance",
+    "tire_fitting"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont/113422098446/",
+   "найдено_по": "ремонт радиатора автомобиля Советский район"
+  },
+  {
+   "id": "103983964967",
+   "название": "Автодок34",
+   "seoname": "avtodok34",
+   "адрес": "Волгоград, Печатный переулок",
+   "координаты": [
+    44.439957,
+    48.574583
+   ],
+   "рейтинг": 4.8,
+   "оценок": 20,
+   "отзывов": 16,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (930) 760-17-77"
+   ],
+   "часы": "ежедневно, круглосуточно",
+   "круглосуточно": true,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "field_service",
+    "home_visit",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "preliminary_registration",
+    "self_car_service",
+    "street_entrance",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtodok34/103983964967/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "83944955913",
+   "название": "Автовек",
+   "seoname": "avtovek",
+   "адрес": "территория посёлок имени Саши Чекалина, 50",
+   "координаты": [
+    44.428644,
+    48.564948
+   ],
+   "рейтинг": 4.3,
+   "оценок": 23,
+   "отзывов": 14,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (929) 785-33-55",
+    "+7 (937) 080-44-77",
+    "+7 (937) 533-44-40"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт грузовых автомобилей",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "call_button",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "gift_certificate",
+    "guarantee",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtovek/83944955913/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "108340314623",
+   "название": "Юг Волга",
+   "seoname": "yug_volga",
+   "адрес": "Лазоревая ул., 354",
+   "координаты": [
+    44.444609,
+    48.555656
+   ],
+   "рейтинг": 4.7,
+   "оценок": 320,
+   "отзывов": 128,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ugvolga.ru/"
+   ],
+   "телефоны": [
+    "+7 (900) 180-90-90",
+    "+7 (900) 180-90-90",
+    "+7 (900) 180-90-90",
+    "+7 (8442) 26-80-94"
+   ],
+   "часы": "ежедневно, 08:00–21:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Металлообработка",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "coffee_to_go",
+    "diesel_service",
+    "engine_endoscopy",
+    "hybrid_car_repair",
+    "milling",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "plasma_cutting_metal",
+    "preliminary_registration",
+    "restoration_of_details",
+    "retail_trade",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "toilet_for_disabled",
+    "trailer_repair",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yug_volga/108340314623/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "69555131849",
+   "название": "Авторемонт",
+   "seoname": "avtoremont",
+   "адрес": "ул. Пожарского, 293",
+   "координаты": [
+    44.416648,
+    48.620976
+   ],
+   "рейтинг": 4.4,
+   "оценок": 59,
+   "отзывов": 21,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 699-23-89"
+   ],
+   "часы": "пн-пт 08:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoremont/69555131849/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "117810796938",
+   "название": "АвтоДок34",
+   "seoname": "avtodok34",
+   "адрес": "СНТ Строитель, 8А",
+   "координаты": [
+    44.546395,
+    48.482226
+   ],
+   "рейтинг": 4.9,
+   "оценок": 102,
+   "отзывов": 50,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 088-33-95"
+   ],
+   "часы": "вт-сб 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "freight_car_service",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "tire_fitting",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtodok34/117810796938/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "140840496512",
+   "название": "Автосервис",
+   "seoname": "avtoservis",
+   "адрес": "Лазоревая ул., 346",
+   "координаты": [
+    44.447697,
+    48.553999
+   ],
+   "рейтинг": 4.1,
+   "оценок": 7,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 066-03-66"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Грузовая автомойка",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis/140840496512/",
+   "найдено_по": "ремонт радиатора автомобиля Кировский район"
+  },
+  {
+   "id": "18431075558",
+   "название": "ДископроСервис",
+   "seoname": "diskoproservis",
+   "адрес": "просп. Столетова, 45Д",
+   "координаты": [
+    44.569275,
+    48.505199
+   ],
+   "рейтинг": 4.4,
+   "оценок": 11,
+   "отзывов": 6,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://diskoproservise.clients.site/",
+    "https://diskoproservis-prospekt-stoletova.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (995) 031-43-26"
+   ],
+   "часы": "ежедневно, 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Развал-схождение",
+    "автосервис, автотехцентр",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/diskoproservis/18431075558/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "83015533812",
+   "название": "Москвичевский",
+   "seoname": "moskvichevskiy",
+   "адрес": "ул. Довженко, 30, Волгоград",
+   "координаты": [
+    44.582869,
+    48.490859
+   ],
+   "рейтинг": 4.9,
+   "оценок": 278,
+   "отзывов": 129,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtoservice-moskvich.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (937) 696-46-46",
+    "+7 (937) 696-45-45"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "certified_service",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "trailer_repair",
+    "vibrationstand",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/moskvichevskiy/83015533812/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "51910207732",
+   "название": "Гараж - Авто Механик",
+   "seoname": "garazh_avto_mekhanik",
+   "адрес": "ул. 40 лет ВЛКСМ, 58Б",
+   "координаты": [
+    44.581784,
+    48.504241
+   ],
+   "рейтинг": 4.7,
+   "оценок": 46,
+   "отзывов": 26,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://garage-auto-mechanic.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (937) 091-93-95"
+   ],
+   "часы": "пн-пт 10:00–18:00; сб 10:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "Ремонт МКПП",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "good_place",
+    "preliminary_registration",
+    "street_entrance",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/garazh_avto_mekhanik/51910207732/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "62207792183",
+   "название": "Дископро",
+   "seoname": "diskopro",
+   "адрес": "Волгоград,  улица 40 лет ВЛКСМ",
+   "координаты": [
+    44.598412,
+    48.49518
+   ],
+   "рейтинг": 0,
+   "оценок": 111,
+   "отзывов": 67,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://diskopro.ru/"
+   ],
+   "телефоны": [
+    "+7 (905) 335-51-21",
+    "+7 (999) 625-01-04",
+    "+7 (988) 011-46-26"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Шиномонтаж",
+    "автосервис, автотехцентр",
+    "развал-схождение"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "keep_tires",
+    "motorcycle_tire_repair",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "sandblasting",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "vulcanization",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing"
+   ],
+   "реклама": false,
+   "статус": "permanent-closed",
+   "карточка": "https://yandex.ru/maps/org/diskopro/62207792183/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "174436312678",
+   "название": "Автосервис 34",
+   "seoname": "avtoservis_34",
+   "адрес": "Лазоревая ул., 19",
+   "координаты": [
+    44.517146,
+    48.512076
+   ],
+   "рейтинг": 4.7,
+   "оценок": 61,
+   "отзывов": 25,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 565-69-90"
+   ],
+   "часы": "пн-сб 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "preliminary_registration",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_34/174436312678/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "63929564520",
+   "название": "АвтоСтарт",
+   "seoname": "avtostart",
+   "адрес": "Лазоревая ул., 56",
+   "координаты": [
+    44.511539,
+    48.514543
+   ],
+   "рейтинг": 4.8,
+   "оценок": 235,
+   "отзывов": 124,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "http://avto-start34.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 080-52-27",
+    "+7 (927) 519-30-30"
+   ],
+   "часы": "пн-пт 09:00–19:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт стартеров и генераторов",
+    "ремонт автоэлектрики",
+    "ремонт турбин"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "car_park",
+    "guarantee",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "service_maintenance",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtostart/63929564520/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "239457977957",
+   "название": "Автосервис, автотехцентр",
+   "seoname": "avtoservis_avtotekhtsentr",
+   "адрес": "ул. 40 лет ВЛКСМ, 35А",
+   "координаты": [
+    44.588029,
+    48.503412
+   ],
+   "рейтинг": 3.6,
+   "оценок": 41,
+   "отзывов": 18,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (961) 060-40-20",
+    "+7 (902) 380-32-03"
+   ],
+   "часы": "пн-пт 08:30–18:00; сб,вс 09:00–17:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "покраска автомобилей",
+    "кузовной ремонт"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "self_car_service",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_avtotekhtsentr/239457977957/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "98451606792",
+   "название": "Автосервис 34",
+   "seoname": "avtoservis_34",
+   "адрес": "Лазоревая ул., 19",
+   "координаты": [
+    44.51719,
+    48.512119
+   ],
+   "рейтинг": 4.4,
+   "оценок": 134,
+   "отзывов": 47,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (937) 565-69-90",
+    "+7 (937) 727-37-76"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автокондиционеры",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "installation",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repairs",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_34/98451606792/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "1076700183",
+   "название": "Престиж",
+   "seoname": "prestizh",
+   "адрес": "Пролетарская ул., 29Д",
+   "координаты": [
+    44.535392,
+    48.519044
+   ],
+   "рейтинг": 4,
+   "оценок": 32,
+   "отзывов": 12,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (903) 377-44-22"
+   ],
+   "часы": null,
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр",
+    "автомобильный завод"
+   ],
+   "признаки": [
+    "payment_by_credit_card",
+    "street_entrance"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/prestizh/1076700183/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  },
+  {
+   "id": "1319531408",
+   "название": "Autosan",
+   "seoname": "autosan",
+   "адрес": "Симферопольская ул., 28, посёлок Сакко и Ванцетти",
+   "координаты": [
+    44.510847,
+    48.510467
+   ],
+   "рейтинг": 4.3,
+   "оценок": 34,
+   "отзывов": 5,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (917) 723-07-68"
+   ],
+   "часы": "пн-пт 09:00–17:00; сб 09:00–15:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Ремонт электрооборудования",
+    "автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "basic_service",
+    "preliminary_registration",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/autosan/1319531408/",
+   "найдено_по": "ремонт радиатора автомобиля Красноармейский район"
+  }
+ ],
+ "расширено_по_районам": true
+}

@@ -1,0 +1,790 @@
+{
+ "ниша": "Сервис BMW",
+ "ключ": "servis-bmw",
+ "запросы": [
+  "ремонт бмв"
+ ],
+ "найдено_в_яндексе": {
+  "ремонт бмв": 24
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Волгограду (регион 38)",
+ "город": "volgograd",
+ "компании": [
+  {
+   "id": "203264798971",
+   "название": "Восток",
+   "seoname": "vostok",
+   "адрес": "ул. Землячки, 29",
+   "координаты": [
+    44.499657,
+    48.760855
+   ],
+   "рейтинг": 4.9,
+   "оценок": 553,
+   "отзывов": 358,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://autoservicevolgograd.ru/"
+   ],
+   "телефоны": [
+    "+7 (961) 083-23-70",
+    "+7 (961) 078-78-31"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "детейлинг",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "advanced_after_sales_service",
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "basic_service",
+    "car_armoring",
+    "car_park",
+    "car_polishing",
+    "car_valeting",
+    "car_wash",
+    "car_wheels_powder_coating",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "freight_car_service",
+    "glass_polishing",
+    "good_place",
+    "guarantee",
+    "heater_flushing",
+    "installing_the_towbar",
+    "keep_tires",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "show_briefly_about_the_place_block",
+    "starting_the_car",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/vostok/203264798971/",
+   "последний_отзыв": "2026-09-28",
+   "отзывов_за_12_мес_из_загруженных": 42,
+   "загружено_дат": 83
+  },
+  {
+   "id": "87124043432",
+   "название": "Performance center",
+   "seoname": "performance_center",
+   "адрес": "Большая Кольцевая ул., 94, микрорайон Солнечный",
+   "координаты": [
+    44.517802,
+    48.789611
+   ],
+   "рейтинг": 5,
+   "оценок": 361,
+   "отзывов": 123,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (960) 884-47-47"
+   ],
+   "часы": "пн-сб 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "авторазбор",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "freight_car_service",
+    "payment_by_credit_card",
+    "repair_of_refrigerated_trucks",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/performance_center/87124043432/",
+   "последний_отзыв": "2026-10-18",
+   "отзывов_за_12_мес_из_загруженных": 13,
+   "загружено_дат": 50
+  },
+  {
+   "id": "137060014514",
+   "название": "Емк",
+   "seoname": "yemk",
+   "адрес": "просп. имени В.И. Ленина, 98Л/1, Волгоград",
+   "координаты": [
+    44.552664,
+    48.7483
+   ],
+   "рейтинг": 4.4,
+   "оценок": 233,
+   "отзывов": 118,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://emk34.ru/"
+   ],
+   "телефоны": [
+    "+7 (988) 490-62-20",
+    "+7 (903) 468-32-99"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "chip_tuning",
+    "cylinder_blocks_boring",
+    "painting_car_rims",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yemk/137060014514/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 23,
+   "загружено_дат": 96
+  },
+  {
+   "id": "74921397657",
+   "название": "Брум-Брум",
+   "seoname": "brum_brum",
+   "адрес": "ул. Мясникова, 33",
+   "координаты": [
+    44.624135,
+    48.82335
+   ],
+   "рейтинг": 5,
+   "оценок": 115,
+   "отзывов": 113,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://брум-брум.рф/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-12-00",
+    "+7 (939) 079-15-99"
+   ],
+   "часы": "ежедневно, 09:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "развал-схождение",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "engine_endoscopy",
+    "guarantee",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "ramp",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "vulcanization",
+    "welding_works",
+    "wheel_balancing",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/brum_brum/74921397657/",
+   "последний_отзыв": "2026-11-04",
+   "отзывов_за_12_мес_из_загруженных": 52,
+   "загружено_дат": 52
+  },
+  {
+   "id": "1285784551",
+   "название": "Автомастер34",
+   "seoname": "avtomaster34",
+   "адрес": "Историческая ул., 191/3",
+   "координаты": [
+    44.463352,
+    48.775323
+   ],
+   "рейтинг": 4.7,
+   "оценок": 188,
+   "отзывов": 104,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://автомастер34.рф/",
+    "http://автомастер34-азия-корея.рф/"
+   ],
+   "телефоны": [
+    "+7 (903) 468-33-34"
+   ],
+   "часы": "ежедневно, 08:30–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "hinged_equipment",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "pickup",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster34/1285784551/",
+   "последний_отзыв": "2026-10-21",
+   "отзывов_за_12_мес_из_загруженных": 17,
+   "загружено_дат": 72
+  },
+  {
+   "id": "42084958259",
+   "название": "Ремзона",
+   "seoname": "remzona",
+   "адрес": "ул. Пржевальского, 21",
+   "координаты": [
+    44.508898,
+    48.778263
+   ],
+   "рейтинг": 5,
+   "оценок": 243,
+   "отзывов": 104,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (8442) 98-48-98",
+    "+7 (909) 384-74-74"
+   ],
+   "часы": "ежедневно, 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт автоэлектрики"
+   ],
+   "признаки": [
+    "basic_service",
+    "car_park",
+    "good_place",
+    "guarantee",
+    "preliminary_registration",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/remzona/42084958259/",
+   "последний_отзыв": "2026-10-28",
+   "отзывов_за_12_мес_из_загруженных": 22,
+   "загружено_дат": 72
+  },
+  {
+   "id": "131949549425",
+   "название": "Центр кузовного ремонта. Арконт",
+   "seoname": "tsentr_kuzovnogo_remonta_arkont",
+   "адрес": "ул. Маршала Ерёменко, 7Б, Волгоград",
+   "координаты": [
+    44.542467,
+    48.769397
+   ],
+   "рейтинг": 4.9,
+   "оценок": 105,
+   "отзывов": 80,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ckr.arkont.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-12-49"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "покраска автомобилей",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "bumper_repair",
+    "car_glass_replacement",
+    "car_park",
+    "certified_service",
+    "door_repair",
+    "gift_certificate",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "raptor_painting",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "toilet",
+    "welding_works"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tsentr_kuzovnogo_remonta_arkont/131949549425/",
+   "последний_отзыв": "2026-10-26",
+   "отзывов_за_12_мес_из_загруженных": 17,
+   "загружено_дат": 56
+  },
+  {
+   "id": "114212837818",
+   "название": "Jecars",
+   "seoname": "jecars",
+   "адрес": "городской округ Волгоград, Краснооктябрьский район",
+   "координаты": [
+    44.533985,
+    48.792184
+   ],
+   "рейтинг": 4.8,
+   "оценок": 185,
+   "отзывов": 76,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://jecars.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 330-56-48"
+   ],
+   "часы": "пн-сб 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Студия тюнинга",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "certified_service",
+    "chip_tuning",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "home_visit",
+    "hybrid_car_repair",
+    "installation_of_exhaust_systems",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "tuning_deflectors",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/jecars/114212837818/",
+   "последний_отзыв": "2026-10-31",
+   "отзывов_за_12_мес_из_загруженных": 7,
+   "загружено_дат": 54
+  },
+  {
+   "id": "1717805275",
+   "название": "M Service",
+   "seoname": "m_service",
+   "адрес": "ул. Неждановой, 3",
+   "координаты": [
+    44.45181,
+    48.703917
+   ],
+   "рейтинг": 4.4,
+   "оценок": 129,
+   "отзывов": 45,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://m-service-ulitsa-nezhdanovoj.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 26-04-14",
+    "+7 (904) 432-70-43"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "vulcanization",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/m_service/1717805275/",
+   "последний_отзыв": "2026-11-09",
+   "отзывов_за_12_мес_из_загруженных": 3,
+   "загружено_дат": 49
+  },
+  {
+   "id": "214858397486",
+   "название": "Центр кузовного ремонта. Арконт",
+   "seoname": "tsentr_kuzovnogo_remonta_arkont",
+   "адрес": "ул. Неждановой, 12, Волгоград",
+   "координаты": [
+    44.438393,
+    48.705692
+   ],
+   "рейтинг": 4.9,
+   "оценок": 63,
+   "отзывов": 42,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ckr.arkont.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-22-78"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "antichrome",
+    "arches_noise_insulation",
+    "bumper_repair",
+    "car_armoring",
+    "car_body_film",
+    "car_glass_replacement",
+    "car_park",
+    "car_polishing",
+    "ceiling_cleaning",
+    "certified_service",
+    "chrome_plating",
+    "disk_maintenance",
+    "door_repair",
+    "gift_certificate",
+    "glass_polishing",
+    "good_place",
+    "ozonation",
+    "payment_by_credit_card",
+    "pre_sale_preparation",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "toilet",
+    "welding_works"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tsentr_kuzovnogo_remonta_arkont/214858397486/",
+   "последний_отзыв": "2026-09-14",
+   "отзывов_за_12_мес_из_загруженных": 20,
+   "загружено_дат": 41
+  },
+  {
+   "id": "23974863593",
+   "название": "Technical Point",
+   "seoname": "technical_point",
+   "адрес": "ул. Тракторостроителей, 35, Волгоград",
+   "координаты": [
+    44.599351,
+    48.787599
+   ],
+   "рейтинг": 4.7,
+   "оценок": 45,
+   "отзывов": 34,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://technical-point-volgograd.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (8442) 45-94-46"
+   ],
+   "часы": "пн-сб 09:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "заправка автокондиционеров",
+    "автодиагностика"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "airbag_repair",
+    "basic_service",
+    "car_park",
+    "diesel_service",
+    "engine_endoscopy",
+    "field_service",
+    "good_place",
+    "guarantee",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "toilet",
+    "welding_works",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/technical_point/23974863593/",
+   "последний_отзыв": "2026-10-23",
+   "отзывов_за_12_мес_из_загруженных": 48,
+   "загружено_дат": 48
+  },
+  {
+   "id": "198246767678",
+   "название": "Бикс авто",
+   "seoname": "biks_avto",
+   "адрес": "Университетский просп., 85А/1",
+   "координаты": [
+    44.44111,
+    48.65168
+   ],
+   "рейтинг": 4.4,
+   "оценок": 76,
+   "отзывов": 29,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://bixauto.net/"
+   ],
+   "телефоны": [
+    "+7 (988) 498-82-20",
+    "+7 (927) 527-18-88"
+   ],
+   "часы": "пн-пт 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "магазин автозапчастей и автотоваров",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "autocosmetics_autochemicals",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "commercial_vehicles_repair",
+    "delivery",
+    "diesel_service",
+    "engine_endoscopy",
+    "gas_stops",
+    "generators",
+    "guarantee",
+    "heater_flushing",
+    "hinged_equipment",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "pickup",
+    "piston_groups",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "starters",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "trailer_repair",
+    "welding_works",
+    "wheel_balancing"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/biks_avto/198246767678/",
+   "последний_отзыв": "2026-10-28",
+   "отзывов_за_12_мес_из_загруженных": 17,
+   "загружено_дат": 31
+  },
+  {
+   "id": "18679296246",
+   "название": "Автосервис+",
+   "seoname": "avtoservis_",
+   "адрес": "ул. Герцена, 6",
+   "координаты": [
+    44.546331,
+    48.752784
+   ],
+   "рейтинг": 4.3,
+   "оценок": 12,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (906) 401-29-29"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_/18679296246/",
+   "последний_отзыв": "2026-10-18",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 13
+  },
+  {
+   "id": "88386258393",
+   "название": "AvtoMasteR",
+   "seoname": "avtomaster",
+   "адрес": "Коммунистическая ул., 5Б",
+   "координаты": [
+    44.509797,
+    48.709661
+   ],
+   "рейтинг": 3.8,
+   "оценок": 12,
+   "отзывов": 8,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://avtomaster34.ru/prays-list"
+   ],
+   "телефоны": [
+    "+7 (927) 510-20-91",
+    "+7 (8442) 50-20-91"
+   ],
+   "часы": "пн-пт 08:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "cars_russification",
+    "commercial_vehicles_repair",
+    "guarantee",
+    "injectors_repair",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "tire_fitting",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster/88386258393/",
+   "последний_отзыв": "2026-09-26",
+   "отзывов_за_12_мес_из_загруженных": 4,
+   "загружено_дат": 12
+  }
+ ]
+}

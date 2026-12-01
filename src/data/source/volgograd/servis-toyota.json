@@ -1,0 +1,799 @@
+{
+ "ниша": "Сервис Toyota и Lexus",
+ "ключ": "servis-toyota",
+ "запросы": [
+  "ремонт тойота",
+  "ремонт лексус"
+ ],
+ "найдено_в_яндексе": {
+  "ремонт тойота": 24,
+  "ремонт лексус": 1
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Волгограду (регион 38)",
+ "город": "volgograd",
+ "компании": [
+  {
+   "id": "1033877723",
+   "название": "Тойота центр Агат на Авиаторов",
+   "seoname": "toyota_tsentr_agat_na_aviatorov",
+   "адрес": "ш. Авиаторов, 2Г",
+   "координаты": [
+    44.47919,
+    48.753909
+   ],
+   "рейтинг": 4.9,
+   "оценок": 1768,
+   "отзывов": 445,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://agat34-toyota.ru/",
+    "http://волгоград.агат.рф/",
+    "https://волгоград.агат.рф/about/contacts/"
+   ],
+   "телефоны": [
+    "+7 (8442) 72-27-22",
+    "+7 (8442) 59-72-81"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "кузовной ремонт",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "removing_dents_without_painting",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/toyota_tsentr_agat_na_aviatorov/1033877723/",
+   "последний_отзыв": "2026-09-11",
+   "отзывов_за_12_мес_из_загруженных": 12,
+   "загружено_дат": 96
+  },
+  {
+   "id": "7153006062",
+   "название": "Chery, Арконт",
+   "seoname": "chery_arkont",
+   "адрес": "ул. Землячки, 19Г",
+   "координаты": [
+    44.490128,
+    48.757013
+   ],
+   "рейтинг": 5,
+   "оценок": 1093,
+   "отзывов": 427,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://chery-arkont.ru/",
+    "https://chery.service-arkont.ru/volgograd"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-09-48"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "экспресс-пункт замены масла",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "gift_certificate",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/chery_arkont/7153006062/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 27,
+   "загружено_дат": 88
+  },
+  {
+   "id": "44294995349",
+   "название": "Jack Cars",
+   "seoname": "jack_cars",
+   "адрес": "Козловская ул., 44А",
+   "координаты": [
+    44.480812,
+    48.689577
+   ],
+   "рейтинг": 4.7,
+   "оценок": 788,
+   "отзывов": 383,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://jackcars.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 51-55-15",
+    "+7 (927) 511-55-15"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "автокондиционеры"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "installation",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repairs",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/jack_cars/44294995349/",
+   "последний_отзыв": "2026-11-02",
+   "отзывов_за_12_мес_из_загруженных": 20,
+   "загружено_дат": 55
+  },
+  {
+   "id": "92482532772",
+   "название": "Вэлью",
+   "seoname": "velyu",
+   "адрес": "Елецкая ул., 173А",
+   "координаты": [
+    44.464668,
+    48.71022
+   ],
+   "рейтинг": 4.6,
+   "оценок": 566,
+   "отзывов": 336,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ckr34.ru/"
+   ],
+   "телефоны": [
+    "+7 (903) 467-73-75",
+    "+7 (8442) 50-43-34"
+   ],
+   "часы": "ежедневно, 08:30–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "кузовной ремонт",
+    "шиномонтаж"
+   ],
+   "признаки": [
+    "airbag_repair",
+    "anti_corrosion_treatment",
+    "basic_service",
+    "body_repair",
+    "bumper_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "heater_flushing",
+    "hybrid_car_repair",
+    "painting_car_rims",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "scratch_repair",
+    "service_maintenance",
+    "starting_the_car",
+    "street_entrance",
+    "tire_fitting",
+    "toilet",
+    "wheel_alignment",
+    "wheel_balancing",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/velyu/92482532772/",
+   "последний_отзыв": "2026-11-09",
+   "отзывов_за_12_мес_из_загруженных": 15,
+   "загружено_дат": 76
+  },
+  {
+   "id": "1309863484",
+   "название": "Абс-автосервис",
+   "seoname": "abs_avtoservis",
+   "адрес": "ул. Полоненко, 15Б",
+   "координаты": [
+    44.470791,
+    48.718512
+   ],
+   "рейтинг": 4.8,
+   "оценок": 502,
+   "отзывов": 247,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "http://автосервис-34.рф/"
+   ],
+   "телефоны": [
+    "+7 (937) 085-48-88",
+    "+7 (961) 667-15-34"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/abs_avtoservis/1309863484/",
+   "последний_отзыв": "2026-09-30",
+   "отзывов_за_12_мес_из_загруженных": 24,
+   "загружено_дат": 84
+  },
+  {
+   "id": "1035827057",
+   "название": "Легион Авто",
+   "seoname": "legion_avto",
+   "адрес": "ул. Танкистов, 11А, микрорайон Жилгородок",
+   "координаты": [
+    44.504225,
+    48.77265
+   ],
+   "рейтинг": 4.9,
+   "оценок": 392,
+   "отзывов": 221,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [],
+   "телефоны": [
+    "+7 (919) 791-86-86",
+    "+7 (8442) 91-86-86"
+   ],
+   "часы": "пн-пт 09:00–18:00; сб,вс 09:00–16:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "chip_tuning",
+    "guarantee",
+    "installing_the_towbar",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wheelchair_accessability"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/legion_avto/1035827057/",
+   "последний_отзыв": "2026-10-07",
+   "отзывов_за_12_мес_из_загруженных": 49,
+   "загружено_дат": 89
+  },
+  {
+   "id": "1720288414",
+   "название": "Агат, Toyota",
+   "seoname": "agat_toyota",
+   "адрес": "просп. имени В.И. Ленина, 116Г",
+   "координаты": [
+    44.586819,
+    48.783871
+   ],
+   "рейтинг": 4.8,
+   "оценок": 752,
+   "отзывов": 202,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://волгоград.агат.рф/catalog-cars-new/brand-nordcross/",
+    "https://волгоград.агат.рф/about/contacts/"
+   ],
+   "телефоны": [
+    "+7 (8442) 72-27-22"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "street_entrance",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/agat_toyota/1720288414/",
+   "последний_отзыв": "2026-05-04",
+   "отзывов_за_12_мес_из_загруженных": 4,
+   "загружено_дат": 95
+  },
+  {
+   "id": "1604406011",
+   "название": "Лексус Агат на Авиаторов",
+   "seoname": "leksus_agat_na_aviatorov",
+   "адрес": "ш. Авиаторов, 2Г",
+   "координаты": [
+    44.4791,
+    48.753687
+   ],
+   "рейтинг": 4.9,
+   "оценок": 626,
+   "отзывов": 160,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://lexus-agat-volgograd.ru/",
+    "https://volgograd.agat-group.com/"
+   ],
+   "телефоны": [
+    "+7 (8442) 55-15-15"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "authorized_service",
+    "basic_service",
+    "body_repair",
+    "cafe",
+    "car_park",
+    "car_wash",
+    "diesel_service",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "guarantee",
+    "leasing_registration",
+    "loan_processing",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "test_drive",
+    "tire_fitting",
+    "trade_in",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/leksus_agat_na_aviatorov/1604406011/",
+   "последний_отзыв": "2026-08-18",
+   "отзывов_за_12_мес_из_загруженных": 4,
+   "загружено_дат": 90
+  },
+  {
+   "id": "137060014514",
+   "название": "Емк",
+   "seoname": "yemk",
+   "адрес": "просп. имени В.И. Ленина, 98Л/1, Волгоград",
+   "координаты": [
+    44.552664,
+    48.7483
+   ],
+   "рейтинг": 4.4,
+   "оценок": 233,
+   "отзывов": 118,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://emk34.ru/"
+   ],
+   "телефоны": [
+    "+7 (988) 490-62-20",
+    "+7 (903) 468-32-99"
+   ],
+   "часы": "ежедневно, 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт выхлопных систем",
+    "ремонт двигателей"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "chip_tuning",
+    "cylinder_blocks_boring",
+    "painting_car_rims",
+    "street_entrance",
+    "tire_fitting",
+    "wheel_alignment",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/yemk/137060014514/",
+   "последний_отзыв": "2026-11-03",
+   "отзывов_за_12_мес_из_загруженных": 23,
+   "загружено_дат": 96
+  },
+  {
+   "id": "1285784551",
+   "название": "Автомастер34",
+   "seoname": "avtomaster34",
+   "адрес": "Историческая ул., 191/3",
+   "координаты": [
+    44.463352,
+    48.775323
+   ],
+   "рейтинг": 4.7,
+   "оценок": 188,
+   "отзывов": 104,
+   "хорошее_место": true,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://автомастер34.рф/",
+    "http://автомастер34-азия-корея.рф/"
+   ],
+   "телефоны": [
+    "+7 (903) 468-33-34"
+   ],
+   "часы": "ежедневно, 08:30–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр",
+    "ремонт двигателей",
+    "магазин автозапчастей и автотоваров"
+   ],
+   "признаки": [
+    "authorized_service",
+    "automotive_products",
+    "basic_service",
+    "car_park",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "diesel_service",
+    "good_place",
+    "guarantee",
+    "hinged_equipment",
+    "injectors_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "parking_disabled",
+    "pickup",
+    "preliminary_registration",
+    "repair_of_diesel_engines",
+    "repair_of_refrigerated_trucks",
+    "service_maintenance",
+    "show_briefly_about_the_place_block",
+    "spare_parts",
+    "street_entrance",
+    "tire_fitting",
+    "turbine repair",
+    "welding_works",
+    "wheelchair_accessability"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtomaster34/1285784551/",
+   "последний_отзыв": "2026-10-21",
+   "отзывов_за_12_мес_из_загруженных": 17,
+   "загружено_дат": 72
+  },
+  {
+   "id": "56536639643",
+   "название": "Сервис Плюс",
+   "seoname": "servis_plyus",
+   "адрес": "Коммунальная ул., 75",
+   "координаты": [
+    44.527783,
+    48.720405
+   ],
+   "рейтинг": 4.7,
+   "оценок": 137,
+   "отзывов": 87,
+   "хорошее_место": true,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://servis-pljus-1758884466.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (917) 333-53-35",
+    "+7 (917) 333-55-88"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "good_place",
+    "preliminary_registration",
+    "street_entrance",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/servis_plyus/56536639643/",
+   "последний_отзыв": "2026-07-03",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 67
+  },
+  {
+   "id": "131949549425",
+   "название": "Центр кузовного ремонта. Арконт",
+   "seoname": "tsentr_kuzovnogo_remonta_arkont",
+   "адрес": "ул. Маршала Ерёменко, 7Б, Волгоград",
+   "координаты": [
+    44.542467,
+    48.769397
+   ],
+   "рейтинг": 4.9,
+   "оценок": 105,
+   "отзывов": 80,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://ckr.arkont.ru/"
+   ],
+   "телефоны": [
+    "+7 (8442) 20-12-49"
+   ],
+   "часы": "ежедневно, 08:00–20:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт",
+    "покраска автомобилей",
+    "детейлинг"
+   ],
+   "признаки": [
+    "anti_corrosion_treatment",
+    "anti_gravity_film",
+    "authorized_service",
+    "bumper_repair",
+    "car_glass_replacement",
+    "car_park",
+    "certified_service",
+    "door_repair",
+    "gift_certificate",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "raptor_painting",
+    "removing_dents_without_painting",
+    "scratch_repair",
+    "service_maintenance",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "thickness_gauge_color",
+    "toilet",
+    "welding_works"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/tsentr_kuzovnogo_remonta_arkont/131949549425/",
+   "последний_отзыв": "2026-10-26",
+   "отзывов_за_12_мес_из_загруженных": 17,
+   "загружено_дат": 56
+  },
+  {
+   "id": "114212837818",
+   "название": "Jecars",
+   "seoname": "jecars",
+   "адрес": "городской округ Волгоград, Краснооктябрьский район",
+   "координаты": [
+    44.533985,
+    48.792184
+   ],
+   "рейтинг": 4.8,
+   "оценок": 185,
+   "отзывов": 76,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://jecars.ru/"
+   ],
+   "телефоны": [
+    "+7 (917) 330-56-48"
+   ],
+   "часы": "пн-сб 10:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Студия тюнинга",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "aquablasting",
+    "authorized_service",
+    "basic_service",
+    "car_park",
+    "certified_service",
+    "chip_tuning",
+    "engine_endoscopy",
+    "gift_certificate",
+    "guarantee",
+    "home_visit",
+    "hybrid_car_repair",
+    "installation_of_exhaust_systems",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "show_briefly_about_the_place_block",
+    "toilet",
+    "tuning_deflectors",
+    "urea",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/jecars/114212837818/",
+   "последний_отзыв": "2026-10-31",
+   "отзывов_за_12_мес_из_загруженных": 7,
+   "загружено_дат": 54
+  },
+  {
+   "id": "1057281034",
+   "название": "Кузовной ремонт Агат",
+   "seoname": "kuzovnoy_remont_agat",
+   "адрес": "ш. Авиаторов, 2Г",
+   "координаты": [
+    44.479285,
+    48.754248
+   ],
+   "рейтинг": 4.5,
+   "оценок": 226,
+   "отзывов": 68,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [
+    "https://volgograd.agat-group.com/"
+   ],
+   "телефоны": [
+    "+7 (8442) 74-64-87"
+   ],
+   "часы": "пн-пт 08:00–20:00; сб,вс 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Кузовной ремонт"
+   ],
+   "признаки": [
+    "anti_gravity_film",
+    "removing_dents_without_painting",
+    "street_entrance",
+    "welding_works"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/kuzovnoy_remont_agat/1057281034/",
+   "последний_отзыв": "2026-09-18",
+   "отзывов_за_12_мес_из_загруженных": 12,
+   "загружено_дат": 92
+  },
+  {
+   "id": "18679296246",
+   "название": "Автосервис+",
+   "seoname": "avtoservis_",
+   "адрес": "ул. Герцена, 6",
+   "координаты": [
+    44.546331,
+    48.752784
+   ],
+   "рейтинг": 4.3,
+   "оценок": 12,
+   "отзывов": 9,
+   "хорошее_место": false,
+   "владелец_подтвердил": false,
+   "сайты": [],
+   "телефоны": [
+    "+7 (906) 401-29-29"
+   ],
+   "часы": "пн-пт 09:00–18:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "commercial_vehicles_repair",
+    "engine_endoscopy",
+    "guarantee",
+    "onsite_diagnostics_cars",
+    "street_entrance",
+    "thickness_gauge_checking",
+    "toilet",
+    "trailer_repair",
+    "welding_works",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": true,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avtoservis_/18679296246/",
+   "последний_отзыв": "2026-10-18",
+   "отзывов_за_12_мес_из_загруженных": 5,
+   "загружено_дат": 13
+  }
+ ]
+}

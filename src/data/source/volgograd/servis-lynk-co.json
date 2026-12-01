@@ -1,0 +1,140 @@
+{
+ "ниша": "Сервис Lynk & Co",
+ "ключ": "servis-lynk-co",
+ "запросы": [
+  "lynk co сервис",
+  "lynk co ремонт",
+  "lynk co техническое обслуживание"
+ ],
+ "найдено_в_яндексе": {
+  "lynk co сервис": 1,
+  "lynk co ремонт": 1,
+  "lynk co техническое обслуживание": 1
+ },
+ "дата_съёма": "2026-11-10",
+ "источник": "Яндекс Карты, поиск по Волгограду (регион 38)",
+ "город": "volgograd",
+ "компании": [
+  {
+   "id": "222160734327",
+   "название": "Авилон Lynk & Co",
+   "seoname": "avilon_lynk_co",
+   "адрес": "Волгоградский просп., 43, корп. 2, Москва",
+   "координаты": [
+    37.719561,
+    55.713562
+   ],
+   "рейтинг": 4.7,
+   "оценок": 67,
+   "отзывов": 30,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://lynkco-avilon.ru/"
+   ],
+   "телефоны": [
+    "+7 (495) 153-33-47"
+   ],
+   "часы": "ежедневно, 09:00–21:40",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосалон",
+    "автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "authorized_service",
+    "bike_parking",
+    "cafe",
+    "call_button",
+    "car_park",
+    "car_wash",
+    "cars_for_order",
+    "elevator_wheelchair_accessible",
+    "epassport_for_vehicles",
+    "gift_certificate",
+    "leasing_registration",
+    "loan_processing",
+    "official_dealer",
+    "parking_disabled",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "registration_inspection",
+    "show_briefly_about_the_place_block",
+    "street_entrance",
+    "toilet",
+    "trade_in",
+    "wheelchair_accessability",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/avilon_lynk_co/222160734327/",
+   "последний_отзыв": "2025-02-20",
+   "отзывов_за_12_мес_из_загруженных": 0,
+   "загружено_дат": 39
+  },
+  {
+   "id": "68074559475",
+   "название": "Geely-Belgee Service",
+   "seoname": "geely_belgee_service",
+   "адрес": "Козловская ул., 34Г",
+   "координаты": [
+    44.487995,
+    48.694176
+   ],
+   "рейтинг": 4.4,
+   "оценок": 9,
+   "отзывов": 8,
+   "хорошее_место": false,
+   "владелец_подтвердил": true,
+   "сайты": [
+    "https://geely-belgee-service.clients.site/"
+   ],
+   "телефоны": [
+    "+7 (961) 676-84-84"
+   ],
+   "часы": "пн-пт 08:00–19:00",
+   "круглосуточно": false,
+   "рубрики": [
+    "Автосервис, автотехцентр"
+   ],
+   "признаки": [
+    "Possible_with_dog",
+    "advanced_after_sales_service",
+    "basic_service",
+    "body_repair",
+    "car_park",
+    "car_wash",
+    "cars_russification",
+    "chip_tuning",
+    "commercial_vehicles_repair",
+    "delivery",
+    "engine_endoscopy",
+    "field_service",
+    "gift_certificate",
+    "guarantee",
+    "home_visit",
+    "hybrid_car_repair",
+    "installing_the_towbar",
+    "onsite_diagnostics_cars",
+    "payment_by_credit_card",
+    "preliminary_registration",
+    "repair_dsg",
+    "show_briefly_about_the_place_block",
+    "thickness_gauge_checking",
+    "tire_fitting",
+    "toilet",
+    "welding_works",
+    "wheel_alignment",
+    "wi_fi"
+   ],
+   "реклама": false,
+   "статус": "open",
+   "карточка": "https://yandex.ru/maps/org/geely_belgee_service/68074559475/",
+   "последний_отзыв": "2026-10-28",
+   "отзывов_за_12_мес_из_загруженных": 12,
+   "загружено_дат": 12
+  }
+ ]
+}
