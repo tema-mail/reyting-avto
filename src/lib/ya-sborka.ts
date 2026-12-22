@@ -49,6 +49,7 @@ export const branchOf = (gd: GD) => (c: any): Branch => ({
   hours: c['часы'] || '',
   allDay: !!c['круглосуточно'],
   rubrics: c['рубрики'] || [],
+  features: c['признаки'] || [],
   card: c['карточка'],
   good: !!c['хорошее_место'],
   owner: !!c['владелец_подтвердил'],

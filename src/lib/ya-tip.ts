@@ -17,6 +17,7 @@ export interface Branch {
   hours: string;
   allDay: boolean;
   rubrics: string[];
+  features: string[]; // признаки карточки Яндекса (guarantee, preliminary_registration…), 22.12.2026 – блок «своё по городу»
   card: string;
   good: boolean;
   owner: boolean;

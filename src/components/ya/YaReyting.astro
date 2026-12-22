@@ -17,6 +17,7 @@ import { md } from '../../lib/md';
 import { u, abs } from '../../lib/url';
 import { statyaOf } from '../../lib/stati';
 import { rayonyOf } from '../../lib/rayon-stranitsy';
+import { svoe, svoeFaq } from '../../lib/ya-svoe';
 
 interface Props { n: NicheYa }
 const { n } = Astro.props;
@@ -32,6 +33,8 @@ const titles = [`${t.crumb} ${CITY.in} – рейтинг ${year} по отзы�
 const title = titles.find((x) => x.length <= 60) || titles[titles.length - 1];
 const desc = description(n);
 const noms = nominations(n);
+const sv = svoe(n);
+const faq = [...svoeFaq(n), ...t.faq];
 const near = katalog(CITY.slug).neighbours(n.key);
 const poRayonam = rayonyOf(n.key, CITY.slug);
 const rejected = Object.entries(n.rejected).filter(([, v]) => v > 0);
@@ -68,7 +71,7 @@ const schema = [
       { '@type': 'ListItem', position: 4, name: t.crumb, item: pageUrl },
     ],
   },
-  { '@type': 'FAQPage', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
 ];
 ---
 <Base title={title} description={desc} schema={schema} active={n.key} sticky>
@@ -137,9 +140,16 @@ const schema = [
     </div>
   </section>
 
+  <section class="sec" id="po-dannym">
+    <div class="wrap">
+      <div class="sec__head"><p class="label">03 · По данным {CITY.of}</p><h2>{sv.h2}</h2>{sv.spros && <p>{sv.spros}</p>}</div>
+      <div class="prose">{sv.items.map((x) => <p set:html={md(x)} />)}</div>
+    </div>
+  </section>
+
   <section class="sec" id="kak-sostavlyali">
     <div class="wrap">
-      <div class="sec__head"><p class="label">03 · Методика коротко</p><h2>Как мы составляли рейтинг</h2></div>
+      <div class="sec__head"><p class="label">04 · Методика коротко</p><h2>Как мы составляли рейтинг</h2></div>
       <div class="prose">
         <p>Для этой ниши – только Яндекс Карты, данных 2ГИС в расчёте нет. Съём: {n.byRayon ? `поиск по городу и отдельно по ${R[1]}` : `поиск по ${CITY.dat}`}, {n.found} карточек.</p>
         <p><strong>Отбор.</strong> Профиль: {n.rule} Не закрыта, оценка не ниже {num(MIN_RATING, 1)}, не меньше {MIN_REVIEWS} отзывов. Сеть с одним названием – одна строка: балл считаем по главной точке (у неё больше всего оценок), остальные филиалы показываем строкой «ещё N филиалов».{rejected.length > 0 && <> Не прошли: {rejected.map(([k, v]) => `${k} – ${v}`).join(', ')}.</>}</p>
@@ -152,16 +162,16 @@ const schema = [
 
   <section class="sec">
     <div class="wrap">
-      <div class="sec__head"><p class="label">04 · Чек-лист</p><h2>{t.checkH2}</h2></div>
+      <div class="sec__head"><p class="label">05 · Чек-лист</p><h2>{t.checkH2}</h2></div>
       <ol class="check">{t.check.map((q) => <li set:html={md(q)} />)}</ol>
     </div>
   </section>
 
   <section class="sec">
     <div class="wrap">
-      <div class="sec__head"><p class="label">05 · Вопросы</p><h2>Частые вопросы</h2></div>
+      <div class="sec__head"><p class="label">06 · Вопросы</p><h2>Частые вопросы</h2></div>
       <div class="faq">
-        {t.faq.map(([q, a], i) => (
+        {faq.map(([q, a], i) => (
           <details open={i === 0}>
             <summary>{q}</summary>
             <div><p set:html={md(a)} /></div>
@@ -173,7 +183,7 @@ const schema = [
 
   <section class="sec">
     <div class="wrap">
-      <div class="sec__head"><p class="label">06 · Рядом</p><h2>Рядом с этим рейтингом</h2></div>
+      <div class="sec__head"><p class="label">07 · Рядом</p><h2>Рядом с этим рейтингом</h2></div>
       <ul class="links">
         {near.map((o) => <li><a href={u(o.url)}>{o.crumb} {CITY.in}</a> – {o.who}, {o.top.partner ? <>первым – {o.top.name}, выбор редакции</> : <>№1 {o.top.name} ({score(o.top.score)}/10)</>}</li>)}
         <li><a href={u(`/${CITY.slug}/ratings/`)}>Все рейтинги {CITY.of} →</a></li>
