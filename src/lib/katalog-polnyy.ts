@@ -14,6 +14,7 @@ import { slugify } from './slug';
 import { PARTNERS } from '../data/partnery';
 import { gorod as gorodBySlug, type Gorod } from './goroda';
 import type { D, J } from '../scripts/katalog-row';
+import { INDEX_OFF_CARD } from './indeks-kartochek.mjs';
 
 const SRC = import.meta.glob('../data/source/*/*.json', { eager: true, import: 'default' }) as Record<string, any>;
 
@@ -21,7 +22,7 @@ const SRC = import.meta.glob('../data/source/*/*.json', { eager: true, import: '
 export const WHY = ['меньше 10 отзывов', 'оценка ниже 4,0', 'рейтинг по услуге ещё не опубликован', 'не профиль ниш рейтинга'] as const;
 export type Why = (typeof WHY)[number];
 export const CARD_MIN_REVIEWS = 3; // своя карточка вне рейтинга
-export const CARD_INDEX_REVIEWS = MIN_REVIEWS; // меньше – карточка noindex
+export const CARD_INDEX_REVIEWS = MIN_REVIEWS; // до 22.12.2026 – порог индекса; с 22.12 карточки вне рейтинга все noindex (indeks-kartochek.mjs)
 
 /** Организация вне рейтинга со своей карточкой /<город>/companies/<slug>/. */
 export interface OffCard {
@@ -233,7 +234,7 @@ function make(slug: string): Polnyy {
       const s = slugFor(b.name, b.address, String(b.id));
       used.add(s);
       url = `/${slug}/companies/${s}/`;
-      cards.push({ city, slug: s, url, name, branches, niches, why, index: b.reviews >= CARD_INDEX_REVIEWS });
+      cards.push({ city, slug: s, url, name, branches, niches, why, index: INDEX_OFF_CARD() });
     }
     rows.push({ name, url, address: b.address, more: branches.length - 1, rayony: [...new Set(branches.map((x) => x.rayon).filter(Boolean))], niches, rating: b.rating, reviews: b.reviews, partner: false, place: null, why });
   }

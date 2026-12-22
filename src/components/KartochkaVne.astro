@@ -1,7 +1,7 @@
 ---
 // Карточка организации каталога вне рейтинга (01.11.2026): только данные карточки Яндекс Карт – адрес, часы, телефон,
 // оценка и число отзывов – и причина, почему компании пока нет в рейтинге. Без балла и места; сайт не показываем.
-// noindex, если отзывов меньше 10 (lib/katalog-polnyy.ts: CARD_INDEX_REVIEWS) – тонкие страницы в поиск не отдаём.
+// noindex всегда (22.12.2026, lib/indeks-kartochek.mjs): своего содержания нет – тонкие страницы в поиск не отдаём.
 import Base from '../layouts/Base.astro';
 import Crumbs from './Crumbs.astro';
 import type { OffCard } from '../lib/katalog-polnyy';

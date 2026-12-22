@@ -7,6 +7,7 @@ import { slugify } from './slug';
 import { gorod as gorodBySlug, READY, type Gorod } from './goroda';
 import { build, dedupe } from './ya-sborka';
 import type { YaRow, NicheYa, Entity } from './ya-tip';
+import { INDEX_CARD } from './indeks-kartochek.mjs';
 
 export type { Branch, Price, YaRow, NicheYa, Entity } from './ya-tip';
 export { DUP_SHARE } from './ya-sborka';
@@ -67,8 +68,11 @@ function entities(city: Gorod, pub: NicheYa[], stats: GorodYa['stats']): Entity[
     used.add(slug);
     const o = oldSlug ? old.find((c) => c.slug === oldSlug)! : null;
     const name = o ? o.t.brand : lead.display;
-    // каталог 30.10: карточка у каждой компании рейтинга; в индекс – если есть хоть один отзыв, цены или топ-5
-    const index = g.some((r) => r.prices.length > 0 || r.place <= 5 || r.reviews > 0);
+    // каталог 30.10: карточка у каждой компании рейтинга. В индекс (22.12.2026, по решению resheniya-avto «Тонкие карточки»):
+    // только своё содержание – топ-5 хотя бы одного рейтинга, цены с сайта или текст старой ниши (oldSlug).
+    // Условие «есть хоть один отзыв» снято: под него проходили почти все компании, и Google 13.11 выкинул сайт из индекса
+    // за массу карточек-копий Яндекс Карт. Проверка – scripts/indeks-kartochek.test.mjs.
+    const index = INDEX_CARD(g, Boolean(oldSlug));
     const e: Entity = { city, slug, url: `/${city.slug}/companies/${slug}/`, name, oldSlug, rows: g, branches, label: name, index };
     for (const r of g) {
       r.url = e.url;

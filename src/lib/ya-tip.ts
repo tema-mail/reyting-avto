@@ -91,5 +91,5 @@ export interface Entity {
   rows: YaRow[]; // места в нишах Яндекса, лучшее место первым
   branches: Branch[];
   label: string; // имя для title: при совпадении названий – с улицей или нишей
-  index: boolean; // индексировать: есть отзывы, цены с сайта или топ-5 хотя бы одного рейтинга (иначе noindex, follow)
+  index: boolean; // индексировать: топ-5 хотя бы одного рейтинга, цены с сайта или текст старой ниши (иначе noindex, follow; lib/indeks-kartochek.mjs, 22.12.2026)
 }
